@@ -268,5 +268,73 @@
         "DeepL measured a 50% lower median translation delay in its own test on short recordings. The delay you hear on a live call can vary."
       ]
     ]
+  },
+  {
+    "slug": "luminar-neo-ai-masking",
+    "date": "2026-11-30",
+    "layout": "brief",
+    "category": "Tool update",
+    "title": "Luminar Neo makes it easier to edit part of a photo",
+    "summary": "Mask AI can pick out a subject or background, so you can brighten just the product in a photo.",
+    "cover": "/assets/blog/luminar-neo-ai-masking.jpg",
+    "lead": "Say your product looks a little dark in a photo and the table behind it looks fine. A mask tells your photo editor which part to adjust. In its November 25 desktop update, Skylum moved masks into Luminar Neo’s editing tools and added quick selections for the main object and background.",
+    "sections": [
+      {
+        "id": "what-changed",
+        "heading": "Pick what you want to change",
+        "paragraphs": [
+          "You can add a mask in the tool you’re already using. If you’re adjusting exposure, choose Main Object in Mask AI and the adjustment applies to the selected subject. Choose Background if you want to work on the area behind it. Both selections stay editable.",
+          "Imagine the handle on a mug blends into the table. Zoom in and check what the selection included. If it missed part of the handle, you can add that area to the mask. If it caught some of the tabletop through the handle, you can subtract that patch. A small adjustment makes it easier to spot a rough edge before it shows up in the finished photo."
+        ]
+      },
+      {
+        "id": "working-across-photos",
+        "heading": "Reuse an edit across a set of shots",
+        "paragraphs": [
+          "A small catalog rarely uses just one photo. You might have the same mug photographed straight on, from the side, and in a close-up. With the update, you can copy a mask to another photo. Luminar recalculates an AI mask for the new image, so the selection can follow the mug when it moves in the frame.",
+          "Spot-check the new selections before exporting a batch. A clear outline may need little cleanup. A glossy object or a subject close in color to the background is a good place to check the edges. If you only edit one or two photos at a time, the most useful change may simply be having the mask right next to the adjustment."
+        ]
+      },
+      {
+        "id": "availability",
+        "heading": "Who can use it?",
+        "paragraphs": [
+          "The update is in Luminar Neo 1.29.1 for Mac and Windows. If you already have the desktop app, use Check for updates to see what’s available to you. Skylum says subscribers get new app versions during their subscription. Owners with an older one-time license can check which version their account includes.",
+          "If you take your own product photos and often need to fix one part of a shot, try a real image from your catalog during Skylum’s trial. See how much time you spend correcting the mask. That’s a better test of whether it’s worth switching editors than how fast it selects the first object."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "name": "Skylum’s desktop release notes for Luminar Neo 1.29.1",
+        "url": "https://skylum.com/whats-new/luminar-neo"
+      },
+      {
+        "name": "Skylum’s desktop download, trial, and plan information",
+        "url": "https://skylum.com/luminar-download"
+      },
+      {
+        "name": "Skylum’s FAQ on license and version updates",
+        "url": "https://skylum.com/uk/luminar-faq/general"
+      }
+    ],
+    "faq": [
+      [
+        "What does Mask AI do in Luminar Neo?",
+        "Mask AI selects parts of a photo, such as the main object or background. Use that selection to limit an edit to those areas."
+      ],
+      [
+        "Can I adjust a mask that Luminar Neo created?",
+        "Yes. You can add to or subtract from the selection and adjust its edges before exporting the photo."
+      ],
+      [
+        "Can I copy an AI mask to a different photo?",
+        "Yes. In version 1.29.1 you can copy masks between photos. Luminar recalculates AI selections for the new image."
+      ],
+      [
+        "Which version of Luminar Neo has the new masking tools?",
+        "Skylum lists the changes in Luminar Neo 1.29.1 for Mac and Windows, released November 25, 2026."
+      ]
+    ]
   }
 ]
