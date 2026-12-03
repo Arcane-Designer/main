@@ -336,5 +336,65 @@
         "Skylum lists the changes in Luminar Neo 1.29.1 for Mac and Windows, released November 25, 2026."
       ]
     ]
+  },
+  {
+    "slug": "chatgpt-dots-plus",
+    "date": "2026-12-02",
+    "layout": "brief",
+    "category": "Tool update",
+    "title": "ChatGPT Plus is getting dots",
+    "summary": "OpenAI is rolling out assistants that can keep working between chats. A dot can watch for changes, pull together updates and bring work back for your review.",
+    "cover": "/assets/blog/chatgpt-dots-plus.jpg",
+    "lead": "If you’ve ever promised to follow up with a client and then lost the thread, that’s the kind of work a ChatGPT dot is meant to help with. On December 2, OpenAI began rolling out dots to ChatGPT Plus worldwide. You give a dot an ongoing job, and it can keep working on it between conversations.",
+    "sections": [
+      {
+        "id": "what-a-dot-does",
+        "heading": "What can a dot do?",
+        "paragraphs": [
+          "A dot has its own cloud computer and can work with the apps you choose to connect. It can remember what you’ve asked it to pay attention to, look for changes and come back with an update when it finds something worth your time.",
+          "Say you send proposals every week. You could ask your dot to check the proposal tracker for quotes that have been open for a week, flag any that already have a follow-up scheduled and draft a note for the rest. It’s a job with a clear finish line, and you can quickly check whether it picked the right people."
+        ]
+      },
+      {
+        "id": "one-job",
+        "heading": "Where it might save you time",
+        "paragraphs": [
+          "Think about a job you keep doing by opening three tabs and piecing together what changed. Before a client call, for instance, you could ask a dot to collect new comments from a shared project brief and pull out the decisions you still owe the client. Ask it to point to the original comment so you can check the context before the call.",
+          "You choose which apps it can use and can tell it when to ask before acting. For the proposal example, that could mean access to the tracker and instructions to bring the follow-up drafts back to you in ChatGPT. You can see the steps it took under Activity."
+        ]
+      },
+      {
+        "id": "rollout",
+        "heading": "Who can use it?",
+        "paragraphs": [
+          "The rollout adds dots to Plus and extends availability to the European Economic Area, the UK and Switzerland. OpenAI also lists Pro and both Business plans, and says dots are enabled by default for Enterprise. Plus access is rolling out gradually, so the option may take time to appear on your account.",
+          "If dots are available to you, you can find them in the ChatGPT app or open chatgpt.com/dots in a desktop browser. Work a dot passes to ChatGPT Work or Codex counts toward your existing limits for those tools."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "name": "OpenAI’s December 2 announcement",
+        "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/"
+      },
+      {
+        "name": "OpenAI’s guide to getting started with a dot",
+        "url": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot"
+      }
+    ],
+    "faq": [
+      [
+        "Are dots included with ChatGPT Plus?",
+        "Yes. OpenAI began rolling out dots to Plus worldwide on December 2, 2026. Access is arriving gradually, and usage limits apply."
+      ],
+      [
+        "Can a ChatGPT dot keep working after I close the chat?",
+        "Yes. It has its own cloud computer and can continue work between conversations, using the apps and access you’ve set up."
+      ],
+      [
+        "Can I review a dot’s work before it takes action?",
+        "You can use its Custom Instructions to specify when it should ask for approval, such as before sending an email. You can also review what it did under Activity."
+      ]
+    ]
   }
 ]
