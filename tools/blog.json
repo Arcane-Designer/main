@@ -396,5 +396,69 @@
         "You can use its Custom Instructions to specify when it should ask for approval, such as before sending an email. You can also review what it did under Activity."
       ]
     ]
+  },
+  {
+    "slug": "canva-craft-image-references",
+    "date": "2026-12-04",
+    "layout": "brief",
+    "category": "Tool update",
+    "title": "Canva Craft can design around your photos",
+    "summary": "Give Craft a product photo, a color swatch or a sketch in Dream Lab. It can use those references to lay out a design you can then edit in Canva.",
+    "cover": "/assets/blog/canva-craft-image-references.jpg",
+    "lead": "Say you have a good photo of a new product and need a graphic for its launch. You can now give Canva Craft that photo and a swatch of your brand colors, then ask it to build a layout around both. Canva added support for up to 12 reference images in a single prompt.",
+    "sections": [
+      {
+        "id": "what-changed",
+        "heading": "How Craft uses your images",
+        "paragraphs": [
+          "Craft is the image model you can select inside Canva’s Dream Lab. You can give each reference a different job. For a product announcement, ask it to feature the item in your first photo, take the background color from the second and leave space for your launch date. Canva says Craft plans where the pieces go before it generates an image.",
+          "The result can change details from the photos you supplied. If a draft gets the composition right but changes the packaging, keep the layout and place the original product photo in the design. Check labels and colors before using the graphic in an ad or on a product page."
+        ]
+      },
+      {
+        "id": "editing-in-canva",
+        "heading": "Edit the result in Canva",
+        "paragraphs": [
+          "When you have a draft you like, open the result in Canva. Magic Layers can separate parts of a flat image so you can edit the headline, move the product or adjust the background. A busy layout may take some cleanup after the split.",
+          "That’s useful if you need one graphic for a weekend sale and another for the next release. Once the image and text are separate, you can update the price or date without asking Craft to regenerate the whole graphic."
+        ]
+      },
+      {
+        "id": "availability",
+        "heading": "Where to find it",
+        "paragraphs": [
+          "From the Canva home page, open Dream Lab in the left sidebar, choose Craft and add the images to your prompt. Canva says image referencing is available globally. How much you can generate depends on your plan’s AI allowance, which also covers tools like Magic Layers.",
+          "Two references are enough to see whether it helps with a job you already have. Start with one clear product photo and one brand swatch so you can judge the layout without having to sort through a dozen competing ideas."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "name": "Canva’s announcement about Craft image references",
+        "url": "https://www.canva.com/newsroom/news/canva-craft-image-references/"
+      },
+      {
+        "name": "Canva’s guide to Magic Layers",
+        "url": "https://www.canva.com/design-school/resources/how-to-edit-flat-images-with-magic-layers/"
+      },
+      {
+        "name": "Canva Help Center on AI allowances",
+        "url": "https://www.canva.com/help/ai-access/"
+      }
+    ],
+    "faq": [
+      [
+        "How many reference images can Canva Craft use?",
+        "Canva says you can attach up to 12 images to a prompt, including product photos, sketches and color palettes."
+      ],
+      [
+        "Can I edit the text in a Canva Craft image?",
+        "Open the image in Canva and use Magic Layers to turn parts of it into editable elements. Check the converted text and fine details before you publish."
+      ],
+      [
+        "Where do I add reference images in Canva?",
+        "Open Dream Lab from the Canva home page, select Craft and add your images to the prompt."
+      ]
+    ]
   }
 ]
