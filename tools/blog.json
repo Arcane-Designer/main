@@ -460,5 +460,65 @@
         "Open Dream Lab from the Canva home page, select Craft and add your images to the prompt."
       ]
     ]
+  },
+  {
+    "slug": "cursor-slack-team-agents",
+    "date": "2026-12-07",
+    "layout": "brief",
+    "category": "Tool update",
+    "title": "Cursor’s Slack agent can take team feedback",
+    "summary": "Teammates on the same Cursor team can now give an agent feedback while it works. In Slack, the app you used to tag as @Cursor is now @Build.",
+    "cover": "/assets/blog/cursor-slack-team-agents.jpg",
+    "lead": "Say your developer asks Cursor to tidy up a pricing page, and your designer spots a problem with the mobile layout before the work is done. With Cursor’s December 7 update, the designer can give the same agent that feedback in Slack, provided they’re on the same Cursor team and have access to the site’s code.",
+    "sections": [
+      {
+        "id": "what-changed",
+        "heading": "What changed in Slack",
+        "paragraphs": [
+          "You could already start a Cursor Cloud Agent from Slack. The change is how teammates can join in while it works. An eligible teammate can reply with new context, get progress updates in the thread and continue working with the same agent. Cursor also renamed its Slack app to Build and switched the mention to @Build. If the app is already installed, Cursor says there’s no need to install it again.",
+          "The pricing page is a good example of where this helps. The developer can point the agent to the right page and the designer can ask it to keep the primary button above the price on phones. The team can check the proposed changes together before they go live."
+        ]
+      },
+      {
+        "id": "whose-access",
+        "heading": "Whose access does it use?",
+        "paragraphs": [
+          "The agent normally runs under a team-owned account in shared channels. When someone gives it a follow-up, that person’s access and usage billing apply to their turn. If the agent needs permission, the request goes to the person directing that step.",
+          "That matters if a contractor needs to weigh in. Being in the Slack thread doesn’t grant access to the agent. Cursor requires teammates to be on the same team and already have access to the repository, which is where the site’s code is stored."
+        ]
+      },
+      {
+        "id": "who-can-use-it",
+        "heading": "Who can use it?",
+        "paragraphs": [
+          "For Slack, you’ll need the Build app connected to your workspace and access to the repository you want the agent to work on. In Cloud Agents settings, check that Team Followups allows teammates to join. If you’re setting up the Slack app for the first time, the vendor’s guide also calls for enabling usage-based pricing.",
+          "It’s most useful for teams already discussing site changes in Slack. One small change with feedback from two people is enough to tell whether keeping the work in the thread helps."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "name": "Cursor’s December 7 release notes",
+        "url": "https://cursor.com/changelog/multiplayer-slack"
+      },
+      {
+        "name": "Grok Build’s Slack setup and team follow-up guide",
+        "url": "https://docs.grok.com/build/agents-window/integrations/slack"
+      }
+    ],
+    "faq": [
+      [
+        "What happened to @Cursor in Slack?",
+        "The Slack app was renamed to Build on December 7. Use @Build in Slack. The existing app can stay installed."
+      ],
+      [
+        "Can anyone in a Slack channel steer the agent?",
+        "No. Teammates need to be on the same Cursor team, have access to the repository and be allowed to follow up under the team’s settings."
+      ],
+      [
+        "Does the update work outside Slack?",
+        "Cursor also lists Microsoft Teams, Linear, GitHub and Jira as shared places where teammates can work with Cloud Agents."
+      ]
+    ]
   }
 ]
