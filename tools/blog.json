@@ -520,5 +520,64 @@
         "Cursor also lists Microsoft Teams, Linear, GitHub and Jira as shared places where teammates can work with Cloud Agents."
       ]
     ]
+  },
+  {
+    "slug": "gemini-nano-banana-3-image-editing",
+    "date": "2026-12-09",
+    "layout": "brief",
+    "category": "Model launch",
+    "title": "Gemini can edit one object at a time",
+    "summary": "Google’s Nano Banana 3 adds a way to select individual objects in Gemini’s image editor. You can also turn part of a photo into a transparent PNG.",
+    "cover": "/assets/blog/gemini-nano-banana-3-image-editing.jpg",
+    "lead": "You’ve got a good product photo, but there’s a stray tag on the table. In Gemini’s updated image editor, you can point to the tag and ask Gemini to remove it. Google began rolling out the editor on December 8 alongside its new image model, Nano Banana 3.",
+    "sections": [
+      {
+        "id": "select-what-changes",
+        "heading": "Pick what you want to change",
+        "paragraphs": [
+          "Open a picture in Gemini and choose Select in the editor. Gemini can identify individual objects, giving you a way to point to the part you mean. You can also click and hold an area to target it. For the product photo, select the tag and ask Gemini to remove it while keeping the product and its label the same.",
+          "This is a useful first test because it’s easy to compare with the original. Zoom in on the label, the edges of the product and the shadow where the tag used to be. If a detail has changed, you’ll see it before the image goes on your shop page."
+        ]
+      },
+      {
+        "id": "transparent-cutouts",
+        "heading": "Reuse a product cutout",
+        "paragraphs": [
+          "You can also ask Gemini to extract an object onto a transparent background. Google says you can download the result as a transparent PNG, so the original backdrop doesn’t come along when you drop the product onto a flyer or banner.",
+          "Try the cutout on both a light and a dark background. A faint edge that blends into one can stand out on the other. Keep the original photo handy for comparison."
+        ]
+      },
+      {
+        "id": "availability",
+        "heading": "Who can try it?",
+        "paragraphs": [
+          "Google says Nano Banana 3 is available to signed-in Gemini users 18 and older in supported locations and languages, including on free accounts. How much you can generate depends on your plan. The new image experience began rolling out with the model, so the editor may look different while the update reaches your account."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "name": "Google’s announcement about the new Gemini image editor",
+        "url": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/"
+      },
+      {
+        "name": "Gemini Help on selecting objects and exporting transparent images",
+        "url": "https://support.google.com/gemini/answer/14286560?hl=en"
+      }
+    ],
+    "faq": [
+      [
+        "Can I use Nano Banana 3 without a paid Gemini plan?",
+        "Yes. Eligible signed-in users 18 and older can try it in Gemini. Usage limits depend on your subscription."
+      ],
+      [
+        "Can I edit a photo I already have?",
+        "Yes. Upload the photo to Gemini and describe the edit you want. In the new image editor, the Select tool lets you point to a particular object."
+      ],
+      [
+        "Can Gemini save a picture with no background?",
+        "Yes. Ask for a transparent background or ask Gemini to extract an object onto one. Google says the downloaded image will be a transparent PNG."
+      ]
+    ]
   }
 ]
