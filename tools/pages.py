@@ -891,7 +891,7 @@ SELLER = 'Gumroad'   # checkout provider named on the legal pages; change when t
 REFUND_DAYS = 14
 LEGAL = {
     'refund': ('Refund Policy', 'Our 14-day refund policy for Arcane Designer AI kits.', f"""
-<p>If a kit isn&rsquo;t right for you, email us within {REFUND_DAYS} days of your purchase and we&rsquo;ll refund it in full. You don&rsquo;t need to give a reason.</p>
+<p>If a kit isn&rsquo;t right for you, email us within {REFUND_DAYS} days of your purchase and we&rsquo;ll refund it in full. Just tell us what didn&rsquo;t work for you, so we can make the kits better. Refunds are limited to one per customer.</p>
 <h2>How to ask for a refund</h2>
 <p>Email <a href="mailto:{EMAIL}">{EMAIL}</a> with the email address you used at checkout and the kit you bought. You can also reply to your order receipt. We usually answer within two business days.</p>
 <h2>How refunds are paid</h2>
@@ -908,7 +908,7 @@ LEGAL = {
 <h2>Your license</h2>
 <p>When you buy a kit, you get a personal license to use it for your own work and your own business. You may use the prompts and anything you make with them however you like. Please don&rsquo;t resell, share or publish the kit files themselves. If you buy a kit for your team, everyone on that team may use it.</p>
 <h2>Refunds</h2>
-<p>See our <a href="/refund/">refund policy</a>. In short: {REFUND_DAYS} days, no questions asked.</p>
+<p>See our <a href="/refund/">refund policy</a>. In short: {REFUND_DAYS} days, and just tell us what didn&rsquo;t work.</p>
 <h2>AI tools and results</h2>
 <p>The kits teach you to use third-party AI tools such as ChatGPT, Claude and Gemini. Those tools are run by other companies, they change often, and their own terms and prices apply. We don&rsquo;t control them. AI can be wrong, so check what it makes before you use it. We teach skills; we don&rsquo;t promise any particular result, income or job outcome.</p>
 <h2>Our content</h2>
