@@ -5,7 +5,7 @@ Edit copy and prices here, then re-run. The generated index.html files are what 
 Pages live in folders (/kits/, /free-guide/ ...) so addresses stay clean. contact.html keeps its old name."""
 import json, math, os, re, shutil
 
-V = '78'                      # bump after CSS/JS changes so browsers refetch
+V = '79'                      # bump after CSS/JS changes so browsers refetch
 BASE = 'https://arcanedesigner.com'
 EMAIL = 'nathan@arcanedesigner.com'
 LINKEDIN_BIZ = 'https://www.linkedin.com/company/arcane-designer/'
@@ -115,7 +115,7 @@ def footer():
         <div class="foot-col"><b>Get in touch</b><a href="/contact">Contact</a><a href="{LINKEDIN_BIZ}" target="_blank" rel="noopener">LinkedIn</a></div>
       </div>
     </div>
-    <div class="foot-base"><span>&copy; <span id="year">2026</span> Arcane Designer LLC</span></div>
+    <div class="foot-base"><span>&copy; <span id="year">2026</span> Arcane Designer LLC</span><nav class="foot-legal" aria-label="Legal"><a href="/refund/">Refund policy</a><a href="/terms/">Terms</a><a href="/privacy/">Privacy</a></nav></div>
   </div>
 </footer>
 <script src="/js/site.js?v={V}" defer></script>
@@ -179,7 +179,7 @@ def hexsvg(label='Six pieces'):
         rot = 28 if k % 2 else -28
         top = ' '.join(f'{x:.1f},{y:.1f}' for x, y in tri)
         bev = ' '.join(f'{cx + (x - cx) * .82:.1f},{cy + (y - cy) * .82:.1f}' for x, y in tri)
-        groups.append((cy, f'<g class="tri" data-i="{k}" style="--tx:{tx:.0f}px;--ty:{ty:.0f}px;--rot:{rot}deg">{"".join(side)}<polygon class="top" points="{top}" fill="{tops[k]}"/><polygon class="gloss" points="{top}" fill="url(#hg-gloss)"/><polygon class="bevel" points="{bev}"/><text x="{cx:.1f}" y="{cy:.1f}">{k + 1}</text></g>'))
+        groups.append((cy, f'<g class="tri" data-i="{k}" style="--tx:{tx:.0f}px;--ty:{ty:.0f}px;--rot:{rot}deg">{"".join(side)}<polygon class="top" points="{top}" fill="{tops[k]}"/><polygon class="gloss" points="{top}" fill="url(#hg-gloss)"/><polygon class="bevel" points="{bev}"/><text x="{cx:.1f}" y="{cy:.1f}" aria-hidden="true">{k + 1}</text></g>'))
     groups.sort(key=lambda g: g[0])
     outline = ' '.join(f'{x:.1f},{y:.1f}' for x, y in pts)
     return f'''<svg class="hexbuild" viewBox="0 0 400 420" role="img" aria-label="{label}">
@@ -884,6 +884,75 @@ ct += f'''<section class="intro glow contact-intro">
 '''
 ct += footer()
 write('/contact', ct)
+
+# ================================================================ legal (refund, terms, privacy)
+LEGAL_UPDATED = 'December 11, 2026'
+SELLER = 'Gumroad'   # checkout provider named on the legal pages; change when the provider is chosen
+REFUND_DAYS = 14
+LEGAL = {
+    'refund': ('Refund Policy', 'Our 14-day refund policy for Arcane Designer AI kits.', f"""
+<p>If a kit isn&rsquo;t right for you, email us within {REFUND_DAYS} days of your purchase and we&rsquo;ll refund it in full. Just tell us what didn&rsquo;t work for you, so we can make the kits better. Refunds are limited to one per customer.</p>
+<h2>How to ask for a refund</h2>
+<p>Email <a href="mailto:{EMAIL}">{EMAIL}</a> with the email address you used at checkout and the kit you bought. You can also reply to your order receipt. We usually answer within two business days.</p>
+<h2>How refunds are paid</h2>
+<p>Our checkout is run by {SELLER}, our reseller and merchant of record. Refunds go back to the card or account you paid with. Your bank may take 5 to 10 business days to show it.</p>
+<h2>The Complete Bundle</h2>
+<p>The bundle is refunded as one purchase, under the same {REFUND_DAYS}-day window.</p>
+<h2>After a refund</h2>
+<p>Once a purchase is refunded, your license to use that kit ends. Please delete the files you downloaded.</p>
+"""),
+    'terms': ('Terms of Use', 'The terms for using arcanedesigner.com and buying Arcane Designer AI kits.', f"""
+<p>These terms cover arcanedesigner.com and the kits sold on it by Arcane Designer LLC, a company in Spokane, Washington (&ldquo;we&rdquo; or &ldquo;us&rdquo;). By using the site or buying a kit, you agree to them.</p>
+<h2>Buying a kit</h2>
+<p>Our order process is run by our online reseller, {SELLER}, which is the merchant of record for every order. {SELLER} handles payment, sales tax and VAT, and customer service questions about billing and returns. Its own terms apply to the purchase itself. Prices are in US dollars and are one-time payments.</p>
+<h2>Your license</h2>
+<p>When you buy a kit, you get a personal license to use it for your own work and your own business. You may use the prompts and anything you make with them however you like. Please don&rsquo;t resell, share or publish the kit files themselves. If you buy a kit for your team, everyone on that team may use it.</p>
+<h2>Refunds</h2>
+<p>See our <a href="/refund/">refund policy</a>. In short: {REFUND_DAYS} days, and just tell us what didn&rsquo;t work.</p>
+<h2>AI tools and results</h2>
+<p>The kits teach you to use third-party AI tools such as ChatGPT, Claude and Gemini. Those tools are run by other companies, they change often, and their own terms and prices apply. We don&rsquo;t control them. AI can be wrong, so check what it makes before you use it. We teach skills; we don&rsquo;t promise any particular result, income or job outcome.</p>
+<h2>Our content</h2>
+<p>The site, the kits, Arc the mascot and the Arcane Designer name and logo belong to Arcane Designer LLC.</p>
+<h2>Limits</h2>
+<p>The site and kits are provided as they are. To the extent the law allows, we aren&rsquo;t liable for indirect losses, and our total liability for any claim is limited to what you paid us for the kit involved.</p>
+<h2>Changes and law</h2>
+<p>We may update these terms; the date below shows the latest version. These terms are governed by the laws of the State of Washington, USA.</p>
+<h2>Contact</h2>
+<p><a href="mailto:{EMAIL}">{EMAIL}</a></p>
+"""),
+    'privacy': ('Privacy Policy', 'What Arcane Designer collects, why, and the choices you have.', f"""
+<p>This policy explains what Arcane Designer LLC collects when you use arcanedesigner.com or buy a kit, and what we do with it. We don&rsquo;t sell your personal information.</p>
+<h2>What we collect</h2>
+<ul>
+<li><b>When you buy a kit or get the free guide:</b> your name, email address and order details. Checkout is run by {SELLER}, our merchant of record. {SELLER} and its payment processors handle your card or payment details; we never see them.</li>
+<li><b>When you use the contact form:</b> your name, email and message. The form is run by Formspree.</li>
+<li><b>When you browse the site:</b> basic usage data, such as pages visited, device type and how you found us, through analytics and advertising cookies (Google Analytics and the Meta Pixel).</li>
+</ul>
+<h2>How we use it</h2>
+<p>To deliver what you bought or asked for, answer your messages, send you emails about the kits and the free guide, and see which pages and ads work so we can improve them. Every marketing email has an unsubscribe link.</p>
+<h2>Who we share it with</h2>
+<p>Only the services that run the site for us: {SELLER} (checkout, delivery and email), Formspree (contact form), Google (analytics), Meta (ad measurement) and GitHub (site hosting). Each handles data under its own privacy policy. We may also share information when the law requires it.</p>
+<h2>Cookies and your choices</h2>
+<p>You can block or delete cookies in your browser settings, and you can opt out of Google Analytics with Google&rsquo;s opt-out add-on. You can ask us to see, correct or delete the personal information we hold about you by emailing <a href="mailto:{EMAIL}">{EMAIL}</a>.</p>
+<h2>Children</h2>
+<p>The site isn&rsquo;t meant for children under 13, and we don&rsquo;t knowingly collect their information.</p>
+<h2>Changes</h2>
+<p>If we change this policy, we&rsquo;ll update the date below.</p>
+"""),
+}
+for slug, (title, desc, body) in LEGAL.items():
+    lg = head(f'{title} | Arcane Designer', desc, f'/{slug}/')
+    lg += header(f'/{slug}/')
+    lg += f'''<section class="sec legal">
+  <div class="wrap legal-wrap">
+    <h1>{title}</h1>
+    {body}
+    <p class="muted small">Last updated {LEGAL_UPDATED}.</p>
+  </div>
+</section>
+'''
+    lg += footer()
+    write(f'/{slug}/', lg)
 
 # ================================================================ 404
 nf = head('Page Not Found | Arcane Designer', 'This page does not exist.', '/404', noindex=True)

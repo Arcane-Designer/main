@@ -1019,3 +1019,12 @@ p { text-wrap: pretty; }
   .blog-settings > div { padding: 15px 0; }
   .blog-settings > div + div { border-top: 1px solid var(--article-line); border-left: 0; padding-left: 0; }
 }
+
+/* ---- legal pages (refund, terms, privacy) ---- */
+.legal-wrap { max-width: calc(760px + 2 * var(--gut)); display: grid; gap: 16px; }
+.legal h1 { font-size: clamp(2.2rem, 1.6rem + 2.4vw, 3.4rem); margin-bottom: 8px; }
+.legal h2 { font-size: 1.35rem; margin-top: 22px; }
+.legal ul { display: grid; gap: 10px; padding-left: 1.2em; }
+.legal a { text-decoration: underline; }
+.foot-base { display: flex; flex-wrap: wrap; gap: 10px 24px; justify-content: space-between; }
+.foot-legal { display: flex; gap: 18px; flex-wrap: wrap; }
