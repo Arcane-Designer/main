@@ -579,5 +579,64 @@
         "Yes. Ask for a transparent background or ask Gemini to extract an object onto one. Google says the downloaded image will be a transparent PNG."
       ]
     ]
+  },
+  {
+    "slug": "canva-cora-campaign-drafts",
+    "date": "2026-12-11",
+    "layout": "brief",
+    "category": "New feature",
+    "title": "Canva’s Cora can draft a whole campaign",
+    "summary": "Give Canva’s new assistant one brief and ask for a flyer, an email and a social post. It can build all three as editable pages in one design.",
+    "cover": "/assets/blog/canva-cora-campaign-drafts.jpg",
+    "lead": "A Saturday pottery workshop can take three pieces to promote. There’s a flyer for the shop window, a post for Instagram and an email to past attendees. Canva started rolling out Cora on December 8, and the new assistant can draft those pieces from one brief inside Canva.",
+    "sections": [
+      {
+        "id": "one-brief",
+        "heading": "One brief, several formats",
+        "paragraphs": [
+          "Earlier versions of Canva AI usually generated one kind of design at a time. Cora can put pages of different types in the same Canva design, so the workshop flyer and social post can start from the same information. The pages are editable, and you can invite a teammate to work on them with you.",
+          "This is worth a look when you already have the details and need a few pieces to look like they belong together. If you have a photo of what people will make and a Brand Kit in Canva, you can give Cora both to work from."
+        ]
+      },
+      {
+        "id": "review-the-drafts",
+        "heading": "Check the details together",
+        "paragraphs": [
+          "For the workshop, give Cora the date, start time, price and signup link you want people to use. Ask for a flyer and a square post first. Open them side by side and see whether the main detail people need, like when the class starts, is easy to find in both.",
+          "Canva says Cora checks for layout problems like text that doesn’t fit. Read the event details yourself before anything goes out. If the square version is cramped, you can trim the copy on that page in the editor and keep the longer description on the flyer."
+        ]
+      },
+      {
+        "id": "availability",
+        "heading": "Where to find Cora",
+        "paragraphs": [
+          "Canva confirms the rollout includes Free and Pro users worldwide. It’s gradual, so look for Cora on your Canva homepage or inside a design. If your account still shows Canva AI, Cora may not have reached you yet."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "name": "Canva’s announcement introducing Cora",
+        "url": "https://www.canva.com/newsroom/news/cora-ai-creative-partner/"
+      },
+      {
+        "name": "Canva Help on Cora, access and editing",
+        "url": "https://www.canva.com/help/using-cora/"
+      }
+    ],
+    "faq": [
+      [
+        "Can I try Cora on Canva Free?",
+        "Yes. Canva says Free and Pro are included in the worldwide rollout. Check your account to see whether Cora is available yet."
+      ],
+      [
+        "Can I edit the designs Cora makes?",
+        "Yes. Cora creates editable Canva pages, so you can change the text, swap a photo or move elements in the editor."
+      ],
+      [
+        "Can I use Cora in a Canva design I already made?",
+        "Yes. Once it’s available in your account, you can open Cora from an existing Canva design as well as from the homepage."
+      ]
+    ]
   }
 ]
