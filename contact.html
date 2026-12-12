@@ -1,49 +1,122 @@
 <!doctype html>
-<html lang="en" class="no-js">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Contact | Arcane Designer</title>
-<meta name="description" content="Send Arcane Designer a message about a kit, the AI Monday podcast or anything else.">
+<meta name="description" content="Send Arcane Designer a message about a course, training for your team or anything else. We read every message and reply by email.">
 <link rel="canonical" href="https://arcanedesigner.com/contact">
+<meta property="og:site_name" content="Arcane Designer">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Contact | Arcane Designer">
-<meta property="og:description" content="Send Arcane Designer a message about a kit, the AI Monday podcast or anything else.">
+<meta property="og:description" content="Send Arcane Designer a message about a course, training for your team or anything else. We read every message and reply by email.">
 <meta property="og:url" content="https://arcanedesigner.com/contact">
 <meta property="og:image" content="https://arcanedesigner.com/assets/og.png">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#0c0b11">
+<meta name="theme-color" content="#f5f8fc">
+<link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" href="/favicon-32x32.png" sizes="32x32" type="image/png">
-<link rel="icon" href="/favicon-48x48.png" sizes="48x48" type="image/png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Figtree:wght@400;500;600;700&family=Archivo:wdth,wght@62..125,400..900&display=swap">
-<link rel="stylesheet" href="/css/site.css?v=78">
-<script>document.documentElement.className='js'</script>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Figtree:wght@400;500;600;700&family=Archivo:wdth,wght@90..112,500..800&display=swap">
+<link rel="stylesheet" href="/css/site.css?v=6">
+<style>
+@keyframes up { to { opacity: 1; transform: none; } }
+.ct { margin-top: -84px; padding: calc(84px + clamp(50px, 6vw, 90px)) 0 clamp(80px, 9vw, 120px); position: relative; overflow: hidden; background: radial-gradient(40% 70% at 92% 10%, rgba(255,107,147,.12), transparent 70%),
+  radial-gradient(40% 70% at 0% 0%, rgba(35,141,187,.1), transparent 70%),
+  radial-gradient(50% 60% at 50% 120%, rgba(8,216,160,.12), transparent 70%),
+  linear-gradient(180deg, #f5f8fc, #fff); }
+.ct-grid { display: grid; grid-template-columns: .85fr 1.15fr; gap: clamp(36px, 6vw, 90px); align-items: start; }
+.ct-copy { display: grid; gap: 22px; position: relative; }
+.js .ct-copy > * { opacity: 0; transform: translateY(18px); animation: up .9s var(--ease) forwards; }
+.js .ct-copy > :nth-child(2) { animation-delay: .1s; } .js .ct-copy > :nth-child(3) { animation-delay: .2s; }
+.ct-side { display: flex; align-items: center; gap: clamp(10px, 1.6vw, 20px); margin-top: 6px; }
+.ways { display: grid; gap: 10px; padding-bottom: 12%; }
+.way { display: flex; align-items: center; gap: 11px; padding: 9px 18px 9px 9px; border-radius: 16px; white-space: nowrap; background: #fff; box-shadow: var(--shadow-sm), inset 0 0 0 1px var(--line); text-decoration: none; color: inherit; transition: transform .25s var(--ease), box-shadow .25s; }
+a.way:hover { transform: translateY(-2px); box-shadow: var(--shadow), inset 0 0 0 1px var(--line); }
+.way .ic { width: 34px; height: 34px; flex: none; border-radius: 11px; display: grid; place-items: center; background: var(--ic); color: var(--icc); }
+.way .ic svg { width: 17px; height: 17px; stroke: currentColor; fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.way .ic svg.fill { fill: currentColor; stroke: none; }
+.way b { display: block; font-weight: 700; }
+.ct-arc { width: clamp(150px, 15vw, 200px); flex: none; filter: drop-shadow(0 20px 14px rgba(24,22,58,.18)); }
+.form-card { position: relative; padding: clamp(26px, 4vw, 42px); border-radius: 28px; background: #fff; box-shadow: var(--shadow-lg), inset 0 0 0 1px var(--line); display: grid; gap: 20px; }
+.js .form-card { opacity: 0; transform: translateY(24px); animation: up 1s var(--ease) forwards .2s; }
+.f-hx { position: absolute; width: var(--s); filter: drop-shadow(0 12px 14px rgba(24,22,58,.18)); animation: drift 9s ease-in-out infinite alternate; animation-delay: var(--dl, 0s); pointer-events: none; }
+.row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.field { display: grid; gap: 8px; border: 0; padding: 0; margin: 0; min-width: 0; }
+.field label, .field legend { font-weight: 650; font-size: .95rem; padding: 0; }
+.opt { color: var(--ink-3); font-weight: 500; }
+.field input, .field textarea { width: 100%; font: 400 1rem/1.5 var(--body); color: var(--ink); padding: 13px 15px; border-radius: 14px; border: 0; background: var(--soft); box-shadow: inset 0 0 0 1.5px transparent; transition: box-shadow .2s, background .2s; }
+.field input:hover, .field textarea:hover { background: var(--soft-2); }
+.field input:focus, .field textarea:focus { outline: none; background: #fff; box-shadow: inset 0 0 0 1.5px var(--blue), 0 0 0 4px rgba(35,141,187,.14); }
+.field textarea { min-height: 150px; resize: vertical; }
+.choices { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 2px; }
+.choices label { position: relative; cursor: pointer; }
+.choices input { position: absolute; opacity: 0; pointer-events: none; }
+.choices span { display: inline-flex; align-items: center; gap: 8px; padding: 10px 15px; border-radius: 999px; background: var(--soft); font-weight: 600; font-size: .94rem; color: var(--ink-2); transition: background .2s, color .2s, box-shadow .2s; }
+.choices span::before { content: ""; width: 9px; height: 9px; border-radius: 50%; box-shadow: inset 0 0 0 1.5px var(--line-2); transition: background .2s, box-shadow .2s; }
+.choices label:hover span { background: var(--soft-2); }
+.choices input:checked + span { background: #e4f8f0; color: var(--teal-ink); box-shadow: inset 0 0 0 1.5px rgba(8,216,160,.6); }
+.choices input:checked + span::before { background: var(--teal); box-shadow: 0 0 0 3px rgba(8,216,160,.25); }
+.choices input:focus-visible + span { outline: 3px solid var(--blue); outline-offset: 2px; }
+.hp { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
+.form-foot { display: flex; align-items: center; gap: 16px; flex-wrap: wrap; }
+.form-foot small { color: var(--ink-3); font-size: .9rem; }
+.form-status { padding: 14px 16px; border-radius: 14px; font-weight: 600; }
+.form-status.ok { background: #e4f8f0; color: var(--teal-ink); }
+.form-status.err { background: #ffeef3; color: var(--pink-ink); }
+@media (max-width: 900px) { .ct-grid { grid-template-columns: 1fr; }
+  .ct-copy { grid-template-columns: minmax(0, 1fr) auto; grid-template-rows: auto 1fr; column-gap: clamp(20px, 4vw, 40px); align-items: start; }
+  .ct-side { align-self: center; }
+  .ct-copy h1, .ct-copy .lead { grid-column: 1; }
+  .ct-side { grid-column: 2; grid-row: 1 / span 2; margin: 0; }
+  .ct-arc { width: 130px; } }
+@media (max-width: 740px) { .ct-copy { grid-template-columns: 1fr; } .ct-side { grid-column: 1; grid-row: auto; }
+  .ct-arc { display: none; } .ways { padding-bottom: 0; display: flex; flex-wrap: wrap; gap: 10px; } }
+@media (max-width: 600px) { .row { grid-template-columns: 1fr; } .form-foot .btn { width: 100%; } }
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://arcanedesigner.com/"}, {"@type": "ListItem", "position": 2, "name": "Contact", "item": "https://arcanedesigner.com/contact"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ContactPage", "url": "https://arcanedesigner.com/contact", "name": "Contact Arcane Designer", "about": {"@id": "https://arcanedesigner.com/#org"}}</script>
+<script src="/js/site.js?v=6"></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<header class="site-head">
-  <div class="wrap head-row">
-    <a class="brand" href="/" aria-label="Arcane Designer home"><span class="mark3d" aria-hidden="true"><img class="hx" data-h="b" src="/assets/brand/hex-blue.webp" alt="" width="64" height="64"><img class="hx" data-h="p" src="/assets/brand/hex-pink.webp" alt="" width="64" height="64"><img class="hx" data-h="t" src="/assets/brand/hex-teal.webp" alt="" width="64" height="64"></span><span class="word">Arcane Designer</span></a>
-    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav" aria-label="Menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h10"/></svg></button>
-    <nav class="nav" id="nav" aria-label="Main"><a href="/kits/">Kits</a><a href="/podcast/">Podcast</a><a href="/blog/">Blog</a><a href="/questions/">Questions</a><a href="/about/">About</a><a class="btn " href="/free-guide/"><span>Free guide</span></a></nav>
-  </div>
-</header>
-<main id="main">
-<section class="intro glow contact-intro">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="star" viewBox="0 0 20 20"><path fill="currentColor" d="M10 1.6l2.47 5.3 5.8.68-4.28 3.97 1.13 5.73L10 14.42l-5.12 2.86 1.13-5.73L1.73 7.58l5.8-.68z"/></symbol>
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7"/></symbol>
+  </defs>
+</svg>
+
+<header class="site-head" id="head">
   <div class="wrap">
-    <img src="/assets/arc/presents-floor.webp" alt="" width="499" height="900" data-anim="left">
-    <div data-anim="up">
-      <h1>Say hello.</h1>
-      <p class="big">Questions about a kit, an idea for the podcast or something you want us to cover? We read everything.</p>
+    <div class="head-bar">
+      <a class="brand" href="/" aria-label="Arcane Designer home"><span class="mark3d" aria-hidden="true"><img class="hx" data-h="b" src="/assets/hex-blue.webp" alt=""><img class="hx" data-h="p" src="/assets/hex-pink.webp" alt=""><img class="hx" data-h="t" src="/assets/hex-teal.webp" alt=""></span><span class="word">Arcane Designer</span></a>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav" aria-label="Menu"><span></span></button>
+      <nav class="nav" id="nav" aria-label="Main"><div class="nav-dd"><a class="dd-top" href="/courses/" aria-haspopup="true" aria-expanded="false">Courses <svg viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg></a><div class="dd-panel"><a class="dd-item" href="/courses/ai-for-marketing/"><img src="/assets/hex-teal.webp" alt=""><span><b>AI for Marketing</b><small>Posts, emails and ads with AI</small></span></a><a class="dd-all" href="/courses/">See all courses <svg><use href="#arrow"/></svg></a></div></div><a href="/blog/">Blog</a><a href="/questions/">Questions</a><a href="/about/">About</a><a class="btn" href="/courses/ai-for-marketing/">Start learning</a></nav>
     </div>
   </div>
-</section>
-<section class="sec" style="padding-top:0">
-  <div class="wrap">
-    <form class="form form-card contact-form" action="https://formspree.io/f/xjyweyne" method="post" data-form="contact" data-thanks="Thanks, it came through. We&rsquo;ll get back to you soon." data-anim="up">
+</header>
+
+<main id="main">
+<section class="ct">
+  <div class="wrap ct-grid">
+    <div class="ct-copy">
+      <h1>Say hello.</h1>
+      <p class="lead">Questions about a course, training for your team or something you&rsquo;d like us to cover? We read every message and reply by email.</p>
+      <div class="ct-side">
+        <img class="ct-arc" src="/assets/presents.webp" alt="" aria-hidden="true">
+        <div class="ways">
+          <a class="way" href="/questions/"><span class="ic" style="--ic:#ecfbf5;--icc:#037a5b"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.7.3-1 .9-1 1.7M12 17h.01"/></svg></span><b>Common questions</b></a>
+          <a class="way" href="https://www.linkedin.com/company/arcane-designer/" target="_blank" rel="noopener"><span class="ic" style="--ic:#e6f3fa;--icc:#1b6f94"><svg class="fill" viewBox="0 0 24 24"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.06c.53-1 1.83-2.06 3.77-2.06 4.03 0 4.77 2.65 4.77 6.1V21h-4v-5.1c0-1.22-.02-2.78-1.7-2.78-1.7 0-1.96 1.33-1.96 2.7V21h-4z"/></svg></span><b>LinkedIn</b></a>
+        </div>
+      </div>
+    </div>
+    <form class="form-card" action="https://formspree.io/f/xjyweyne" method="post" data-form="contact" data-thanks="Thanks, it came through. We&rsquo;ll get back to you soon.">
+      <img class="f-hx" src="/assets/hex-teal.webp" alt="" aria-hidden="true" style="--s:58px;right:-22px;top:-22px;--r:-10deg">
+      <img class="f-hx" src="/assets/hex-pink.webp" alt="" aria-hidden="true" style="--s:36px;left:-16px;bottom:18%;--r:12deg;--dl:-4s">
       <div class="row">
         <div class="field"><label for="c-name">Your name</label><input id="c-name" name="name" autocomplete="name" required></div>
         <div class="field"><label for="c-email">Email</label><input id="c-email" name="email" type="email" autocomplete="email" required></div>
@@ -51,36 +124,62 @@
       <fieldset class="field">
         <legend>What&rsquo;s it about? <span class="opt">(optional)</span></legend>
         <div class="choices">
-          <label><input type="radio" name="topic" value="A kit"> A kit</label>
-          <label><input type="radio" name="topic" value="The podcast"> The podcast</label>
-          <label><input type="radio" name="topic" value="Something else"> Something else</label>
+          <label><input type="radio" name="topic" value="A course"><span>A course</span></label>
+          <label><input type="radio" name="topic" value="Training for my team"><span>Training for my team</span></label>
+          <label><input type="radio" name="topic" value="Something else"><span>Something else</span></label>
         </div>
       </fieldset>
       <div class="field"><label for="c-msg">Message</label><textarea id="c-msg" name="message" required></textarea></div>
       <input class="hp" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
-      <div class="form-foot"><button class="btn" type="submit"><span>Send message</span></button></div>
+      <div class="form-foot"><button class="btn" type="submit">Send message <svg><use href="#arrow"/></svg></button></div>
       <div class="form-status" role="status" tabindex="-1" hidden></div>
     </form>
   </div>
 </section>
 </main>
+
 <footer class="site-foot">
+  <div class="foot-hx" aria-hidden="true">
+    <img src="/assets/hex-teal.webp" alt="" style="--s:120px;right:120px;bottom:40px;--r:-10deg">
+    <img src="/assets/hex-blue.webp" alt="" style="--s:80px;right:70px;bottom:170px;--r:8deg;--dl:-3s">
+    <img src="/assets/hex-pink.webp" alt="" style="--s:100px;right:24px;bottom:10px;--r:16deg;--dl:-6s">
+  </div>
   <div class="wrap">
     <div class="foot-row">
       <div class="foot-brand">
-        <a class="brand" href="/"><span class="mark3d" aria-hidden="true"><img class="hx" data-h="b" src="/assets/brand/hex-blue.webp" alt="" width="64" height="64"><img class="hx" data-h="p" src="/assets/brand/hex-pink.webp" alt="" width="64" height="64"><img class="hx" data-h="t" src="/assets/brand/hex-teal.webp" alt="" width="64" height="64"></span><span class="word">Arcane Designer</span></a>
-        <span>Practical AI training &amp; tools for business owners, marketers, and everyday people.</span>
-        <a class="btn " href="/free-guide/"><span>Get the free guide</span></a>
+        <a class="brand" href="/" aria-label="Arcane Designer home"><span class="mark3d" aria-hidden="true"><img class="hx" data-h="b" src="/assets/hex-blue.webp" alt=""><img class="hx" data-h="p" src="/assets/hex-pink.webp" alt=""><img class="hx" data-h="t" src="/assets/hex-teal.webp" alt=""></span><span class="word">Arcane Designer</span></a>
+        <span>Practical AI courses for business owners, marketers and everyday people.</span>
+        <a class="btn" href="/courses/ai-for-marketing/">Start learning</a>
       </div>
       <div class="foot-cols">
-        <div class="foot-col"><b>Explore</b><nav aria-label="Footer"><a href="/kits/">Kits</a><a href="/podcast/">Podcast</a><a href="/blog/">Blog</a><a href="/questions/">Questions</a><a href="/about/">About</a></nav></div>
-        <div class="foot-col"><b>AI Monday podcast</b><nav aria-label="Podcast"><a href="https://www.youtube.com/@AIMonday" target="_blank" rel="noopener">YouTube</a><a href="https://open.spotify.com/show/3YuS205Pz6owg1eH1KXLul" target="_blank" rel="noopener">Spotify</a><a href="https://podcasts.apple.com/us/podcast/ai-monday-ai-news-tools-and-leaders/id6834921078" target="_blank" rel="noopener">Apple Podcasts</a><a href="https://www.instagram.com/aimondaypod/" target="_blank" rel="noopener">Instagram</a></nav></div>
+        <div class="foot-col"><b>Learn</b><a href="/courses/">Courses</a><a href="/courses/ai-for-marketing/">AI for Marketing</a><a href="/questions/">Questions</a></div>
+        <div class="foot-col"><b>Company</b><a href="/about/">About</a><a href="/blog/">Blog</a></div>
+        <div class="foot-col"><b>AI Monday podcast</b><a href="https://www.youtube.com/@AIMonday" target="_blank" rel="noopener">YouTube</a><a href="https://open.spotify.com/show/3YuS205Pz6owg1eH1KXLul" target="_blank" rel="noopener">Spotify</a><a href="https://podcasts.apple.com/us/podcast/ai-monday-ai-news-tools-and-leaders/id6834921078" target="_blank" rel="noopener">Apple Podcasts</a><a href="https://www.instagram.com/aimondaypod/" target="_blank" rel="noopener">Instagram</a></div>
         <div class="foot-col"><b>Get in touch</b><a href="/contact">Contact</a><a href="https://www.linkedin.com/company/arcane-designer/" target="_blank" rel="noopener">LinkedIn</a></div>
       </div>
     </div>
-    <div class="foot-base"><span>&copy; <span id="year">2026</span> Arcane Designer LLC</span></div>
+    <div class="foot-base"><span>&copy; 2026 Arcane Designer LLC</span><span>Spokane, Washington</span></div>
   </div>
 </footer>
-<script src="/js/site.js?v=78" defer></script>
+<script>
+// send the form without leaving the page, same as the live site
+document.querySelectorAll('form[data-form]').forEach((form) => {
+  const status = form.querySelector('.form-status');
+  form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    if (!form.reportValidity()) return;
+    const show = (cls, msg) => { status.hidden = false; status.className = 'form-status ' + cls; status.textContent = msg; status.focus(); };
+    const btn = form.querySelector('[type="submit"]'); btn.disabled = true;
+    try {
+      const res = await fetch(form.action, { method: 'POST', body: new FormData(form), headers: { Accept: 'application/json' } });
+      if (!res.ok) throw new Error(res.status);
+      form.reset();
+      show('ok', form.dataset.thanks);
+    } catch {
+      show('err', 'Something went wrong sending that. Please try again in a minute.');
+    } finally { btn.disabled = false; }
+  });
+});
+</script>
 </body>
 </html>

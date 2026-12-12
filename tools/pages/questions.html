@@ -1,0 +1,93 @@
+<style>
+.faq details { border-bottom: 1px solid var(--line); }
+.faq summary { list-style: none; cursor: pointer; display: flex; justify-content: space-between; align-items: center; gap: 20px; padding: 22px 0; font: 650 1.1rem/1.35 var(--body); }
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary .pm { flex: none; width: 30px; height: 30px; border-radius: 50%; background: var(--soft); position: relative; transition: background .2s; }
+.faq summary .pm::before, .faq summary .pm::after { content: ""; position: absolute; left: 50%; top: 50%; width: 12px; height: 2px; margin: -1px 0 0 -6px; background: var(--ink); border-radius: 2px; transition: transform .3s var(--ease); }
+.faq summary .pm::after { transform: rotate(90deg); }
+.faq summary:hover .pm { background: var(--soft-2); }
+.faq details[open] summary .pm { background: var(--teal); }
+.faq details[open] summary .pm::after { transform: rotate(0); }
+.faq .ans { padding: 0 50px 24px 0; color: var(--ink-2); display: grid; gap: 10px; }
+@media (max-width: 600px) { .faq .ans { padding-right: 0; } }
+
+@keyframes up { to { opacity: 1; transform: none; } }
+.q-hero { margin-top: -84px; padding: calc(84px + clamp(56px, 7vw, 96px)) 0 clamp(36px, 4vw, 52px); position: relative; overflow: hidden; background: radial-gradient(40% 70% at 92% 10%, rgba(255,107,147,.12), transparent 70%),
+  radial-gradient(40% 70% at 0% 0%, rgba(35,141,187,.1), transparent 70%),
+  radial-gradient(50% 60% at 50% 120%, rgba(8,216,160,.12), transparent 70%),
+  linear-gradient(180deg, #f5f8fc, #fff); }
+.q-head { display: grid; gap: 20px; max-width: 700px; }
+.js .q-head > * { opacity: 0; transform: translateY(18px); animation: up .9s var(--ease) forwards; }
+.js .q-head > :nth-child(2) { animation-delay: .1s; } .js .q-head > :nth-child(3) { animation-delay: .2s; }
+.q-arc { position: absolute; z-index: 1; right: calc(max(var(--gut), (100% - var(--wrap)) / 2) + clamp(30px, 9vw, 190px)); bottom: 34px; width: clamp(100px, 8.6vw, 128px); filter: drop-shadow(0 20px 14px rgba(24,22,58,.18)); }
+.q-floor { position: absolute; right: calc(max(var(--gut), (100% - var(--wrap)) / 2) + clamp(30px, 9vw, 190px) - 14px); bottom: 26px; width: calc(clamp(100px, 8.6vw, 128px) + 28px); height: 22px; border-radius: 50%; background: radial-gradient(closest-side, rgba(24,22,58,.2), transparent); }
+.js .q-arc { opacity: 0; animation: up 1s var(--ease) forwards .25s; transform: translateY(30px); }
+.jump { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 8px; }
+.jump a { display: inline-flex; align-items: center; gap: 8px; padding: 9px 15px 9px 10px; border-radius: 999px; background: #fff; box-shadow: var(--shadow-sm), inset 0 0 0 1px var(--line); text-decoration: none; font-weight: 650; font-size: .93rem; color: var(--ink-2); transition: transform .2s var(--ease), color .2s, box-shadow .2s; }
+.jump a:hover { transform: translateY(-2px); color: var(--ink); box-shadow: var(--shadow), inset 0 0 0 1px var(--line); }
+.jump .ic, .qg-head .ic { width: 26px; height: 26px; border-radius: 8px; display: grid; place-items: center; background: var(--ic); }
+.jump .ic svg, .qg-head .ic svg { width: 15px; height: 15px; stroke: var(--icc); fill: none; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
+.q-body { padding: clamp(40px, 5vw, 64px) 0 clamp(60px, 7vw, 90px); }
+.qg { display: grid; grid-template-columns: 280px 1fr; gap: 24px clamp(30px, 5vw, 80px); padding: 34px 0; border-top: 1px solid var(--line-2); scroll-margin-top: 100px; }
+.qg:first-child { border-top: 0; padding-top: 0; }
+.qg-head { display: flex; align-items: center; gap: 14px; align-self: start; padding-top: 18px; }
+.qg-head .ic { width: 44px; height: 44px; border-radius: 14px; flex: none; }
+.qg-head .ic svg { width: 21px; height: 21px; }
+.qg-head h2 { font-size: 1.45rem; letter-spacing: -.02em; }
+.qg .faq details:last-child { border-bottom: 0; }
+.q-more { padding-bottom: clamp(80px, 9vw, 120px); }
+.more-card { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 22px 40px; padding: clamp(28px, 4vw, 44px) clamp(26px, 4vw, 52px); border-radius: 28px; background:
+  radial-gradient(50% 120% at 0% 100%, rgba(8,216,160,.18), transparent 65%),
+  radial-gradient(45% 120% at 100% 0%, rgba(255,107,147,.13), transparent 65%),
+  linear-gradient(160deg, #f1f4fa, #eaf0f7); }
+.more-card > div { display: grid; gap: 8px; max-width: 560px; }
+.more-card h2 { font-size: clamp(1.6rem, 1.2rem + 1.2vw, 2.1rem); }
+.more-card p { color: var(--ink-2); }
+@media (max-width: 900px) { .qg { grid-template-columns: 1fr; gap: 6px; } .qg-head { padding-top: 0; } .q-arc, .q-floor { display: none; } }
+@media (max-width: 600px) { .more-card .btn { width: 100%; } }
+</style>
+<main>
+<section class="q-hero">
+  <div class="wrap">
+    <div class="q-head">
+      <h1>Questions about AI, answered plainly.</h1>
+      <p class="lead">The things people ask us most. If yours isn&rsquo;t here, send it over and we&rsquo;ll add it.</p>
+      <nav class="jump" aria-label="Topics"><a href="#start"><span class="ic" style="--ic:#ecfbf5;--icc:#037a5b"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>Getting started</a><a href="#tools"><span class="ic" style="--ic:#e6f3fa;--icc:#1b6f94"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg></span>Choosing tools</a><a href="#marketing"><span class="ic" style="--ic:#ffeef3;--icc:#c4305a"><svg viewBox="0 0 24 24"><path d="M4 10v4l12 5V5L4 10z"/><path d="M8 15v4"/></svg></span>Marketing with AI</a><a href="#learning"><span class="ic" style="--ic:#ecfbf5;--icc:#037a5b"><svg viewBox="0 0 24 24"><path d="M3 8l9-4 9 4-9 4-9-4z"/><path d="M7 10v5c0 1.5 2.2 3 5 3s5-1.5 5-3v-5"/></svg></span>Learning AI</a><a href="#courses"><span class="ic" style="--ic:#e6f3fa;--icc:#1b6f94"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M8 9h8M8 13h8M8 17h5"/></svg></span>Our courses</a></nav>
+    </div>
+  </div>
+  <span class="q-floor" aria-hidden="true"></span>
+  <img class="q-arc" src="/assets/stands.webp" alt="" aria-hidden="true">
+</section>
+<div class="q-body">
+  <div class="wrap">
+    <section class="qg" id="start" data-r>
+      <div class="qg-head"><span class="ic" style="--ic:#ecfbf5;--icc:#037a5b"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span><h2>Getting started</h2></div>
+      <div class="faq"><details><summary>How do I start using AI?<span class="pm"></span></summary><div class="ans"><p>Pick one free tool, like ChatGPT or Claude, and use it for something you actually need this week. Ask it to draft an email, plan a meal or explain a bill. Real tasks teach you faster than tutorials, which is why every lesson in our courses is built around one.</p></div></details><details><summary>What is a prompt?<span class="pm"></span></summary><div class="ans"><p>A prompt is just what you type to the AI. Good prompts give context: who you are, what you want, who it&rsquo;s for and what a good answer looks like. Think of it like briefing a smart new coworker on their first day.</p></div></details><details><summary>How long does it take to learn AI?<span class="pm"></span></summary><div class="ans"><p>You can do something useful in your first hour. Getting comfortable takes a couple of weeks of everyday use. Building automations takes longer, but it&rsquo;s closer to a weekend project than a semester.</p></div></details><details><summary>Do I need to pay for AI tools?<span class="pm"></span></summary><div class="ans"><p>Not to start. ChatGPT, Claude, Gemini, Grok, Copilot and Perplexity all have free versions. Paid plans add more use and better models, and most people only upgrade once they&rsquo;re using a tool every day.</p></div></details></div>
+    </section>
+    <section class="qg" id="tools" data-r>
+      <div class="qg-head"><span class="ic" style="--ic:#e6f3fa;--icc:#1b6f94"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg></span><h2>Choosing tools</h2></div>
+      <div class="faq"><details><summary>What&rsquo;s the difference between ChatGPT, Claude, Gemini, Grok, Copilot, Perplexity and Muse?<span class="pm"></span></summary><div class="ans"><p>They overlap a lot. ChatGPT is the all-rounder most people try first. Claude is great for writing and long documents. Gemini fits right into Google&rsquo;s apps. Grok is built into X and is quick on current events. Copilot lives inside Microsoft Word, Excel and Outlook. Perplexity is built for research, with sources linked in its answers. Muse is Meta&rsquo;s agent that can carry out tasks for you, like booking and buying.</p></div></details><details><summary>What&rsquo;s the best AI for a small business?<span class="pm"></span></summary><div class="ans"><p>The one your team will actually use every day. If you live in Google Workspace, try Gemini. If you live in Microsoft 365, try Copilot. For marketing writing, ChatGPT and Claude are both strong. Most small businesses end up using two.</p></div></details><details><summary>Is it safe to put business information into AI?<span class="pm"></span></summary><div class="ans"><p>Treat it like email. Don&rsquo;t paste passwords, card numbers or private customer data. Check each tool&rsquo;s settings for whether your chats are used for training, and use business plans when you&rsquo;re handling sensitive work.</p></div></details></div>
+    </section>
+    <section class="qg" id="marketing" data-r>
+      <div class="qg-head"><span class="ic" style="--ic:#ffeef3;--icc:#c4305a"><svg viewBox="0 0 24 24"><path d="M4 10v4l12 5V5L4 10z"/><path d="M8 15v4"/></svg></span><h2>Marketing with AI</h2></div>
+      <div class="faq"><details><summary>Can AI write my social media posts?<span class="pm"></span></summary><div class="ans"><p>Yes, and it does a good job once it knows your brand. Give it examples of posts you like, describe your customer and tell it your voice. Then have it draft a week at a time and edit before you post.</p></div></details><details><summary>How do I get AI to sound like my brand?<span class="pm"></span></summary><div class="ans"><p>Write a short brand guide: who you serve, how you talk, words you use and words you never use. Paste a few of your best posts. Save that as a reusable instruction, and every draft starts closer to your voice.</p></div></details><details><summary>What does automating marketing with AI mean?<span class="pm"></span></summary><div class="ans"><p>It means the AI makes content on a schedule without you typing a prompt each time. For example, a recurring task that drafts next week&rsquo;s posts every Friday. Our <a class="link" href="/courses/ai-for-marketing/">AI for Marketing</a> course walks you through setting one up.</p></div></details><details><summary>Will AI replace marketers?<span class="pm"></span></summary><div class="ans"><p>It&rsquo;s changing the job. Marketers who use AI get through more work and spend more time on ideas and strategy. That&rsquo;s why business owners are buying AI training for their marketing people now.</p></div></details></div>
+    </section>
+    <section class="qg" id="learning" data-r>
+      <div class="qg-head"><span class="ic" style="--ic:#ecfbf5;--icc:#037a5b"><svg viewBox="0 0 24 24"><path d="M3 8l9-4 9 4-9 4-9-4z"/><path d="M7 10v5c0 1.5 2.2 3 5 3s5-1.5 5-3v-5"/></svg></span><h2>Learning AI</h2></div>
+      <div class="faq"><details><summary>Is an AI course or certificate worth it?<span class="pm"></span></summary><div class="ans"><p>It depends on your goal. University certificates in AI marketing often cost $2,000 to $5,000 and take months. If you want to use AI in your work, hands-on practice gets you there faster and for far less. That&rsquo;s the idea behind our courses.</p></div></details><details><summary>Can a beginner build an app or tool with AI?<span class="pm"></span></summary><div class="ans"><p>Yes. Tools like Codex write the code from plain-English instructions. You won&rsquo;t become a programmer overnight, but you can build a small, useful tool, like one that drafts and schedules your posts.</p></div></details></div>
+    </section>
+    <section class="qg" id="courses" data-r>
+      <div class="qg-head"><span class="ic" style="--ic:#e6f3fa;--icc:#1b6f94"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M8 9h8M8 13h8M8 17h5"/></svg></span><h2>Our courses</h2></div>
+      <div class="faq"><details><summary>What&rsquo;s inside a course?<span class="pm"></span></summary><div class="ans"><p>Step-by-step lessons, each built around one real task, with prompts you can copy and something to try on your own work. Take them in whatever order you like.</p></div></details><details><summary>Do the courses get updated?<span class="pm"></span></summary><div class="ans"><p>Yes. AI tools change fast, so we update the lessons as they do.</p></div></details><details><summary>Do I get a certificate?<span class="pm"></span></summary><div class="ans"><p>Yes. Finish every lesson in a course and you get a certificate of completion. There&rsquo;s no test.</p></div></details><details><summary>Can I buy a course for my team?<span class="pm"></span></summary><div class="ans"><p>Yes. A lot of business owners buy AI for Marketing for the person who handles their marketing. If you want it for a whole team, <a class="link" href="/contact">send us a note</a> and we&rsquo;ll set it up.</p></div></details></div>
+    </section>
+  </div>
+</div>
+<section class="q-more">
+  <div class="wrap">
+    <div class="more-card" data-r>
+      <div><h2>Didn&rsquo;t see your question?</h2><p>Send it to us. We&rsquo;ll answer it and add it to this page.</p></div>
+      <a class="btn" href="/contact">Ask us a question <svg><use href="#arrow"/></svg></a>
+    </div>
+  </div>
+</section>
+</main>

@@ -1,91 +1,256 @@
 <!doctype html>
-<html lang="en" class="no-js">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>About Arcane Designer | Jordan and Nathan</title>
-<meta name="description" content="Arcane Designer is a sister and brother team from Spokane making downloadable AI starter kits, plus Arc, the bird in the mask.">
+<title>About Us | Arcane Designer</title>
+<meta name="description" content="We’re Nathan and Jordan, a Spokane marketing team using AI across email, social, content and websites. Arcane Designer is where we teach it.">
 <link rel="canonical" href="https://arcanedesigner.com/about/">
+<meta property="og:site_name" content="Arcane Designer">
 <meta property="og:type" content="website">
-<meta property="og:title" content="About Arcane Designer | Jordan and Nathan">
-<meta property="og:description" content="Arcane Designer is a sister and brother team from Spokane making downloadable AI starter kits, plus Arc, the bird in the mask.">
+<meta property="og:title" content="About Us | Arcane Designer">
+<meta property="og:description" content="We’re Nathan and Jordan, a Spokane marketing team using AI across email, social, content and websites. Arcane Designer is where we teach it.">
 <meta property="og:url" content="https://arcanedesigner.com/about/">
 <meta property="og:image" content="https://arcanedesigner.com/assets/og.png">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#0c0b11">
+<meta name="theme-color" content="#f5f8fc">
+<link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" href="/favicon-32x32.png" sizes="32x32" type="image/png">
-<link rel="icon" href="/favicon-48x48.png" sizes="48x48" type="image/png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Figtree:wght@400;500;600;700&family=Archivo:wdth,wght@62..125,400..900&display=swap">
-<link rel="stylesheet" href="/css/site.css?v=78">
-<script>document.documentElement.className='js'</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "@id": "https://arcanedesigner.com/#org", "name": "Arcane Designer", "legalName": "Arcane Designer LLC", "url": "https://arcanedesigner.com/", "logo": "https://arcanedesigner.com/android-chrome-512x512.png", "image": "https://arcanedesigner.com/assets/og.png", "slogan": "Don’t go to school for AI. Download this and get started.", "description": "Practical AI training & tools for business owners, marketers, and everyday people. Starter kits with real prompts and short videos covering ChatGPT, Claude, Gemini, Grok, Copilot, Perplexity and Muse.", "founder": [{"@type": "Person", "name": "Nathan Gellatly", "sameAs": "https://www.linkedin.com/in/nathan-gellatly/"}, {"@type": "Person", "name": "Jordan Gellatly", "sameAs": "https://www.linkedin.com/in/jordangellatly/"}], "address": {"@type": "PostalAddress", "addressLocality": "Spokane", "addressRegion": "WA", "addressCountry": "US"}, "sameAs": ["https://www.linkedin.com/company/arcane-designer/", "https://www.youtube.com/@AIMonday", "https://open.spotify.com/show/3YuS205Pz6owg1eH1KXLul", "https://podcasts.apple.com/us/podcast/ai-monday-ai-news-tools-and-leaders/id6834921078", "https://www.instagram.com/aimondaypod/"]}</script>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Figtree:wght@400;500;600;700&family=Archivo:wdth,wght@90..112,500..800&display=swap">
+<link rel="stylesheet" href="/css/site.css?v=6">
+<style>
+@keyframes up { to { opacity: 1; transform: none; } }
+/* ---------- hero ---------- */
+.ab-hero { margin-top: -84px; padding: calc(84px + clamp(50px, 6vw, 90px)) 0 clamp(70px, 8vw, 110px); overflow: hidden; background:
+  radial-gradient(40% 60% at 95% 15%, rgba(255,107,147,.12), transparent 70%),
+  radial-gradient(45% 60% at 65% 100%, rgba(8,216,160,.13), transparent 70%),
+  radial-gradient(40% 50% at 0% 0%, rgba(35,141,187,.09), transparent 70%),
+  linear-gradient(180deg, #f5f8fc, #fff 85%); }
+.ab-grid { display: grid; grid-template-columns: 1.05fr .95fr; gap: clamp(36px, 5vw, 80px); align-items: center; }
+.ab-copy { display: grid; gap: 22px; }
+.js .ab-copy > * { opacity: 0; transform: translateY(18px); animation: up .9s var(--ease) forwards; }
+.js .ab-copy > :nth-child(2) { animation-delay: .1s; } .js .ab-copy > :nth-child(3) { animation-delay: .2s; }
+.duo { position: relative; min-height: 440px; border-radius: 32px; background:
+  radial-gradient(60% 60% at 15% 85%, rgba(8,216,160,.24), transparent 70%),
+  radial-gradient(55% 55% at 90% 10%, rgba(255,107,147,.18), transparent 70%),
+  linear-gradient(160deg, #eef3f9, #e6edf6); box-shadow: inset 0 0 0 1px rgba(255,255,255,.9); }
+.pc { position: absolute; width: 45%; padding: 26px 22px 22px; border-radius: 24px; background: #fff; box-shadow: var(--shadow-lg); display: grid; justify-items: center; gap: 6px; text-align: center; transform: rotate(var(--rot)); }
+.js .pc { opacity: 0; animation: pcIn 1s var(--ease) forwards; }
+@keyframes pcIn { from { opacity: 0; transform: translateY(26px) rotate(var(--rot)) scale(.96); } to { opacity: 1; transform: rotate(var(--rot)); } }
+.pc.n { --rot: -4deg; left: 6%; top: 14%; animation-delay: .3s; }
+.pc.j { --rot: 3.5deg; right: 5%; top: 36%; animation-delay: .5s; }
+.pc .hexbig { position: relative; width: 96px; height: 96px; display: grid; place-items: center; margin-bottom: 6px; }
+.pc .hexbig img { position: absolute; inset: 0; width: 100%; filter: drop-shadow(0 10px 12px rgba(24,22,58,.2)); }
+.pc .hexbig b { position: relative; font: 400 2.6rem/1 var(--mark); color: #0c1a15; padding-top: 4px; }
+.pc h3 { font-size: 1.3rem; }
+.pc small { color: var(--ink-3); font-size: .9rem; line-height: 1.4; }
+.loc { position: absolute; left: 50%; bottom: 7%; transform: translateX(-50%); display: inline-flex; align-items: center; gap: 8px; padding: 10px 16px 10px 12px; border-radius: 999px; background: #fff; box-shadow: var(--shadow); font-weight: 650; font-size: .94rem; white-space: nowrap; }
+.js .loc { opacity: 0; animation: up .8s var(--ease) forwards .75s; transform: translate(-50%, 14px); }
+@keyframes locUp { to { opacity: 1; transform: translate(-50%, 0); } }
+.js .loc { animation-name: locUp; }
+.loc svg { width: 18px; height: 18px; stroke: var(--pink-ink); fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.d-hx { position: absolute; width: var(--s); filter: drop-shadow(0 10px 14px rgba(24,22,58,.18)); animation: drift 9s ease-in-out infinite alternate; animation-delay: var(--dl, 0s); }
+
+/* ---------- people ---------- */
+.team { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 22px; margin-top: 50px; }
+.tm { position: relative; display: grid; gap: 14px; align-content: start; padding: 30px 28px; border-radius: 26px; background: #fff; box-shadow: var(--shadow-sm), inset 0 0 0 1px var(--line); transition: transform .35s var(--ease), box-shadow .35s; }
+.tm:hover { transform: translateY(-4px); box-shadow: var(--shadow), inset 0 0 0 1px var(--line); }
+.tm-top { display: flex; align-items: center; gap: 16px; }
+.tm .hexav { position: relative; width: 60px; height: 60px; flex: none; display: grid; place-items: center; transition: transform .5s cubic-bezier(.3,1.6,.5,1); }
+.tm:hover .hexav { transform: rotate(30deg); }
+.tm .hexav img { position: absolute; inset: 0; width: 100%; filter: drop-shadow(0 6px 8px rgba(24,22,58,.18)); }
+.tm .hexav b { position: relative; font: 400 1.7rem/1 var(--mark); color: #0c1a15; padding-top: 3px; }
+.tm:hover .hexav b { transform: rotate(-30deg); }
+.tm .hexav b { transition: transform .5s cubic-bezier(.3,1.6,.5,1); }
+.tm h3 { font-size: 1.35rem; }
+.tm-role { display: block; color: var(--ink-3); font-size: .9rem; font-weight: 600; margin-top: 2px; }
+.tm p { color: var(--ink-2); }
+.tm .link { margin-top: 4px; }
+.tm .link svg { width: 16px; height: 16px; }
+.tm.arc { overflow: hidden; padding-right: 42%; background:
+  radial-gradient(70% 80% at 100% 100%, rgba(255,107,147,.16), transparent 70%),
+  radial-gradient(60% 70% at 100% 0%, rgba(8,216,160,.14), transparent 70%), #fff; }
+.tm.arc .arc-img { position: absolute; right: 4px; top: 18px; width: 36%; filter: drop-shadow(0 14px 12px rgba(24,22,58,.2)); transition: transform .6s var(--ease); }
+.tm.arc:hover .arc-img { transform: translateY(-10px) rotate(-3deg); }
+
+/* ---------- how we build ---------- */
+.how2 { background: var(--soft); }
+.how2-grid { display: grid; grid-template-columns: .85fr 1.15fr; gap: clamp(40px, 6vw, 90px); align-items: start; }
+.how2-grid .sec-head { position: relative; }
+.rules { display: grid; }
+.rule { display: grid; grid-template-columns: 74px 1fr; gap: 20px; padding: 28px 0; border-bottom: 1px solid var(--line-2); }
+.rule:first-child { padding-top: 6px; }
+.rule:last-child { border-bottom: 0; }
+.rule-n { font: 400 3.4rem/1 var(--mark); background: var(--grad); -webkit-background-clip: text; background-clip: text; color: transparent; padding-top: 2px; }
+.rule h3 { font-size: 1.3rem; margin-bottom: 8px; }
+.rule p { color: var(--ink-2); }
+
+/* ---------- closer ---------- */
+.ab-close { padding: clamp(110px, 12vw, 160px) 0 clamp(80px, 9vw, 120px); }
+.cl-card { position: relative; display: grid; grid-template-columns: 1.2fr .8fr; align-items: center; gap: 20px; padding: clamp(36px, 5vw, 60px) clamp(28px, 5vw, 64px); border-radius: 32px; background:
+  radial-gradient(50% 80% at 0% 100%, rgba(8,216,160,.22), transparent 65%),
+  radial-gradient(45% 70% at 100% 0%, rgba(255,107,147,.16), transparent 65%),
+  radial-gradient(40% 60% at 60% 50%, rgba(35,141,187,.1), transparent 70%),
+  linear-gradient(160deg, #f1f4fa, #eaf0f7); box-shadow: inset 0 0 0 1px rgba(255,255,255,.8); }
+.cl-copy { display: grid; gap: 16px; justify-items: start; position: relative; z-index: 1; }
+.cl-copy p { color: var(--ink-2); max-width: 470px; }
+.cl-acts { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 6px; }
+.cl-arc { justify-self: center; align-self: end; width: 100%; max-width: 270px; margin: -150px 0 calc(-1 * clamp(36px, 5vw, 60px)); filter: drop-shadow(0 24px 16px rgba(24,22,58,.2)); }
+
+/* ---------- responsive ---------- */
+@media (max-width: 1000px) {
+  .team { grid-template-columns: 1fr 1fr; }
+  .tm.arc { grid-column: 1 / -1; padding-right: 34%; }
+  .tm.arc .arc-img { width: 22%; }
+}
+@media (max-width: 900px) {
+  .ab-grid, .how2-grid { grid-template-columns: 1fr; }
+  .duo { max-width: 560px; width: 100%; justify-self: center; }
+}
+@media (max-width: 760px) {
+  .cl-card { grid-template-columns: 1fr; }
+  .cl-arc { max-width: 150px; margin: 10px auto calc(-1 * clamp(36px, 5vw, 60px)); }
+  .ab-close { padding-top: clamp(70px, 9vw, 110px); }
+}
+@media (max-width: 600px) {
+  .team { grid-template-columns: 1fr; }
+  .tm.arc { padding-right: 38%; }
+  .tm.arc .arc-img { width: 34%; }
+  .duo { min-height: 480px; border-radius: 24px; }
+  .pc { width: 52%; padding: 20px 14px 16px; }
+  .pc .hexbig { width: 72px; height: 72px; } .pc .hexbig b { font-size: 2rem; }
+  .pc.n { left: 4%; top: 5%; } .pc.j { right: 4%; top: 46%; }
+  .rule { grid-template-columns: 54px 1fr; gap: 14px; }
+  .rule-n { font-size: 2.8rem; }
+  .cl-acts, .cl-acts a { width: 100%; }
+  .cl-acts a { flex: 1 1 auto; }
+}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://arcanedesigner.com/"}, {"@type": "ListItem", "position": 2, "name": "About", "item": "https://arcanedesigner.com/about/"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "AboutPage", "url": "https://arcanedesigner.com/about/", "name": "About Arcane Designer", "mainEntity": {"@id": "https://arcanedesigner.com/#org"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "@id": "https://arcanedesigner.com/#org", "name": "Arcane Designer", "legalName": "Arcane Designer LLC", "url": "https://arcanedesigner.com/", "logo": "https://arcanedesigner.com/android-chrome-512x512.png", "image": "https://arcanedesigner.com/assets/og.png", "description": "Practical AI courses for business owners, marketers and everyday people.", "founder": [{"@type": "Person", "name": "Nathan", "sameAs": "https://www.linkedin.com/in/nathan-gellatly/"}, {"@type": "Person", "name": "Jordan", "sameAs": "https://www.linkedin.com/in/jordangellatly/"}], "address": {"@type": "PostalAddress", "addressLocality": "Spokane", "addressRegion": "WA", "addressCountry": "US"}, "sameAs": ["https://www.linkedin.com/company/arcane-designer/", "https://www.youtube.com/@AIMonday", "https://open.spotify.com/show/3YuS205Pz6owg1eH1KXLul", "https://podcasts.apple.com/us/podcast/ai-monday-ai-news-tools-and-leaders/id6834921078", "https://www.instagram.com/aimondaypod/"]}</script>
+<script src="/js/site.js?v=6"></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<header class="site-head">
-  <div class="wrap head-row">
-    <a class="brand" href="/" aria-label="Arcane Designer home"><span class="mark3d" aria-hidden="true"><img class="hx" data-h="b" src="/assets/brand/hex-blue.webp" alt="" width="64" height="64"><img class="hx" data-h="p" src="/assets/brand/hex-pink.webp" alt="" width="64" height="64"><img class="hx" data-h="t" src="/assets/brand/hex-teal.webp" alt="" width="64" height="64"></span><span class="word">Arcane Designer</span></a>
-    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav" aria-label="Menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h10"/></svg></button>
-    <nav class="nav" id="nav" aria-label="Main"><a href="/kits/">Kits</a><a href="/podcast/">Podcast</a><a href="/blog/">Blog</a><a href="/questions/">Questions</a><a href="/about/" aria-current="page">About</a><a class="btn " href="/free-guide/"><span>Free guide</span></a></nav>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="star" viewBox="0 0 20 20"><path fill="currentColor" d="M10 1.6l2.47 5.3 5.8.68-4.28 3.97 1.13 5.73L10 14.42l-5.12 2.86 1.13-5.73L1.73 7.58l5.8-.68z"/></symbol>
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7"/></symbol>
+  </defs>
+</svg>
+
+<header class="site-head" id="head">
+  <div class="wrap">
+    <div class="head-bar">
+      <a class="brand" href="/" aria-label="Arcane Designer home"><span class="mark3d" aria-hidden="true"><img class="hx" data-h="b" src="/assets/hex-blue.webp" alt=""><img class="hx" data-h="p" src="/assets/hex-pink.webp" alt=""><img class="hx" data-h="t" src="/assets/hex-teal.webp" alt=""></span><span class="word">Arcane Designer</span></a>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav" aria-label="Menu"><span></span></button>
+      <nav class="nav" id="nav" aria-label="Main"><div class="nav-dd"><a class="dd-top" href="/courses/" aria-haspopup="true" aria-expanded="false">Courses <svg viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg></a><div class="dd-panel"><a class="dd-item" href="/courses/ai-for-marketing/"><img src="/assets/hex-teal.webp" alt=""><span><b>AI for Marketing</b><small>Posts, emails and ads with AI</small></span></a><a class="dd-all" href="/courses/">See all courses <svg><use href="#arrow"/></svg></a></div></div><a href="/blog/">Blog</a><a href="/questions/">Questions</a><a href="/about/" aria-current="page">About</a><a class="btn" href="/courses/ai-for-marketing/">Start learning</a></nav>
+    </div>
   </div>
 </header>
+
 <main id="main">
-<section class="intro glow">
-  <div class="wrap work-intro">
-    <div data-anim="up">
-      <h1>We&rsquo;re Jordan and&nbsp;Nathan.</h1>
-      <p class="big">Practical AI training &amp; tools for business owners, marketers, and everyday people. We think the best way to learn AI is to use it.</p>
+<section class="ab-hero">
+  <div class="wrap ab-grid">
+    <div class="ab-copy">
+      <h1>We&rsquo;re Nathan and Jordan.</h1>
+      <p class="lead">We&rsquo;ve been using AI in our work since the early days of ChatGPT, back when most people were still figuring out what to ask it.</p>
+      <p class="lead">Since then we&rsquo;ve used it to build websites, run marketing and help clients find where it saves them real time. Arcane Designer is where we teach what we&rsquo;ve learned, one practical course at a time.</p>
     </div>
-    <img src="/assets/arc/stands.webp" alt="" width="336" height="900" data-anim="right">
-  </div>
-</section>
-<section class="sec" style="padding-top:20px">
-  <div class="wrap about-cards">
-    <div class="inside-card" data-anim="up"><h3>Jordan</h3><p>Jordan leads the videos. When a kit says &ldquo;watch me do it,&rdquo; that&rsquo;s Jordan, solving a real task with AI on screen. <a class="tlink" href="https://www.linkedin.com/in/jordangellatly/" target="_blank" rel="noopener">Jordan on LinkedIn</a></p></div>
-    <div class="inside-card" data-anim="up" style="--d:.08s"><h3>Nathan</h3><p>Nathan designs and builds websites, apps and brands, most of it with AI. He builds the kits and this site. <a class="tlink" href="https://www.linkedin.com/in/nathan-gellatly/" target="_blank" rel="noopener">Nathan on LinkedIn</a></p></div>
-    <div class="inside-card" data-anim="up" style="--d:.16s"><h3>Arc</h3><p>The bird in the mask. Arc shows up with tips throughout the kits, and he&rsquo;s much better at lounging than we are.</p></div>
-  </div>
-</section>
-<section class="sec gray-sec">
-  <div class="wrap split-head" style="margin-bottom:0">
-    <h2 data-anim="left">Why kits, and not a course?</h2>
-    <div data-anim="right" style="display:grid;gap:16px">
-      <p class="big">AI changes every few months. A semester-long course is out of date before it ends.</p>
-      <p class="big">A kit gets you working the same day, and we update it when the tools change.</p>
+    <div class="duo" aria-hidden="true">
+      <img class="d-hx" src="/assets/hex-blue.webp" alt="" style="--s:50px;right:-16px;top:8%;--r:10deg">
+      <img class="d-hx" src="/assets/hex-pink.webp" alt="" style="--s:38px;left:-14px;bottom:26%;--r:-12deg;--dl:-4s">
+      <div class="pc n"><span class="hexbig"><img src="/assets/hex-teal.webp" alt=""><b>N</b></span><h3>Nathan</h3><small>Marketing and builds</small></div>
+      <div class="pc j"><span class="hexbig"><img src="/assets/hex-pink.webp" alt=""><b>J</b></span><h3>Jordan</h3><small>Content and social</small></div>
+      <span class="loc"><svg viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Spokane, WA</span>
     </div>
   </div>
 </section>
-<section class="closer navy-sec">
-  <div class="wrap closer-grid">
-    <div data-anim="left">
-      <h2>Ready when you are.</h2>
-      <p>Start with the free guide. Seven days, one small task a day, and you&rsquo;ll be using AI for real by the end of the week.</p>
-      <a class="btn " href="/free-guide/"><span>Get the free guide</span></a>
+
+<section class="sec" style="padding-top:clamp(40px,5vw,70px)">
+  <div class="wrap">
+    <div class="sec-head" data-r>
+      <h2>Who you&rsquo;ll learn from</h2>
+      <p class="lead">We build every course together, and every lesson is something we&rsquo;ve done ourselves.</p>
     </div>
-    <img class="arc" src="/assets/arc/hands-up.webp" alt="" width="459" height="900" loading="lazy" data-anim="right">
+    <div class="team">
+      <article class="tm" data-r style="--d:0s">
+        <div class="tm-top"><span class="hexav"><img src="/assets/hex-teal.webp" alt=""><b>N</b></span><div><h3>Nathan</h3><span class="tm-role">Marketer and builder</span></div></div>
+        <p>Nathan has run email campaigns and webinar promotion, handled SEO and AEO, and built websites, apps and tools. He also makes social content and edits video. AI is part of all of it.</p>
+        <a class="link" href="https://www.linkedin.com/in/nathan-gellatly/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.06c.53-1 1.83-2.06 3.77-2.06 4.03 0 4.77 2.65 4.77 6.1V21h-4v-5.1c0-1.22-.02-2.78-1.7-2.78-1.7 0-1.96 1.33-1.96 2.7V21h-4z"/></svg>Nathan on LinkedIn</a>
+      </article>
+      <article class="tm" data-r style="--d:.1s">
+        <div class="tm-top"><span class="hexav"><img src="/assets/hex-pink.webp" alt=""><b>J</b></span><div><h3>Jordan</h3><span class="tm-role">Marketer and creator</span></div></div>
+        <p>Jordan creates content for social media, email and print, and refines websites. She has also worked on podcasts and video, uses AI across all of it, and helps shape every course.</p>
+        <a class="link" href="https://www.linkedin.com/in/jordangellatly/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.06c.53-1 1.83-2.06 3.77-2.06 4.03 0 4.77 2.65 4.77 6.1V21h-4v-5.1c0-1.22-.02-2.78-1.7-2.78-1.7 0-1.96 1.33-1.96 2.7V21h-4z"/></svg>Jordan on LinkedIn</a>
+      </article>
+      <article class="tm arc" data-r style="--d:.2s">
+        <div class="tm-top"><span class="hexav"><img src="/assets/hex-blue.webp" alt=""><b>A</b></span><div><h3>Arc</h3><span class="tm-role">Our mascot</span></div></div>
+        <p>Arc shows up with tips throughout the courses, and he&rsquo;s much better at lounging than we are.</p>
+        <img class="arc-img" src="/assets/stands.webp" alt="Arc, our mascot, standing in a pink hoodie">
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="sec how2">
+  <div class="wrap how2-grid">
+    <div class="sec-head" data-r>
+      <h2>How we build every course</h2>
+      <p class="lead">A few things we hold to, whichever course you take.</p>
+    </div>
+    <div class="rules">
+      <div class="rule" data-r><span class="rule-n">1</span><div><h3>We only teach what we&rsquo;ve done</h3><p>Every lesson starts as something one of us did for our own work or for a client. If it didn&rsquo;t save real time, it doesn&rsquo;t make it into a course.</p></div></div>
+      <div class="rule" data-r style="--d:.08s"><span class="rule-n">2</span><div><h3>We keep them current</h3><p>AI tools change every few months. When they do, we update the lessons so what you learn still matches the tools in front of you.</p></div></div>
+      <div class="rule" data-r style="--d:.16s"><span class="rule-n">3</span><div><h3>We explain it the way we would to a friend</h3><p>Plain language, no jargon, and nothing you don&rsquo;t need to finish the task in front of you.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="ab-close">
+  <div class="wrap">
+    <div class="cl-card" data-r>
+      <div class="cl-copy">
+        <h2>Ready when you are.</h2>
+        <p>Pick a course and start whenever it suits you, or send us a note if you&rsquo;d like help choosing.</p>
+        <div class="cl-acts">
+          <a class="btn" href="/courses/">See all courses <svg><use href="#arrow"/></svg></a>
+          <a class="btn-quiet" href="/contact">Get in touch</a>
+        </div>
+      </div>
+      <img class="cl-arc" src="/assets/presents.webp" alt="Arc, our mascot, holding out his hands">
+    </div>
   </div>
 </section>
 </main>
+
 <footer class="site-foot">
+  <div class="foot-hx" aria-hidden="true">
+    <img src="/assets/hex-teal.webp" alt="" style="--s:120px;right:120px;bottom:40px;--r:-10deg">
+    <img src="/assets/hex-blue.webp" alt="" style="--s:80px;right:70px;bottom:170px;--r:8deg;--dl:-3s">
+    <img src="/assets/hex-pink.webp" alt="" style="--s:100px;right:24px;bottom:10px;--r:16deg;--dl:-6s">
+  </div>
   <div class="wrap">
     <div class="foot-row">
       <div class="foot-brand">
-        <a class="brand" href="/"><span class="mark3d" aria-hidden="true"><img class="hx" data-h="b" src="/assets/brand/hex-blue.webp" alt="" width="64" height="64"><img class="hx" data-h="p" src="/assets/brand/hex-pink.webp" alt="" width="64" height="64"><img class="hx" data-h="t" src="/assets/brand/hex-teal.webp" alt="" width="64" height="64"></span><span class="word">Arcane Designer</span></a>
-        <span>Practical AI training &amp; tools for business owners, marketers, and everyday people.</span>
-        <a class="btn " href="/free-guide/"><span>Get the free guide</span></a>
+        <a class="brand" href="/" aria-label="Arcane Designer home"><span class="mark3d" aria-hidden="true"><img class="hx" data-h="b" src="/assets/hex-blue.webp" alt=""><img class="hx" data-h="p" src="/assets/hex-pink.webp" alt=""><img class="hx" data-h="t" src="/assets/hex-teal.webp" alt=""></span><span class="word">Arcane Designer</span></a>
+        <span>Practical AI courses for business owners, marketers and everyday people.</span>
+        <a class="btn" href="/courses/ai-for-marketing/">Start learning</a>
       </div>
       <div class="foot-cols">
-        <div class="foot-col"><b>Explore</b><nav aria-label="Footer"><a href="/kits/">Kits</a><a href="/podcast/">Podcast</a><a href="/blog/">Blog</a><a href="/questions/">Questions</a><a href="/about/">About</a></nav></div>
-        <div class="foot-col"><b>AI Monday podcast</b><nav aria-label="Podcast"><a href="https://www.youtube.com/@AIMonday" target="_blank" rel="noopener">YouTube</a><a href="https://open.spotify.com/show/3YuS205Pz6owg1eH1KXLul" target="_blank" rel="noopener">Spotify</a><a href="https://podcasts.apple.com/us/podcast/ai-monday-ai-news-tools-and-leaders/id6834921078" target="_blank" rel="noopener">Apple Podcasts</a><a href="https://www.instagram.com/aimondaypod/" target="_blank" rel="noopener">Instagram</a></nav></div>
+        <div class="foot-col"><b>Learn</b><a href="/courses/">Courses</a><a href="/courses/ai-for-marketing/">AI for Marketing</a><a href="/questions/">Questions</a></div>
+        <div class="foot-col"><b>Company</b><a href="/about/">About</a><a href="/blog/">Blog</a></div>
+        <div class="foot-col"><b>AI Monday podcast</b><a href="https://www.youtube.com/@AIMonday" target="_blank" rel="noopener">YouTube</a><a href="https://open.spotify.com/show/3YuS205Pz6owg1eH1KXLul" target="_blank" rel="noopener">Spotify</a><a href="https://podcasts.apple.com/us/podcast/ai-monday-ai-news-tools-and-leaders/id6834921078" target="_blank" rel="noopener">Apple Podcasts</a><a href="https://www.instagram.com/aimondaypod/" target="_blank" rel="noopener">Instagram</a></div>
         <div class="foot-col"><b>Get in touch</b><a href="/contact">Contact</a><a href="https://www.linkedin.com/company/arcane-designer/" target="_blank" rel="noopener">LinkedIn</a></div>
       </div>
     </div>
-    <div class="foot-base"><span>&copy; <span id="year">2026</span> Arcane Designer LLC</span></div>
+    <div class="foot-base"><span>&copy; 2026 Arcane Designer LLC</span><span>Spokane, Washington</span></div>
   </div>
 </footer>
-<script src="/js/site.js?v=78" defer></script>
 </body>
 </html>

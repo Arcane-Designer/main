@@ -1,28 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://arcanedesigner.com/</loc></url>
-  <url><loc>https://arcanedesigner.com/kits/</loc></url>
-  <url><loc>https://arcanedesigner.com/kits/ai-for-marketing/</loc></url>
-  <url><loc>https://arcanedesigner.com/kits/ai-beginner/</loc></url>
-  <url><loc>https://arcanedesigner.com/kits/start-a-business/</loc></url>
-  <url><loc>https://arcanedesigner.com/kits/build-your-website/</loc></url>
-  <url><loc>https://arcanedesigner.com/kits/top-100-prompts/</loc></url>
-  <url><loc>https://arcanedesigner.com/kits/complete-bundle/</loc></url>
-  <url><loc>https://arcanedesigner.com/free-guide/</loc></url>
-  <url><loc>https://arcanedesigner.com/podcast/</loc></url>
-  <url><loc>https://arcanedesigner.com/blog/</loc></url>
-  <url><loc>https://arcanedesigner.com/blog/page/2/</loc></url>
-  <url><loc>https://arcanedesigner.com/blog/canva-cora-campaign-drafts/</loc></url>
-  <url><loc>https://arcanedesigner.com/blog/gemini-nano-banana-3-image-editing/</loc></url>
-  <url><loc>https://arcanedesigner.com/blog/cursor-slack-team-agents/</loc></url>
-  <url><loc>https://arcanedesigner.com/blog/canva-craft-image-references/</loc></url>
-  <url><loc>https://arcanedesigner.com/blog/chatgpt-dots-plus/</loc></url>
-  <url><loc>https://arcanedesigner.com/blog/luminar-neo-ai-masking/</loc></url>
-  <url><loc>https://arcanedesigner.com/blog/deepl-voice-aure-v2/</loc></url>
-  <url><loc>https://arcanedesigner.com/blog/claude-artifacts-desktop-apps/</loc></url>
-  <url><loc>https://arcanedesigner.com/blog/chatgpt-space-plus/</loc></url>
-  <url><loc>https://arcanedesigner.com/blog/canva-generative-ai-controls/</loc></url>
-  <url><loc>https://arcanedesigner.com/questions/</loc></url>
+  <url><loc>https://arcanedesigner.com/courses/</loc></url>
+  <url><loc>https://arcanedesigner.com/courses/ai-for-marketing/</loc></url>
   <url><loc>https://arcanedesigner.com/about/</loc></url>
+  <url><loc>https://arcanedesigner.com/questions/</loc></url>
   <url><loc>https://arcanedesigner.com/contact</loc></url>
+  <url><loc>https://arcanedesigner.com/blog/</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://arcanedesigner.com/blog/page/2/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://arcanedesigner.com/blog/canva-cora-campaign-drafts/</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://arcanedesigner.com/blog/gemini-nano-banana-3-image-editing/</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://arcanedesigner.com/blog/cursor-slack-team-agents/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://arcanedesigner.com/blog/canva-craft-image-references/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://arcanedesigner.com/blog/chatgpt-dots-plus/</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://arcanedesigner.com/blog/luminar-neo-ai-masking/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://arcanedesigner.com/blog/deepl-voice-aure-v2/</loc><lastmod>2026-11-27</lastmod></url>
+  <url><loc>https://arcanedesigner.com/blog/claude-artifacts-desktop-apps/</loc><lastmod>2026-11-25</lastmod></url>
+  <url><loc>https://arcanedesigner.com/blog/chatgpt-space-plus/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://arcanedesigner.com/blog/canva-generative-ai-controls/</loc><lastmod>2026-11-20</lastmod></url>
 </urlset>

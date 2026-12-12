@@ -1,181 +1,691 @@
 <!doctype html>
-<html lang="en" class="no-js">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Arcane Designer | AI Starter Kits: Don’t Go to School for AI</title>
-<meta name="description" content="Practical AI training & tools for business owners, marketers, and everyday people. Learn ChatGPT, Claude, Gemini and more by using them. Start with the free 7-day guide.">
+<title>Practical AI Courses for Everyday Work | Arcane Designer</title>
+<meta name="description" content="Learn to use AI on the work you already do. Practical courses for business owners, marketers and everyday people, built around real tasks.">
 <link rel="canonical" href="https://arcanedesigner.com/">
+<meta property="og:site_name" content="Arcane Designer">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Arcane Designer | AI Starter Kits: Don’t Go to School for AI">
-<meta property="og:description" content="Practical AI training & tools for business owners, marketers, and everyday people. Learn ChatGPT, Claude, Gemini and more by using them. Start with the free 7-day guide.">
+<meta property="og:title" content="Practical AI Courses for Everyday Work | Arcane Designer">
+<meta property="og:description" content="Learn to use AI on the work you already do. Practical courses for business owners, marketers and everyday people, built around real tasks.">
 <meta property="og:url" content="https://arcanedesigner.com/">
 <meta property="og:image" content="https://arcanedesigner.com/assets/og.png">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#0c0b11">
+<meta name="theme-color" content="#f5f8fc">
+<link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" href="/favicon-32x32.png" sizes="32x32" type="image/png">
-<link rel="icon" href="/favicon-48x48.png" sizes="48x48" type="image/png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Figtree:wght@400;500;600;700&family=Archivo:wdth,wght@62..125,400..900&display=swap">
-<link rel="stylesheet" href="/css/site.css?v=78">
-<script>document.documentElement.className='js'</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "@id": "https://arcanedesigner.com/#org", "name": "Arcane Designer", "legalName": "Arcane Designer LLC", "url": "https://arcanedesigner.com/", "logo": "https://arcanedesigner.com/android-chrome-512x512.png", "image": "https://arcanedesigner.com/assets/og.png", "slogan": "Don’t go to school for AI. Download this and get started.", "description": "Practical AI training & tools for business owners, marketers, and everyday people. Starter kits with real prompts and short videos covering ChatGPT, Claude, Gemini, Grok, Copilot, Perplexity and Muse.", "founder": [{"@type": "Person", "name": "Nathan Gellatly", "sameAs": "https://www.linkedin.com/in/nathan-gellatly/"}, {"@type": "Person", "name": "Jordan Gellatly", "sameAs": "https://www.linkedin.com/in/jordangellatly/"}], "address": {"@type": "PostalAddress", "addressLocality": "Spokane", "addressRegion": "WA", "addressCountry": "US"}, "sameAs": ["https://www.linkedin.com/company/arcane-designer/", "https://www.youtube.com/@AIMonday", "https://open.spotify.com/show/3YuS205Pz6owg1eH1KXLul", "https://podcasts.apple.com/us/podcast/ai-monday-ai-news-tools-and-leaders/id6834921078", "https://www.instagram.com/aimondaypod/"]}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do I start using AI?", "acceptedAnswer": {"@type": "Answer", "text": "Pick one free tool, like ChatGPT or Claude, and use it for something you actually need this week. Ask it to draft an email, plan a meal or explain a bill. Real tasks teach you faster than tutorials. Our free 7-day guide gives you one small task a day to build the habit."}}, {"@type": "Question", "name": "Do I need to pay for AI tools?", "acceptedAnswer": {"@type": "Answer", "text": "Not to start. ChatGPT, Claude, Gemini, Grok, Copilot and Perplexity all have free versions. Paid plans add more use and better models, and most people only upgrade once they’re using a tool every day."}}, {"@type": "Question", "name": "What’s inside a kit?", "acceptedAnswer": {"@type": "Answer", "text": "Each kit is a download with copy-and-paste prompts, short screen-share videos of us doing the work and a first project to finish. You can start the day you buy it."}}, {"@type": "Question", "name": "Can I buy a kit for my team?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. A lot of business owners buy the AI for Marketing kit for their marketing person or team. For a whole team, the Complete Bundle covers everything."}}, {"@type": "Question", "name": "Is an AI course or certificate worth it?", "acceptedAnswer": {"@type": "Answer", "text": "It depends on your goal. University certificates in AI marketing often cost $2,000 to $5,000 and take months. If you want to use AI in your work, hands-on practice gets you there faster and for far less. That’s the idea behind our kits."}}]}</script>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Figtree:wght@400;500;600;700&family=Archivo:wdth,wght@90..112,500..800&display=swap">
+<link rel="stylesheet" href="/css/site.css?v=6">
+<style>
+/* ---------- hero ---------- */
+.hero { margin-top: -84px; padding: calc(84px + clamp(48px, 6vw, 84px)) 0 clamp(80px, 8vw, 110px); overflow: hidden; background:
+  radial-gradient(42% 60% at 92% 10%, rgba(8,216,160,.13), transparent 70%),
+  radial-gradient(36% 50% at 70% 100%, rgba(255,107,147,.1), transparent 70%),
+  radial-gradient(40% 50% at 0% 0%, rgba(35,141,187,.09), transparent 70%),
+  linear-gradient(180deg, #f5f8fc, #fff 80%); }
+.hero-grid { display: grid; grid-template-columns: 1.02fr 1fr; gap: clamp(36px, 5vw, 72px); align-items: center; }
+.hero-copy { display: grid; gap: 26px; justify-items: start; }
+.hero-copy .lead { max-width: 540px; }
+.hero h1 { position: relative; z-index: 0; }
+.hero h1 .hl { position: relative; white-space: nowrap; }
+.hero h1 .hl svg { position: absolute; left: -.02em; width: calc(100% + .04em); bottom: -.2em; height: .3em; overflow: visible; pointer-events: none; }
+.hero h1 .hl path { fill: none; stroke: url(#hlGrad); stroke-width: 6.5; stroke-linecap: round; stroke-dasharray: 1; stroke-dashoffset: 1; animation: draw .9s .75s cubic-bezier(.6,.05,.3,1) forwards; }
+@keyframes draw { to { stroke-dashoffset: 0; } }
+.ctas { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; }
+.js .hero-copy > * { opacity: 0; transform: translateY(18px); animation: up .9s var(--ease) forwards; }
+.js .hero-copy > :nth-child(2) { animation-delay: .1s; } .js .hero-copy > :nth-child(3) { animation-delay: .2s; } .js .hero-copy > :nth-child(4) { animation-delay: .3s; }
+@keyframes up { to { opacity: 1; transform: none; } }
+
+.hero-art { position: relative; margin-bottom: 20px; }
+.photo { position: relative; border-radius: 28px; overflow: hidden; box-shadow: var(--shadow-lg); background: var(--soft-2); }
+.photo img { width: 100%; height: 100%; object-fit: cover; }
+.hero-art .photo { aspect-ratio: 5 / 4.85; }
+/* framing chosen by Nathan: --x and --y place the photo's top-left corner (percent of the frame), --zoom sets its width */
+.hero-art .photo { --x: -12%; --y: -32.9%; --zoom: 1.12; }
+.hero-art .photo img { position: absolute; left: var(--x); top: var(--y); width: calc(var(--zoom) * 100%); height: auto; max-width: none; object-fit: fill; }
+.js .hero-art .photo { opacity: 0; transform: scale(.97); animation: pop 1.1s .15s var(--ease) forwards; }
+.js .hero-art .photo img { transform: scale(1.06); animation: settle 1.8s .15s var(--ease) forwards; }
+@keyframes pop { to { opacity: 1; transform: none; } }
+@keyframes settle { to { transform: scale(1); } }
+.float { position: absolute; background: #fff; border-radius: 18px; box-shadow: var(--shadow); padding: 16px 18px; }
+.js .float { opacity: 0; animation: floatIn .9s var(--ease) forwards; }
+@keyframes floatIn { from { opacity: 0; transform: translateY(16px) scale(.97); } to { opacity: 1; transform: none; } }
+.f-progress { right: -30px; top: -26px; width: 272px; animation-delay: .75s !important; }
+.f-copied { left: -34px; bottom: 40px; display: flex; align-items: center; gap: 12px; padding: 13px 18px 13px 13px; border-radius: 16px; animation-delay: 1.15s !important; }
+.f-copied .ic { width: 36px; height: 36px; border-radius: 10px; display: grid; place-items: center; background: rgba(35,141,187,.12); flex: none; }
+.f-copied .ic svg { width: 18px; height: 18px; stroke: var(--blue-ink); stroke-width: 2.2; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+.f-copied b { display: block; font-size: .93rem; font-weight: 650; line-height: 1.25; white-space: nowrap; }
+.f-copied small { display: flex; align-items: center; gap: 5px; font-size: .82rem; color: var(--teal-ink); font-weight: 600; margin-top: 2px; }
+.f-copied small::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: var(--teal); }
+.f-progress .top { display: flex; align-items: center; justify-content: space-between; gap: 10px; font-size: .86rem; color: var(--ink-3); }
+.f-progress .top b { color: var(--ink); font-size: .95rem; font-weight: 700; }
+.f-progress ul { list-style: none; margin: 12px 0 0; padding: 0; display: grid; gap: 9px; }
+.f-progress li { display: flex; align-items: center; gap: 10px; font-size: .9rem; color: var(--ink-2); line-height: 1.3; }
+.tick { flex: none; width: 20px; height: 20px; border-radius: 6px; box-shadow: inset 0 0 0 1.5px var(--line-2); display: grid; place-items: center; transition: background .3s, box-shadow .3s; }
+.tick svg { width: 12px; height: 12px; stroke: #fff; stroke-width: 3.4; fill: none; stroke-dasharray: 20; stroke-dashoffset: 20; transition: stroke-dashoffset .35s .1s ease; }
+.done .tick { background: var(--teal-ink); box-shadow: none; }
+.done .tick svg { stroke-dashoffset: 0; }
+.done .t-text { color: var(--ink-3); text-decoration: line-through; text-decoration-color: rgba(24,22,58,.25); }
+.bar { height: 6px; border-radius: 6px; background: var(--soft-2); overflow: hidden; margin-top: 12px; }
+.bar i { display: block; height: 100%; width: var(--w, 0%); border-radius: inherit; background: linear-gradient(90deg, var(--teal), var(--blue)); transition: width .8s var(--ease); }
+.hx-float { position: absolute; width: var(--s); pointer-events: none; filter: drop-shadow(0 10px 14px rgba(24,22,58,.18)); animation: drift 9s ease-in-out infinite alternate; animation-delay: var(--dl, 0s); }
+
+/* tools strip */
+.tools { border-block: 1px solid var(--line); background: #fff; }
+.tools-row { display: flex; align-items: center; gap: 18px 40px; flex-wrap: wrap; padding-block: 26px; justify-content: center; }
+.tools-row p { color: var(--ink-3); font-size: .97rem; }
+.tools-row ul { list-style: none; display: flex; flex-wrap: wrap; gap: 12px 34px; margin: 0; padding: 0; justify-content: center; }
+.tools-row li { font: 680 1.08rem/1 var(--head); letter-spacing: -.01em; color: #6d6c84; }
+
+/* ---------- who it's for ---------- */
+.who-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 22px; margin-top: 56px; }
+.who { display: grid; grid-template-rows: auto 1fr; background: #fff; border-radius: 22px; overflow: hidden; box-shadow: var(--shadow-sm), inset 0 0 0 1px var(--line); }
+.who .ph { aspect-ratio: 4 / 3.2; overflow: hidden; }
+.who .ph img { width: 100%; height: 100%; object-fit: cover; }
+.who .body { padding: 22px 22px 26px; display: grid; gap: 10px; align-content: start; }
+.who p { color: var(--ink-2); font-size: .98rem; line-height: 1.55; }
+
+/* ---------- how the guide works ---------- */
+.how { background: var(--soft); overflow: hidden; }
+.how-grid { display: grid; grid-template-columns: 1fr 1.05fr; gap: clamp(40px, 6vw, 90px); align-items: center; }
+.points { display: grid; grid-template-columns: 1fr 1fr; gap: 28px 32px; margin-top: 40px; }
+.point { display: grid; gap: 6px; }
+.point .ico { width: 42px; height: 42px; border-radius: 12px; display: grid; place-items: center; margin-bottom: 8px; background: #fff; box-shadow: var(--shadow-sm); }
+.point .ico svg { width: 20px; height: 20px; stroke: var(--teal-ink); fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.point:nth-child(2) .ico svg { stroke: var(--blue-ink); } .point:nth-child(3) .ico svg { stroke: var(--pink-ink); }
+.point p { color: var(--ink-2); font-size: .98rem; line-height: 1.55; }
+.point h3 { font-size: 1.08rem; }
+.course-wrap { padding-bottom: 30px; }
+.course { position: relative; background: #fff; border-radius: 24px; box-shadow: var(--shadow-lg); padding: 26px 26px 22px; }
+.course-top { display: flex; align-items: center; gap: 18px; padding-bottom: 20px; border-bottom: 1px solid var(--line); }
+.ring { position: relative; width: 62px; height: 62px; flex: none; }
+.ring svg { width: 100%; height: 100%; transform: rotate(-90deg); }
+.ring circle { fill: none; stroke-width: 6; }
+.ring .bg { stroke: var(--soft-2); }
+.ring .fg { stroke: url(#ringGrad); stroke-linecap: round; stroke-dasharray: 163.4; stroke-dashoffset: 163.4; transition: stroke-dashoffset .6s var(--ease); }
+.ring b { position: absolute; inset: 0; display: grid; place-items: center; font: 700 .95rem/1 var(--body); }
+.course-top h3 { font-size: 1.15rem; }
+.course-top p { font-size: .9rem; color: var(--ink-3); margin-top: 3px; }
+.mods { list-style: none; padding: 0; margin: 10px 0 0; display: grid; }
+.mods > li { padding: 12px 4px; display: grid; grid-template-columns: auto 1fr auto; gap: 14px; align-items: center; border-bottom: 1px solid var(--line); }
+.mods > li:last-child { border-bottom: 0; }
+.mods .t-text { font-weight: 600; font-size: .98rem; line-height: 1.3; transition: color .3s; }
+.mods small { display: block; font-weight: 500; color: var(--ink-3); font-size: .84rem; margin-top: 2px; }
+.mods .len { font-size: .84rem; color: var(--ink-3); display: inline-flex; align-items: center; gap: 6px; }
+.mods .len svg { width: 14px; height: 14px; stroke: currentColor; fill: none; stroke-width: 2; }
+.mods .skip { font-size: .78rem; font-weight: 700; color: var(--blue-ink); background: rgba(35,141,187,.1); padding: 4px 9px; border-radius: 999px; white-space: nowrap; opacity: 0; transform: scale(.9); transition: opacity .3s, transform .3s; }
+.mods li.jump .skip { opacity: 1; transform: none; }
+.cert { position: absolute; right: 24px; bottom: -38px; width: 300px; padding: 16px 20px; border-radius: 18px; background: linear-gradient(150deg, #fff, #f3fbf8); box-shadow: var(--shadow-lg), inset 0 0 0 1px rgba(8,216,160,.25); display: grid; grid-template-columns: auto 1fr; gap: 14px; align-items: center; opacity: 0; transform: translateY(20px) scale(.95) rotate(-2deg); transition: opacity .7s var(--ease), transform .8s cubic-bezier(.2,1.3,.3,1); }
+.cert.show { opacity: 1; transform: rotate(-2deg); }
+.cert .seal { width: 46px; height: 50px; display: grid; place-items: center; background: linear-gradient(180deg, #6ff8d3, #08cf99); clip-path: polygon(50% 0, 100% 25%, 100% 75%, 50% 100%, 0 75%, 0 25%); }
+.cert .seal svg { width: 22px; height: 22px; stroke: #083a2c; fill: none; stroke-width: 2.6; stroke-linecap: round; stroke-linejoin: round; }
+.cert b { display: block; font: 700 1rem/1.25 var(--body); white-space: nowrap; }
+.cert span { font-size: .86rem; color: var(--ink-3); }
+
+/* ---------- price ---------- */
+.price-grid { display: grid; grid-template-columns: .9fr 1.1fr; gap: clamp(40px, 6vw, 90px); align-items: center; }
+.price-copy { display: grid; gap: 20px; justify-items: start; }
+.price-copy .btn { margin-top: 10px; }
+.bars { list-style: none; margin: 0; padding: 0; display: grid; gap: 22px; }
+.bars li { display: grid; gap: 8px; }
+.bars .row { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; }
+.bars .what { color: var(--ink-2); font-size: .98rem; }
+.bars .amt { font: 700 1.2rem/1 var(--head); letter-spacing: -.01em; font-variant-numeric: tabular-nums; }
+.bars .track { height: 14px; background: var(--soft); border-radius: 999px; overflow: hidden; }
+.bars .fill { height: 100%; width: 0; border-radius: inherit; background: #c9cddb; transition: width 1.4s var(--ease); transition-delay: var(--d, 0s); }
+.bars li.ours { margin: 6px -18px 0; padding: 16px 18px 16px; border-radius: 18px; background: linear-gradient(160deg, #f0fcf7, #e8f8f1); box-shadow: inset 0 0 0 1.5px rgba(8,216,160,.35), 0 14px 30px -18px rgba(3,122,91,.45); transform: translateY(-2px); }
+.bars li.ours .what { color: var(--ink); font-weight: 700; display: inline-flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.bars .pill { font: 700 .76rem/1 var(--body); color: #fff; background: var(--teal-ink); padding: 5px 9px 5px; border-radius: 999px; white-space: nowrap; }
+.bars .amt-wrap { display: inline-flex; align-items: center; gap: 8px; }
+.bars .ok { width: 22px; height: 22px; border-radius: 50%; background: var(--teal); display: grid; place-items: center; }
+.bars .ok svg { width: 13px; height: 13px; stroke: #063b2c; stroke-width: 3.2; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+.bars .save-line { font-size: .92rem; font-weight: 600; color: var(--teal-ink); }
+.bars li.ours .amt { color: var(--teal-ink); }
+.bars li.c1 .fill { background: linear-gradient(90deg, #ee5a52, #d42f3a); }
+.bars li.c2 .fill { background: linear-gradient(90deg, #ffb36b, #f58a3c); }
+.bars li.c3 .fill { background: linear-gradient(90deg, #ffe08a, #f5c33b); }
+.bars li.ours .fill { background: linear-gradient(90deg, #3ff0c0, #08d8a0 55%, #0fb87a); }
+.bars li.ours .track { background: rgba(255,255,255,.75); }
+.bars-note { margin-top: 18px; font-size: .86rem; color: var(--ink-3); }
+
+/* ---------- courses ---------- */
+.guide { background: linear-gradient(180deg, var(--soft), #fff); overflow: hidden; }
+/* the courses and reviews sections share a white background, so trim the gap between them */
+.guide { padding-bottom: clamp(64px, 7vw, 100px); }
+#reviews { padding-top: clamp(32px, 4vw, 56px); }
+.guide-grid { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(40px, 6vw, 90px); align-items: center; }
+.g-art { position: relative; margin-bottom: 24px; }
+.g-art .photo { aspect-ratio: 5 / 5.3; }
+.f-sched { right: -26px; bottom: -26px; display: flex; align-items: center; gap: 12px; padding: 14px 18px 14px 14px; }
+.f-sched .tick-c { width: 34px; height: 34px; border-radius: 50%; display: grid; place-items: center; background: var(--teal-ink); flex: none; }
+.f-sched .tick-c svg { width: 16px; height: 16px; stroke: #fff; stroke-width: 3; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+.f-sched b { display: block; font-size: .95rem; line-height: 1.2; white-space: nowrap; }
+.f-sched small { display: block; color: var(--ink-3); font-size: .84rem; margin-top: 2px; white-space: nowrap; }
+.js .g-art .float { animation: none; opacity: 0; transform: translateY(14px); transition: opacity .7s .5s var(--ease), transform .8s .5s var(--ease); }
+.js .g-art.in .float { opacity: 1; transform: none; }
+.levels { list-style: none; padding: 0; margin: 34px 0 0; display: grid; gap: 10px; }
+.levels li { display: grid; grid-template-columns: 38px 1fr; align-items: start; gap: 16px; padding: 18px 20px; border-radius: 18px; background: #fff; box-shadow: inset 0 0 0 1px var(--line); transition: box-shadow .25s, transform .3s var(--ease), opacity .8s var(--ease); }
+.levels li:hover, .levels li.lit { box-shadow: inset 0 0 0 1.5px var(--ink), var(--shadow-sm); transform: translateX(4px); }
+.levels .n { width: 32px; height: 36px; display: grid; place-items: center; font: 400 1.25rem/1 var(--mark); color: #0c1a15; padding-top: 2px; clip-path: polygon(50% 0, 100% 25%, 100% 75%, 50% 100%, 0 75%, 0 25%); background: linear-gradient(180deg, #6ff8d3, #08cf99); }
+.levels li:nth-child(2) .n { background: linear-gradient(180deg, #78cdf2, #2385b4); }
+.levels li:nth-child(3) .n { background: linear-gradient(180deg, #ffb3c8, #f0547f); }
+.levels b { display: block; font-weight: 700; font-size: 1.05rem; margin-bottom: 3px; }
+.levels p { color: var(--ink-2); font-size: .97rem; line-height: 1.5; }
+.buy { margin-top: 28px; display: flex; flex-wrap: wrap; align-items: center; gap: 14px 24px; }
+.buy .amt { font: 720 2.2rem/1 var(--head); letter-spacing: -.03em; }
+.buy small { display: block; color: var(--ink-3); font-size: .9rem; margin-top: 4px; }
+
+/* ---------- reviews: one card, the quote changes inside it ---------- */
+.rev { position: relative; margin-top: 44px; border-radius: 32px; overflow: hidden; padding: clamp(36px, 5vw, 64px) clamp(28px, 6vw, 80px) 0; background:
+  radial-gradient(50% 80% at 0% 100%, rgba(8,216,160,.2), transparent 65%),
+  radial-gradient(45% 70% at 100% 0%, rgba(255,107,147,.14), transparent 65%),
+  radial-gradient(40% 60% at 65% 70%, rgba(35,141,187,.1), transparent 70%),
+  linear-gradient(160deg, #f1f4fa, #eaf0f7); box-shadow: inset 0 0 0 1px rgba(255,255,255,.8); }
+.rev-hx { position: absolute; right: -34px; top: -38px; width: 150px; transform: rotate(14deg); filter: drop-shadow(0 18px 20px rgba(24,22,58,.16)); pointer-events: none; }
+.rev-hx.b { right: 150px; top: 92px; width: 40px; transform: rotate(-10deg); }
+.quotes { display: grid; max-width: 820px; }
+.quote { grid-area: 1 / 1; margin: 0; display: grid; align-content: center; gap: 22px; min-height: 230px; opacity: 0; transform: translateY(12px); transition: opacity .55s var(--ease), transform .7s var(--ease); pointer-events: none; }
+.quote.on { opacity: 1; transform: none; pointer-events: auto; }
+.quote .stars { display: flex; gap: 3px; color: #f5b400; }
+.quote .stars svg { width: 18px; height: 18px; }
+.quote blockquote { margin: 0; font: 500 clamp(1.25rem, 1rem + .8vw, 1.6rem)/1.5 var(--body); color: var(--ink); letter-spacing: -.008em; text-wrap: pretty; }
+.quote.short blockquote { font-size: clamp(1.6rem, 1.2rem + 1.2vw, 2.2rem); font-family: var(--head); font-weight: 650; letter-spacing: -.02em; }
+.quote .by { display: flex; align-items: center; gap: 12px; font-size: 1rem; }
+.quote .by b { font-weight: 650; }
+.av { width: 40px; height: 40px; border-radius: 50%; display: grid; place-items: center; font: 700 .95rem/1 var(--body); color: #fff; box-shadow: 0 0 0 3px rgba(255,255,255,.8); }
+.rev-foot { display: flex; align-items: center; gap: 24px; padding: 26px 0 clamp(24px, 3vw, 32px); }
+.segs { flex: 1; display: flex; gap: 8px; }
+.segs button { flex: 1; height: 18px; padding: 7px 0; border: 0; background: none; cursor: pointer; }
+.segs i { display: block; height: 4px; border-radius: 4px; background: rgba(24,22,58,.1); position: relative; overflow: hidden; transition: background .2s; }
+.segs button:hover i { background: rgba(24,22,58,.18); }
+.segs i::after { content: ""; position: absolute; inset: 0; border-radius: inherit; background: linear-gradient(90deg, var(--teal), var(--blue)); transform: scaleX(0); transform-origin: left; }
+.segs button.past i::after { transform: scaleX(1); }
+.segs button[aria-selected="true"] i::after { animation: prog var(--dur, 5s) linear forwards; }
+.rev.paused .segs i::after { animation-play-state: paused; }
+@keyframes prog { to { transform: scaleX(1); } }
+.rev-arrows { display: flex; gap: 8px; }
+.rev-more { margin-top: 20px; font-size: .97rem; }
+.rev-more svg { width: 15px; height: 15px; stroke: currentColor; fill: none; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; transition: transform .2s var(--ease); }
+.rev-more:hover svg { transform: translate(2px, -2px); }
+.rev-arrows button { width: 44px; height: 44px; border-radius: 50%; border: 0; background: #fff; box-shadow: var(--shadow-sm); cursor: pointer; display: grid; place-items: center; color: var(--ink); transition: transform .2s, box-shadow .2s; }
+.rev-arrows button:hover { transform: translateY(-2px); box-shadow: var(--shadow); }
+.rev-arrows svg { width: 18px; height: 18px; stroke: currentColor; fill: none; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
+
+/* ---------- about ---------- */
+.about { background: var(--soft); }
+.about-grid { display: grid; grid-template-columns: 1.1fr .9fr; gap: clamp(40px, 6vw, 90px); align-items: center; }
+.about-copy { display: grid; gap: 20px; justify-items: start; }
+.about-copy .ctas { margin-top: 8px; }
+.about-copy .lead + .lead { margin-top: -6px; }
+.people { display: grid; gap: 16px; }
+.person { display: grid; grid-template-columns: 76px 1fr; gap: 20px; align-items: center; padding: 22px 24px; border-radius: 22px; background: #fff; box-shadow: var(--shadow-sm), inset 0 0 0 1px var(--line); }
+.person:nth-child(2) { margin-left: clamp(0px, 6vw, 56px); }
+.hexav { position: relative; width: 72px; height: 72px; display: grid; place-items: center; }
+.hexav img { position: absolute; inset: 0; width: 100%; height: 100%; filter: drop-shadow(0 8px 10px rgba(24,22,58,.2)); transition: transform .5s cubic-bezier(.3,1.6,.5,1); }
+.person:hover .hexav img { transform: rotate(30deg) scale(1.04); }
+.hexav b { position: relative; font: 720 1.55rem/1 var(--head); color: #0c1a15; }
+.person h3 { font-size: 1.15rem; }
+.person p { color: var(--ink-2); font-size: .97rem; margin-top: 4px; line-height: 1.5; }
+
+/* ---------- closer: Arc sits on the edge of the box ---------- */
+.closer { padding: 40px 0 clamp(120px, 11vw, 150px); }
+.launchpad { --pad: clamp(34px, 4vw, 52px); position: relative; border-radius: 32px; display: grid; grid-template-columns: .85fr 1.15fr; align-items: center; gap: 20px; padding: var(--pad) clamp(28px, 5vw, 72px); background:
+  radial-gradient(50% 70% at 0% 100%, rgba(8,216,160,.2), transparent 65%),
+  radial-gradient(45% 60% at 100% 0%, rgba(255,107,147,.14), transparent 65%),
+  radial-gradient(40% 60% at 60% 60%, rgba(35,141,187,.1), transparent 70%),
+  linear-gradient(160deg, #f1f4fa, #eaf0f7); }
+.arc-desk { position: relative; align-self: end; justify-self: center; width: 100%; max-width: 360px; margin: -110px 0 calc(-1 * var(--pad) - 70px); z-index: 2; }
+.arc-desk img { width: 100%; filter: drop-shadow(0 24px 16px rgba(24,22,58,.2)); }
+.arc-desk .emit { position: absolute; left: 62%; top: 44%; width: 2px; height: 2px; }
+.arc-desk::after { content: ""; position: absolute; left: 48%; top: 22%; width: 56%; height: 50%; background: radial-gradient(closest-side, rgba(8,216,160,.4), transparent); opacity: var(--glow, 0); transition: opacity 1s; pointer-events: none; filter: blur(10px); z-index: -1; }
+.launch { display: grid; gap: 26px; }
+.cards { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.lcard { position: relative; display: grid; gap: 6px; padding: 20px 22px; border-radius: 18px; text-decoration: none; background: rgba(255,255,255,.86); box-shadow: var(--shadow-sm), inset 0 0 0 1px rgba(255,255,255,.9); backdrop-filter: blur(6px); transition: transform .3s var(--ease), box-shadow .3s; }
+.lcard:hover { transform: translateY(-4px); box-shadow: var(--shadow); }
+.lcard b { font: 700 1.1rem/1.2 var(--head); letter-spacing: -.01em; display: flex; justify-content: space-between; align-items: center; gap: 10px; }
+.lcard b svg { width: 18px; height: 18px; stroke: currentColor; fill: none; stroke-width: 2.2; transition: transform .25s var(--ease); }
+.lcard:hover b svg { transform: translateX(3px); }
+.lcard span { color: var(--ink-2); font-size: .95rem; line-height: 1.45; }
+.lcard.go { background: linear-gradient(180deg, #4ff3c6, #08d8a0 60%, #06c491); box-shadow: inset 0 1.5px 0 rgba(255,255,255,.6), 0 4px 0 #048261, 0 18px 30px -14px rgba(8,216,160,.6); }
+.lcard.go span { color: #0a3a2c; }
+.js .lcard { opacity: 0; transform: translate(var(--fx, 0), var(--fy, 0)) scale(.2); transition: opacity .5s ease, transform .9s cubic-bezier(.2,1.1,.3,1); transition-delay: var(--d, 0s); }
+.js .launchpad.in .lcard { opacity: 1; transform: none; }
+.js .launchpad.in .lcard:hover { transform: translateY(-4px); transition-delay: 0s; }
+
+/* ---------- responsive ---------- */
+@media (max-width: 1080px) {
+  .who-grid { grid-template-columns: repeat(2, 1fr); }
+  .f-progress { right: -12px; } .f-copied { left: -14px; } .f-sched { right: -12px; }
+}
+@media (max-width: 900px) {
+  .hero-grid, .how-grid, .price-grid, .guide-grid, .about-grid { grid-template-columns: 1fr; }
+  .hero-art { max-width: 560px; width: 100%; justify-self: center; margin-top: 10px; margin-bottom: 40px; }
+  .launchpad { grid-template-columns: 1fr; }
+  .rev-hx { width: 110px; right: -30px; top: -34px; } .rev-hx.b { display: none; }
+  .quote { min-height: 300px; align-content: start; padding-top: 6px; }
+  .arc-desk { order: 2; max-width: 270px; margin: 0 0 calc(-1 * var(--pad) - 56px); }
+  .g-art { max-width: 560px; width: 100%; justify-self: center; }
+}
+@media (max-width: 600px) {
+  .who-grid { grid-template-columns: 1fr; }
+  .points { grid-template-columns: 1fr; gap: 22px; }
+  .cards { grid-template-columns: 1fr; }
+  .hero-art .photo { aspect-ratio: 4 / 4.4; border-radius: 22px; }
+  .hero-art { margin-bottom: 96px !important; }
+  .f-progress { right: 12px; top: auto; bottom: -88px; width: 236px; }
+  .f-copied { left: -6px; bottom: auto; top: -26px; padding: 10px 14px 10px 10px; }
+  .f-copied .ic { width: 30px; height: 30px; }
+  .f-copied b { font-size: .86rem; }
+  .f-sched { right: 12px; bottom: -30px; }
+  .cert { position: relative; right: auto; bottom: auto; margin: 18px auto 0; width: auto; }
+  .course-wrap { padding-bottom: 0; }
+  .course { padding: 20px 18px 16px; }
+  .mods .len { display: none; }
+  .ctas { width: 100%; }
+  .ctas .btn, .ctas .btn-quiet { flex: 1 1 auto; }
+  .person:nth-child(2) { margin-left: 0; }
+  .buy .btn { flex: 1 1 auto; }
+  .bars li.ours { margin: 6px -10px 0; padding: 14px 12px; }
+}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "@id": "https://arcanedesigner.com/#org", "name": "Arcane Designer", "legalName": "Arcane Designer LLC", "url": "https://arcanedesigner.com/", "logo": "https://arcanedesigner.com/android-chrome-512x512.png", "image": "https://arcanedesigner.com/assets/og.png", "description": "Practical AI courses for business owners, marketers and everyday people.", "founder": [{"@type": "Person", "name": "Nathan", "sameAs": "https://www.linkedin.com/in/nathan-gellatly/"}, {"@type": "Person", "name": "Jordan", "sameAs": "https://www.linkedin.com/in/jordangellatly/"}], "address": {"@type": "PostalAddress", "addressLocality": "Spokane", "addressRegion": "WA", "addressCountry": "US"}, "sameAs": ["https://www.linkedin.com/company/arcane-designer/", "https://www.youtube.com/@AIMonday", "https://open.spotify.com/show/3YuS205Pz6owg1eH1KXLul", "https://podcasts.apple.com/us/podcast/ai-monday-ai-news-tools-and-leaders/id6834921078", "https://www.instagram.com/aimondaypod/"]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "@id": "https://arcanedesigner.com/#site", "name": "Arcane Designer", "url": "https://arcanedesigner.com/", "publisher": {"@id": "https://arcanedesigner.com/#org"}, "inLanguage": "en"}</script>
+<script src="/js/site.js?v=6"></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<header class="site-head">
-  <div class="wrap head-row">
-    <a class="brand" href="/" aria-label="Arcane Designer home"><span class="mark3d" aria-hidden="true"><img class="hx" data-h="b" src="/assets/brand/hex-blue.webp" alt="" width="64" height="64"><img class="hx" data-h="p" src="/assets/brand/hex-pink.webp" alt="" width="64" height="64"><img class="hx" data-h="t" src="/assets/brand/hex-teal.webp" alt="" width="64" height="64"></span><span class="word">Arcane Designer</span></a>
-    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav" aria-label="Menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h10"/></svg></button>
-    <nav class="nav" id="nav" aria-label="Main"><a href="/kits/">Kits</a><a href="/podcast/">Podcast</a><a href="/blog/">Blog</a><a href="/questions/">Questions</a><a href="/about/">About</a><a class="btn " href="/free-guide/"><span>Free guide</span></a></nav>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="star" viewBox="0 0 20 20"><path fill="currentColor" d="M10 1.6l2.47 5.3 5.8.68-4.28 3.97 1.13 5.73L10 14.42l-5.12 2.86 1.13-5.73L1.73 7.58l5.8-.68z"/></symbol>
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7"/></symbol>
+  </defs>
+</svg>
+
+<header class="site-head" id="head">
+  <div class="wrap">
+    <div class="head-bar">
+      <a class="brand" href="/" aria-label="Arcane Designer home"><span class="mark3d" aria-hidden="true"><img class="hx" data-h="b" src="/assets/hex-blue.webp" alt=""><img class="hx" data-h="p" src="/assets/hex-pink.webp" alt=""><img class="hx" data-h="t" src="/assets/hex-teal.webp" alt=""></span><span class="word">Arcane Designer</span></a>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav" aria-label="Menu"><span></span></button>
+      <nav class="nav" id="nav" aria-label="Main"><div class="nav-dd"><a class="dd-top" href="/courses/" aria-haspopup="true" aria-expanded="false">Courses <svg viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg></a><div class="dd-panel"><a class="dd-item" href="/courses/ai-for-marketing/"><img src="/assets/hex-teal.webp" alt=""><span><b>AI for Marketing</b><small>Posts, emails and ads with AI</small></span></a><a class="dd-all" href="/courses/">See all courses <svg><use href="#arrow"/></svg></a></div></div><a href="/blog/">Blog</a><a href="/questions/">Questions</a><a href="/about/">About</a><a class="btn" href="/courses/ai-for-marketing/">Start learning</a></nav>
+    </div>
   </div>
 </header>
+
 <main id="main">
-<section class="hero-x dark-stage">
-  <div class="floaters" aria-hidden="true"><img class="fl" src="/assets/brand/hex-teal.webp" alt="" style="--x:7%;--y:18%;--s:120px;--k:0.7;--r:-14deg;--i:0"><img class="fl" src="/assets/brand/hex-pink.webp" alt="" style="--x:86%;--y:14%;--s:92px;--k:0.5;--r:10deg;--i:1"><img class="fl" src="/assets/brand/hex-blue.webp" alt="" style="--x:14%;--y:70%;--s:70px;--k:0.9;--r:8deg;--i:2"><img class="fl" src="/assets/brand/hex-teal.webp" alt="" style="--x:80%;--y:64%;--s:140px;--k:0.35;--r:-6deg;--i:3"><img class="fl" src="/assets/brand/hex-pink.webp" alt="" style="--x:27%;--y:8%;--s:46px;--k:1.1;--r:20deg;--i:4"><img class="fl" src="/assets/brand/hex-blue.webp" alt="" style="--x:66%;--y:6%;--s:58px;--k:0.8;--r:-18deg;--i:5"><img class="fl" src="/assets/brand/hex-pink.webp" alt="" style="--x:93%;--y:48%;--s:44px;--k:1.2;--r:4deg;--i:6"><img class="fl" src="/assets/brand/hex-teal.webp" alt="" style="--x:3%;--y:48%;--s:40px;--k:1.3;--r:30deg;--i:7"></div>
-  <div class="wrap hero-x-inner">
-    <h1 class="tag tag-soft"><span class="w">Don&rsquo;t go to school</span> <span class="w">for&nbsp;AI.</span></h1>
-    <p class="big">Download a kit, follow along with short videos of us doing the work, and make something real with AI tonight.</p>
-    <div class="row"><a class="btn " href="/free-guide/"><span>Get the free 7-day guide</span></a><a class="tlink light" href="/kits/">Browse the kits</a></div>
-  </div>
-</section>
 
-<section class="pin-price dark-stage" aria-label="What learning AI usually costs, compared with our kits">
-  <div class="pin-sticky">
-    <div class="wrap price-scene">
-      <div class="point-arc"><img src="/assets/arc/crouch-point.webp" alt="Arc, the Arcane Designer mascot, crouching and pointing at the price" width="513" height="900"><div class="bubble scene-bubble" aria-hidden="true"><span data-a="Watch the price." data-b="Way better.">Watch the price.</span></div></div>
-      <p class="scene-kicker">What it costs to learn AI</p>
-      <div class="ticker" data-stages="[[22000, &quot;An Ivy League executive AI program&quot;, &quot;Months of classes&quot;], [5000, &quot;A university AI marketing certificate&quot;, &quot;Often $2,000 to $5,000&quot;], [500, &quot;A professional marketing qualification&quot;, &quot;Usually $500 to $700&quot;], [297, &quot;Every Arcane Designer kit, all of it&quot;, &quot;Start tonight&quot;]]"><span class="cur">$</span><span class="num">22,000</span></div>
-      <p class="scene-label">An Ivy League executive AI program</p>
-      <p class="scene-sub">Months of classes</p>
-      <ol class="scene-steps"><li data-s="0"><b>$22,000</b>An Ivy League executive AI program</li><li data-s="1"><b>$5,000</b>A university AI marketing certificate</li><li data-s="2"><b>$500</b>A professional marketing qualification</li><li data-s="3"><b>$297</b>Every Arcane Designer kit, all of it</li></ol>
+<!-- hero -->
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <h1>Learn to use AI on the work you <span class="hl">already do<svg viewBox="0 0 200 20" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="hlGrad" x1="0" x2="1"><stop offset="0" stop-color="#08d8a0"/><stop offset="1" stop-color="#238dbb"/></linearGradient></defs><path pathLength="1" d="M3 15 C 45 6, 110 3, 197 9"/></svg></span>.</h1>
+      <p class="lead">Arcane Designer makes practical AI courses for business owners, marketers and anyone who wants help getting started. Every lesson walks you through a real task with tools like ChatGPT and Claude, so you finish each one with something you can use.</p>
+      <div class="ctas">
+        <a class="btn" href="/courses/ai-for-marketing/">Start learning <svg><use href="#arrow"/></svg></a>
+        <a class="btn-quiet" href="#how">How it works</a>
+      </div>
+    </div>
+
+    <div class="hero-art">
+      <img class="hx-float" src="/assets/hex-teal.webp" alt="" style="--s:64px;left:-30px;top:-22px;--r:-12deg">
+      <img class="hx-float" src="/assets/hex-blue.webp" alt="" style="--s:46px;right:-26px;top:58%;--r:6deg;--dl:-6s;z-index:2">
+      <div class="photo"><img src="https://images.unsplash.com/photo-1765648763894-db0aed00e058?w=1500&q=80" alt="A woman smiling as she works on her laptop at a cafe table" width="1500" height="2247"></div>
+
+      <div class="float f-copied" aria-hidden="true"><span class="ic"><svg viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="12" rx="2.5"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg></span><span><b>Write 5 subject lines for our spring sale</b><small>Prompt copied</small></span></div>
+
+      <div class="float f-progress" aria-hidden="true">
+        <div class="top"><b>AI for Marketing</b><span id="hp-count">3 of 9</span></div>
+        <div class="bar"><i id="hp-bar" style="--w:33%"></i></div>
+        <ul>
+          <li class="done"><span class="tick"><svg><use href="#check"/></svg></span><span class="t-text">Teach AI your brand</span></li>
+          <li class="hp-step"><span class="tick"><svg><use href="#check"/></svg></span><span class="t-text">A week of posts in one go</span></li>
+          <li class="hp-step"><span class="tick"><svg><use href="#check"/></svg></span><span class="t-text">This month&rsquo;s newsletter</span></li>
+        </ul>
+      </div>
+
     </div>
   </div>
 </section>
 
+<!-- tools -->
+<section class="tools" aria-label="Tools we teach">
+  <div class="wrap tools-row">
+    <p>Our courses cover</p>
+    <ul><li>ChatGPT</li><li>Claude</li><li>Gemini</li><li>Copilot</li><li>Perplexity</li><li>Grok</li><li>Muse</li></ul>
+  </div>
+</section>
+
+<!-- who it's for -->
 <section class="sec">
-  <div class="wrap split-head">
-    <h2 data-anim="left">You learn AI by using it.</h2>
-    <div data-anim="right" style="display:grid;gap:18px">
-      <p class="big">Courses spend weeks on theory. Every kit hands you real prompts and a first project, so the learning happens while you work.</p>
+  <div class="wrap">
+    <div class="sec-head" data-r>
+      <h2>Who our courses are for</h2>
+      <p class="lead">Most of the people we work with aren&rsquo;t technical. They run a business, handle the marketing or manage a team, and they&rsquo;d like AI to take some of the work off their plate.</p>
     </div>
-  </div>
-  <div class="wrap kit-grid">
-    <a class="price link-card kit-card " href="/kits/ai-for-marketing/" data-anim="up"><h3>AI for Marketing</h3><span class="amt">$97</span><p>Have AI write your posts, emails and ads in your brand, on a schedule.</p><span class="see">See what&rsquo;s inside</span></a><a class="price link-card kit-card " href="/kits/ai-beginner/" data-anim="up"><h3>AI Beginner Kit</h3><span class="amt">$47</span><p>A plain-English tour of ChatGPT, Claude, Gemini, Grok, Copilot, Perplexity and Meta&rsquo;s Muse.</p><span class="see">See what&rsquo;s inside</span></a><a class="price link-card kit-card " href="/kits/start-a-business/" data-anim="up"><h3>Start a Business with AI</h3><span class="amt">$97</span><p>Use AI to test an idea, name it, price it and find your first customers.</p><span class="see">See what&rsquo;s inside</span></a>
-  </div>
-  <p class="wrap" style="margin-top:34px"><a class="tlink" href="/kits/">See all the kits</a></p>
-</section>
-
-<section class="pin-steps" aria-label="The kits, piece by piece">
-  <div class="pin-sticky">
-    <div class="wrap mini-steps">
-      <svg class="hexbuild" viewBox="0 0 400 420" role="img" aria-label="Six pieces: the free guide and five kits">
-  <defs>
-    <linearGradient id="hg-teal" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6ff8d3"/><stop offset="1" stop-color="#08cf99"/></linearGradient>
-    <linearGradient id="hg-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#78cdf2"/><stop offset="1" stop-color="#2385b4"/></linearGradient>
-    <linearGradient id="hg-pink" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffb3c8"/><stop offset="1" stop-color="#f0547f"/></linearGradient>
-    <linearGradient id="hg-gloss" x1="0" y1="0" x2="0.25" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".75"/><stop offset=".38" stop-color="#fff" stop-opacity=".18"/><stop offset=".4" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".12"/></linearGradient>
-    <linearGradient id="hw-teal" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#05a77b"/><stop offset="1" stop-color="#026448"/></linearGradient>
-    <linearGradient id="hw-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1b6d95"/><stop offset="1" stop-color="#0f4560"/></linearGradient>
-    <linearGradient id="hw-pink" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#cc3a63"/><stop offset="1" stop-color="#8a1e3e"/></linearGradient>
-  </defs>
-  <polygon class="ghost" points="200.0,30.0 347.2,115.0 347.2,285.0 200.0,370.0 52.8,285.0 52.8,115.0"/>
-  <g class="tri" data-i="0" style="--tx:85px;--ty:-207px;--rot:-28deg"><polygon class="wall" points="347.2,115.0 200.0,200.0 200.0,222.0 347.2,137.0" fill="url(#hw-teal)"/><polygon class="top" points="200.0,200.0 200.0,30.0 347.2,115.0" fill="url(#hg-teal)"/><polygon class="gloss" points="200.0,200.0 200.0,30.0 347.2,115.0" fill="url(#hg-gloss)"/><polygon class="bevel" points="208.8,184.7 208.8,45.3 329.6,115.0"/><text x="249.1" y="115.0">1</text></g><g class="tri" data-i="5" style="--tx:-85px;--ty:-207px;--rot:28deg"><polygon class="wall" points="200.0,200.0 52.8,115.0 52.8,137.0 200.0,222.0" fill="url(#hw-pink)"/><polygon class="top" points="200.0,200.0 52.8,115.0 200.0,30.0" fill="url(#hg-pink)"/><polygon class="gloss" points="200.0,200.0 52.8,115.0 200.0,30.0" fill="url(#hg-gloss)"/><polygon class="bevel" points="191.2,184.7 70.4,115.0 191.2,45.3"/><text x="150.9" y="115.0">6</text></g><g class="tri" data-i="1" style="--tx:170px;--ty:-60px;--rot:28deg"><polygon class="wall" points="347.2,285.0 200.0,200.0 200.0,222.0 347.2,307.0" fill="url(#hw-blue)"/><polygon class="top" points="200.0,200.0 347.2,115.0 347.2,285.0" fill="url(#hg-blue)"/><polygon class="gloss" points="200.0,200.0 347.2,115.0 347.2,285.0" fill="url(#hg-gloss)"/><polygon class="bevel" points="217.7,200.0 338.4,130.3 338.4,269.7"/><text x="298.1" y="200.0">2</text></g><g class="tri" data-i="4" style="--tx:-170px;--ty:-60px;--rot:-28deg"><polygon class="wall" points="200.0,200.0 52.8,285.0 52.8,307.0 200.0,222.0" fill="url(#hw-blue)"/><polygon class="top" points="200.0,200.0 52.8,285.0 52.8,115.0" fill="url(#hg-blue)"/><polygon class="gloss" points="200.0,200.0 52.8,285.0 52.8,115.0" fill="url(#hg-gloss)"/><polygon class="bevel" points="182.3,200.0 61.6,269.7 61.6,130.3"/><text x="101.9" y="200.0">5</text></g><g class="tri" data-i="2" style="--tx:85px;--ty:87px;--rot:-28deg"><polygon class="wall" points="347.2,285.0 200.0,370.0 200.0,392.0 347.2,307.0" fill="url(#hw-pink)"/><polygon class="top" points="200.0,200.0 347.2,285.0 200.0,370.0" fill="url(#hg-pink)"/><polygon class="gloss" points="200.0,200.0 347.2,285.0 200.0,370.0" fill="url(#hg-gloss)"/><polygon class="bevel" points="208.8,215.3 329.6,285.0 208.8,354.7"/><text x="249.1" y="285.0">3</text></g><g class="tri" data-i="3" style="--tx:-85px;--ty:87px;--rot:28deg"><polygon class="wall" points="200.0,370.0 52.8,285.0 52.8,307.0 200.0,392.0" fill="url(#hw-teal)"/><polygon class="top" points="200.0,200.0 200.0,370.0 52.8,285.0" fill="url(#hg-teal)"/><polygon class="gloss" points="200.0,200.0 200.0,370.0 52.8,285.0" fill="url(#hg-gloss)"/><polygon class="bevel" points="191.2,215.3 191.2,354.7 70.4,285.0"/><text x="150.9" y="285.0">4</text></g>
-</svg>
-      <div>
-        <h2>Start free. Add pieces as you go.</h2>
-        <ol><li data-step="0"><a href="/free-guide/">Your First 7 Days with AI</a><em>Free</em></li><li data-step="1"><a href="/kits/ai-beginner/">AI Beginner Kit</a><em>$47</em></li><li data-step="2"><a href="/kits/ai-for-marketing/">AI for Marketing</a><em>$97</em></li><li data-step="3"><a href="/kits/start-a-business/">Start a Business with AI</a><em>$97</em></li><li data-step="4"><a href="/kits/build-your-website/">Build Your Website with AI</a><em>$97</em></li><li data-step="5"><a href="/kits/top-100-prompts/">Top 100 Prompts</a><em>$47</em></li></ol>
-        <a class="tlink" href="/kits/complete-bundle/">Or get the whole hexagon for $297</a>
+    <div class="who-grid">
+      <div class="who" data-r style="--d:0s">
+        <div class="ph"><img src="https://images.unsplash.com/photo-1753351052046-8c6818304a4f?w=800&h=640&fit=crop&q=80" alt="Two smiling cafe owners behind their counter" loading="lazy"></div>
+        <div class="body"><h3>Small business owners</h3><p>Spend less time writing posts, emails and promos, and more time running the business.</p></div>
+      </div>
+      <div class="who" data-r style="--d:.08s">
+        <div class="ph"><img src="https://images.unsplash.com/photo-1758876201598-67fd2a5570ed?w=800&h=640&fit=crop&q=80" alt="A woman taking notes beside her laptop at work" loading="lazy"></div>
+        <div class="body"><h3>Marketers</h3><p>Turn one good idea into a week of content that sounds like your brand.</p></div>
+      </div>
+      <div class="who" data-r style="--d:.16s">
+        <div class="ph"><img src="https://images.unsplash.com/photo-1704440349159-e7f8a6db589f?w=800&h=640&fit=crop&q=80" alt="Two coworkers looking over a project together" loading="lazy"></div>
+        <div class="body"><h3>Team leads</h3><p>Get everyone using AI the same way, with lessons they can work through on their own time.</p></div>
+      </div>
+      <div class="who" data-r style="--d:.24s">
+        <div class="ph"><img src="https://images.unsplash.com/photo-1758612898258-398a43e7fd65?w=800&h=640&fit=crop&crop=faces&q=80" alt="An older man with glasses learning on his laptop" loading="lazy"></div>
+        <div class="body"><h3>Complete beginners</h3><p>Everything is explained in plain English, and nothing you try can break anything.</p></div>
       </div>
     </div>
   </div>
 </section>
 
-<section class="sec spotlight">
-  <div class="wrap spot-grid">
-    <div data-anim="left">
-      <h2>Stop typing a prompt every time you need a post.</h2>
-      <p class="big" style="margin-top:20px">The AI for Marketing kit takes you from asking good questions to having AI make your content on its own, in your brand.</p>
-      <div class="row" style="margin-top:28px"><a class="btn " href="/kits/ai-for-marketing/"><span>See the marketing kit</span></a><span class="muted">$97</span></div>
-    </div>
-    <ol class="levels" data-anim="right"><li><span class="n">01</span><b>Ask</b><p>Real prompts for posts, emails, ads and web pages. Copy, paste, tweak, done.</p></li><li><span class="n">02</span><b>Automate</b><p>Set up recurring Claude tasks, so new content shows up on a schedule without you asking.</p></li><li><span class="n">03</span><b>Build</b><p>Use Codex to build a small program that knows when to post and writes it in your brand. Even if you&rsquo;ve never written code.</p></li></ol>
-  </div>
-  <div class="wrap"><aside class="arc-tip" data-anim="up"><img src="/assets/arc/crouch-point.webp" alt="" width="120" height="120" loading="lazy"><p><b>Arc&rsquo;s tip</b>Before you ask for a single post, tell the AI who your customer is and what they care about. Every answer after that gets better.</p></aside></div>
-</section>
-
-<section class="sec team-sec navy-sec">
-  <div class="wrap team">
-    <div data-anim="left">
-      <h2>Got a marketing person? Hand them this.</h2>
-      <p class="big">Sending one employee to a university AI certificate can cost $2,000 to $5,000. The $97 marketing kit teaches the AI workflows your team can use on the job.</p>
-      <div class="row" style="margin-top:26px"><a class="btn " href="/kits/ai-for-marketing/"><span>See the marketing kit</span></a><a class="tlink light" href="/kits/complete-bundle/">Or the full bundle</a></div>
-    </div>
-    <div class="team-compare" data-anim="right">
-      <div><span>University certificate</span><b>$2,000+</b><i>Months of classes</i></div>
-      <div class="ours"><span>AI for Marketing kit</span><b>$97</b><i>Coming soon</i></div>
-    </div>
-  </div>
-</section>
-
-<section class="sec podcast-teaser">
-  <div class="wrap pod">
-    <div class="pod-art" data-anim="left"><img src="/assets/arc/presents-floor.webp" alt="" width="499" height="900" loading="lazy"><span class="mic">AI<br>Monday</span></div>
-    <div data-anim="right">
-      <h2>AI Monday</h2>
-      <p class="big" style="margin-top:18px">Our podcast. AI news, the tools worth trying and real examples of us doing the same kind of work that&rsquo;s in the kits.</p>
-      <div style="margin-top:26px"><div class="pbtns"><a class="pbtn" href="https://www.youtube.com/@AIMonday" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="1.5" y="4.5" width="21" height="15" rx="4.5" fill="#FF0033"/><path d="M10 8.6v6.8l5.8-3.4z" fill="#fff"/></svg><span><small>Watch on</small>YouTube</span></a><a class="pbtn" href="https://open.spotify.com/show/3YuS205Pz6owg1eH1KXLul" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#1ED760"/><path d="M6.4 9.3c3.9-1.1 8.2-.8 11.5 1M7 12.4c3.2-.9 6.6-.6 9.4.9M7.6 15.4c2.6-.7 5.2-.5 7.4.7" fill="none" stroke="#0a0a0a" stroke-width="1.6" stroke-linecap="round"/></svg><span><small>Listen on</small>Spotify</span></a><a class="pbtn" href="https://podcasts.apple.com/us/podcast/ai-monday-ai-news-tools-and-leaders/id6834921078" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><defs><linearGradient id="ap-g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F452FF"/><stop offset="1" stop-color="#832BC1"/></linearGradient></defs><rect x="1" y="1" width="22" height="22" rx="6" fill="url(#ap-g)"/><circle cx="12" cy="10" r="2.2" fill="#fff"/><path d="M10.8 13.6h2.4l-.5 5.4h-1.4z" fill="#fff"/><path d="M8 14.6a5.2 5.2 0 1 1 8 0M6 16.2a7.6 7.6 0 1 1 12 0" fill="none" stroke="#fff" stroke-width="1.4" stroke-linecap="round"/></svg><span><small>Listen on</small>Apple Podcasts</span></a></div></div>
-      <p style="margin-top:22px"><a class="tlink" href="/podcast/">About the podcast</a></p>
-    </div>
-  </div>
-</section>
-
-<section class="sec gray-sec">
-  <div class="wrap faq-wrap">
-    <h2 data-anim="left">Questions.</h2>
+<!-- how it works -->
+<section class="sec how" id="how">
+  <div class="wrap how-grid">
     <div>
-      <div class="faq" data-anim="up"><details><summary>How do I start using AI?</summary><div><p>Pick one free tool, like ChatGPT or Claude, and use it for something you actually need this week. Ask it to draft an email, plan a meal or explain a bill. Real tasks teach you faster than tutorials. Our free 7-day guide gives you one small task a day to build the habit.</p></div></details><details><summary>Do I need to pay for AI tools?</summary><div><p>Not to start. ChatGPT, Claude, Gemini, Grok, Copilot and Perplexity all have free versions. Paid plans add more use and better models, and most people only upgrade once they&rsquo;re using a tool every day.</p></div></details><details><summary>What&rsquo;s inside a kit?</summary><div><p>Each kit is a download with copy-and-paste prompts, short screen-share videos of us doing the work and a first project to finish. You can start the day you buy it.</p></div></details><details><summary>Can I buy a kit for my team?</summary><div><p>Yes. A lot of business owners buy the AI for Marketing kit for their marketing person or team. For a whole team, the Complete Bundle covers everything.</p></div></details><details><summary>Is an AI course or certificate worth it?</summary><div><p>It depends on your goal. University certificates in AI marketing often cost $2,000 to $5,000 and take months. If you want to use AI in your work, hands-on practice gets you there faster and for far less. That&rsquo;s the idea behind our kits.</p></div></details></div>
-      <p style="margin-top:26px"><a class="tlink" href="/questions/">More questions about AI</a></p>
+      <div class="sec-head" data-r>
+        <h2>Learn at your own pace, in whatever order works for you.</h2>
+        <p class="lead">Each course is split into lessons you can finish in one sitting. Start with whatever you need this week and come back to the rest later. Once you&rsquo;ve checked off every lesson, you get a certificate.</p>
+      </div>
+      <div class="points">
+        <div class="point" data-r style="--d:.05s"><span class="ico"><svg viewBox="0 0 24 24"><path d="M4 6h10M4 12h16M4 18h12"/></svg></span><h3>Step-by-step lessons</h3><p>Each one walks you through a single task from start to finish.</p></div>
+        <div class="point" data-r style="--d:.12s"><span class="ico"><svg viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="12" rx="2.5"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg></span><h3>Prompts you can copy</h3><p>Paste one in, swap in your own details and you&rsquo;re on your way.</p></div>
+        <div class="point" data-r style="--d:.19s"><span class="ico"><svg viewBox="0 0 24 24"><path d="M3 10.5L12 4l9 6.5V20H3z"/><path d="M9 20v-6h6v6"/></svg></span><h3>Practice on your own work</h3><p>You use each lesson on your real business, so what you learn is useful right away.</p></div>
+        <div class="point" data-r style="--d:.26s"><span class="ico"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7"/></svg></span><h3>No tests</h3><p>There&rsquo;s nothing to pass. You earn the certificate by finishing the lessons.</p></div>
+      </div>
     </div>
-  </div>
-</section>
 
-<section class="pin-laptop navy-sec" aria-label="Where to next">
-  <div class="pin-sticky">
-    <div class="wrap laptop-scene">
-      <div class="arc-desk"><img src="/assets/arc/laptop.webp" alt="Arc working on a laptop" width="849" height="1012" loading="lazy"><span class="emit" aria-hidden="true"></span></div>
-      <div class="launch">
-        <h2>Where to next?</h2>
-        <div class="cards">
-          <a class="lcard go" href="/free-guide/"><b>Free guide</b><span>Seven days, one small task a day.</span></a>
-          <a class="lcard" href="/kits/"><b>The kits</b><span>Pick one and start today.</span></a>
-          <a class="lcard" href="/podcast/"><b>AI Monday</b><span>Watch how we use AI for real.</span></a>
-          <a class="lcard" href="/questions/"><b>Questions</b><span>Plain answers about using AI.</span></a>
+    <div class="course-wrap" data-r="right">
+      <div class="course" id="course">
+        <div class="course-top">
+          <div class="ring"><svg viewBox="0 0 62 62"><defs><linearGradient id="ringGrad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#08d8a0"/><stop offset="1" stop-color="#238dbb"/></linearGradient></defs><circle class="bg" cx="31" cy="31" r="26"/><circle class="fg" cx="31" cy="31" r="26"/></svg><b id="ring-pct">0%</b></div>
+          <div><h3>AI for Marketing</h3><p id="course-sub">6 lessons &middot; take them in any order</p></div>
+        </div>
+        <ul class="mods">
+          <li data-o="2"><span class="tick"><svg><use href="#check"/></svg></span><span class="t-text">Teach AI your brand<small>Your voice, your customer, your rules</small></span><span class="len"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>12 min</span></li>
+          <li data-o="3"><span class="tick"><svg><use href="#check"/></svg></span><span class="t-text">A month of posts in one sitting<small>Prompts for every platform</small></span><span class="len"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>18 min</span></li>
+          <li data-o="1" class="jumpable"><span class="tick"><svg><use href="#check"/></svg></span><span class="t-text">Emails people open<small>Better subject lines</small></span><span class="skip">Started here</span></li>
+          <li data-o="4"><span class="tick"><svg><use href="#check"/></svg></span><span class="t-text">Ads and landing pages<small>Write, test and pick a winner</small></span><span class="len"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>15 min</span></li>
+          <li data-o="5"><span class="tick"><svg><use href="#check"/></svg></span><span class="t-text">Put it on a schedule<small>Content that shows up on its own</small></span><span class="len"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>20 min</span></li>
+          <li data-o="6"><span class="tick"><svg><use href="#check"/></svg></span><span class="t-text">Build your own posting helper<small>No coding background needed</small></span><span class="len"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>25 min</span></li>
+        </ul>
+        <div class="cert" id="cert" aria-hidden="true">
+          <span class="seal"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7"/></svg></span>
+          <div><b>Certificate of completion</b><span>AI for Marketing</span></div>
         </div>
       </div>
     </div>
   </div>
 </section>
+
+<!-- price -->
+<section class="sec">
+  <div class="wrap price-grid">
+    <div class="price-copy" data-r>
+      <h2>Learning AI shouldn&rsquo;t cost a semester.</h2>
+      <p class="lead">University programs and AI certificates often cost thousands of dollars. We price our courses so anyone can get started.</p>
+      <a class="btn" href="/courses/">See all courses <svg><use href="#arrow"/></svg></a>
+    </div>
+    <div data-r="right">
+      <ul class="bars" id="bars">
+        <li data-v="22000" class="c1"><div class="row"><span class="what">Ivy League executive AI program</span><span class="amt">$0</span></div><div class="track"><div class="fill"></div></div></li>
+        <li data-v="5000" class="c2"><div class="row"><span class="what">University AI marketing certificate</span><span class="amt">$0</span></div><div class="track"><div class="fill" style="--d:.15s"></div></div></li>
+        <li data-v="500" class="c3"><div class="row"><span class="what">Professional marketing qualification</span><span class="amt">$0</span></div><div class="track"><div class="fill" style="--d:.3s"></div></div></li>
+        <li data-v="97" class="ours"><div class="row"><span class="what">An Arcane Designer course <span class="pill">Best value</span></span><span class="amt-wrap"><span class="ok"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7"/></svg></span><span class="amt">$0</span></span></div><div class="track"><div class="fill" style="--d:.45s"></div></div><p class="save-line">About 1/50th the cost of a university certificate</p></li>
+      </ul>
+      <p class="bars-note">Typical published prices. University certificates often run $2,000 to $5,000.</p>
+    </div>
+  </div>
+</section>
+
+<!-- courses -->
+<section class="sec guide" id="courses">
+  <div class="wrap guide-grid">
+    <div class="g-art" data-r>
+      <div class="photo"><img src="https://images.unsplash.com/photo-1753161618037-e6a8f740fd47?w=1100&h=1200&fit=crop&crop=faces&q=80" alt="A shop owner smiling at her laptop among racks of clothes" loading="lazy" width="1100" height="1200"></div>
+      <img class="hx-float" src="/assets/hex-blue.webp" alt="" style="--s:54px;right:-22px;top:-20px;--r:10deg">
+      <div class="float f-sched" aria-hidden="true">
+        <span class="tick-c"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7"/></svg></span>
+        <span><b>Post scheduled</b><small>Instagram &middot; Tuesday, 9:00 AM</small></span>
+      </div>
+    </div>
+    <div>
+      <div class="sec-head" data-r>
+        <h2>Every course takes you from asking to building.</h2>
+        <p class="lead">We start with getting good answers out of AI, then show you how to put the work you repeat on a schedule. By the end you&rsquo;ve built a small tool of your own, even if you&rsquo;ve never written code.</p>
+      </div>
+      <ol class="levels" id="levels">
+        <li data-r style="--d:.05s"><span class="n">1</span><div><b>Ask</b><p>Get useful results with prompts written for your kind of work.</p></div></li>
+        <li data-r style="--d:.12s"><span class="n">2</span><div><b>Automate</b><p>Set up the tasks you do every week so they run on their own.</p></div></li>
+        <li data-r style="--d:.19s"><span class="n">3</span><div><b>Build</b><p>Make a simple tool that handles one job for you. No coding background needed.</p></div></li>
+      </ol>
+      <div class="buy" data-r style="--d:.25s"><a class="btn" href="/courses/">See all courses <svg><use href="#arrow"/></svg></a></div>
+    </div>
+  </div>
+</section>
+
+<!-- reviews -->
+<section class="sec" id="reviews">
+  <div class="wrap">
+    <div class="sec-head" data-r>
+      <h2>From people we&rsquo;ve worked with.</h2>
+    </div>
+    <div class="rev" id="rev" data-r>
+      <img class="rev-hx" src="/assets/hex-teal.webp" alt="" aria-hidden="true">
+      <img class="rev-hx b" src="/assets/hex-pink.webp" alt="" aria-hidden="true">
+      <div class="quotes">
+        <figure class="quote on" id="q0" role="tabpanel" aria-labelledby="t0">
+          <div class="stars" aria-label="Five stars"><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg></div>
+          <blockquote>&ldquo;He has taught me best practices and nuances that can&rsquo;t be found other places. I feel more confident because of him and rely on him as a vital resource.&rdquo;</blockquote>
+          <figcaption class="by"><span class="av" style="background:#1b6f94">J</span><b>Janis L.</b></figcaption>
+        </figure>
+        <figure class="quote" id="q1" role="tabpanel" aria-labelledby="t1">
+          <div class="stars" aria-label="Five stars"><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg></div>
+          <blockquote>&ldquo;They take time to understand how you work and think through where AI could actually be useful. I always come away with ideas I can use and a better sense of what to do next.&rdquo;</blockquote>
+          <figcaption class="by"><span class="av" style="background:#037a5b">M</span><b>Makena D.</b></figcaption>
+        </figure>
+        <figure class="quote" id="q2" role="tabpanel" aria-labelledby="t2">
+          <div class="stars" aria-label="Five stars"><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg></div>
+          <blockquote>&ldquo;They work incredibly hard to achieve the results your business needs, and for us the strongest strength was how they catered to our business. I know I&rsquo;ll be coming back in the future!&rdquo;</blockquote>
+          <figcaption class="by"><span class="av" style="background:#1a113d">R</span><b>Riley B.</b></figcaption>
+        </figure>
+        <figure class="quote" id="q3" role="tabpanel" aria-labelledby="t3">
+          <div class="stars" aria-label="Five stars"><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg></div>
+          <blockquote>&ldquo;There is no better option if you want support in growing your business. The in-person expertise has really moved the needle for us.&rdquo;</blockquote>
+          <figcaption class="by"><span class="av" style="background:#c4305a">J</span><b>Joe G.</b></figcaption>
+        </figure>
+        <figure class="quote short" id="q4" role="tabpanel" aria-labelledby="t4">
+          <div class="stars" aria-label="Five stars"><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg></div>
+          <blockquote>&ldquo;Quality!&rdquo;</blockquote>
+          <figcaption class="by"><span class="av" style="background:#4a4966">S</span><b>Sarah</b></figcaption>
+        </figure>
+      </div>
+      <div class="rev-foot">
+        <div class="segs" role="tablist" aria-label="Reviews"><button type="button" role="tab" id="t0" aria-controls="q0" aria-selected="true" aria-label="Review from Janis L."><i></i></button><button type="button" role="tab" id="t1" aria-controls="q1" aria-selected="false" aria-label="Review from Makena D."><i></i></button><button type="button" role="tab" id="t2" aria-controls="q2" aria-selected="false" aria-label="Review from Riley B."><i></i></button><button type="button" role="tab" id="t3" aria-controls="q3" aria-selected="false" aria-label="Review from Joe G."><i></i></button><button type="button" role="tab" id="t4" aria-controls="q4" aria-selected="false" aria-label="Review from Sarah"><i></i></button></div>
+        <div class="rev-arrows">
+          <button type="button" id="rev-prev" aria-label="Previous review"><svg viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg></button>
+          <button type="button" id="rev-next" aria-label="Next review"><svg viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg></button>
+        </div>
+      </div>
+    </div>
+    <a class="link rev-more" href="https://share.google/ZEW7LQrqxK6wci65x" target="_blank" rel="noopener" data-r>Read more reviews on Google <svg viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
+  </div>
+</section>
+
+<!-- about -->
+<section class="sec about" id="about">
+  <div class="wrap about-grid">
+    <div class="about-copy" data-r>
+      <h2>Taught by people who use AI at work every day.</h2>
+      <p class="lead">We&rsquo;re Nathan and Jordan, based in Spokane, WA. We&rsquo;ve been using AI in our work since the early days of ChatGPT, back when most people were still figuring out what to ask it.</p>
+      <p class="lead">Since then we&rsquo;ve used it to build websites, run marketing and help clients find where it saves them real time. We build every course together, and every lesson is something we&rsquo;ve done ourselves.</p>
+      <div class="ctas"><a class="btn-quiet" href="/about/">More about us</a></div>
+    </div>
+    <div class="people">
+      <div class="person" data-r="right"><span class="hexav"><img src="/assets/hex-teal.webp" alt=""><b>N</b></span><div><h3>Nathan</h3><p>Designs and builds websites, apps and brands, most of it with AI.</p></div></div>
+      <div class="person" data-r="right" style="--d:.12s"><span class="hexav"><img src="/assets/hex-pink.webp" alt=""><b>J</b></span><div><h3>Jordan</h3><p>Works through real tasks with AI and shows people how to do the same.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- closer -->
+<section class="closer">
+  <div class="wrap">
+    <div class="launchpad" id="launchpad">
+      <div class="arc-desk" id="arc-desk"><img src="/assets/laptop.webp" alt="Arc, the Arcane Designer mascot, working on a laptop" width="849" height="1012" loading="lazy"><span class="emit" id="emit"></span></div>
+      <div class="launch">
+        <h2>Where to next?</h2>
+        <div class="cards">
+          <a class="lcard go" href="/courses/" style="--d:.1s"><b>See courses <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></b><span>Practical lessons from $97.</span></a>
+          <a class="lcard" href="#how" style="--d:.25s"><b>How it works <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></b><span>Take lessons in any order.</span></a>
+          <a class="lcard" href="#reviews" style="--d:.4s"><b>Reviews <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></b><span>What people say.</span></a>
+          <a class="lcard" href="/contact" style="--d:.55s"><b>Get in touch <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></b><span>Questions? Send us a note.</span></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
 </main>
+
 <footer class="site-foot">
+  <div class="foot-hx" aria-hidden="true">
+    <img src="/assets/hex-teal.webp" alt="" style="--s:120px;right:120px;bottom:40px;--r:-10deg">
+    <img src="/assets/hex-blue.webp" alt="" style="--s:80px;right:70px;bottom:170px;--r:8deg;--dl:-3s">
+    <img src="/assets/hex-pink.webp" alt="" style="--s:100px;right:24px;bottom:10px;--r:16deg;--dl:-6s">
+  </div>
   <div class="wrap">
     <div class="foot-row">
       <div class="foot-brand">
-        <a class="brand" href="/"><span class="mark3d" aria-hidden="true"><img class="hx" data-h="b" src="/assets/brand/hex-blue.webp" alt="" width="64" height="64"><img class="hx" data-h="p" src="/assets/brand/hex-pink.webp" alt="" width="64" height="64"><img class="hx" data-h="t" src="/assets/brand/hex-teal.webp" alt="" width="64" height="64"></span><span class="word">Arcane Designer</span></a>
-        <span>Practical AI training &amp; tools for business owners, marketers, and everyday people.</span>
-        <a class="btn " href="/free-guide/"><span>Get the free guide</span></a>
+        <a class="brand" href="/" aria-label="Arcane Designer home"><span class="mark3d" aria-hidden="true"><img class="hx" data-h="b" src="/assets/hex-blue.webp" alt=""><img class="hx" data-h="p" src="/assets/hex-pink.webp" alt=""><img class="hx" data-h="t" src="/assets/hex-teal.webp" alt=""></span><span class="word">Arcane Designer</span></a>
+        <span>Practical AI courses for business owners, marketers and everyday people.</span>
+        <a class="btn" href="/courses/ai-for-marketing/">Start learning</a>
       </div>
       <div class="foot-cols">
-        <div class="foot-col"><b>Explore</b><nav aria-label="Footer"><a href="/kits/">Kits</a><a href="/podcast/">Podcast</a><a href="/blog/">Blog</a><a href="/questions/">Questions</a><a href="/about/">About</a></nav></div>
-        <div class="foot-col"><b>AI Monday podcast</b><nav aria-label="Podcast"><a href="https://www.youtube.com/@AIMonday" target="_blank" rel="noopener">YouTube</a><a href="https://open.spotify.com/show/3YuS205Pz6owg1eH1KXLul" target="_blank" rel="noopener">Spotify</a><a href="https://podcasts.apple.com/us/podcast/ai-monday-ai-news-tools-and-leaders/id6834921078" target="_blank" rel="noopener">Apple Podcasts</a><a href="https://www.instagram.com/aimondaypod/" target="_blank" rel="noopener">Instagram</a></nav></div>
+        <div class="foot-col"><b>Learn</b><a href="/courses/">Courses</a><a href="/courses/ai-for-marketing/">AI for Marketing</a><a href="/questions/">Questions</a></div>
+        <div class="foot-col"><b>Company</b><a href="/about/">About</a><a href="/blog/">Blog</a></div>
+        <div class="foot-col"><b>AI Monday podcast</b><a href="https://www.youtube.com/@AIMonday" target="_blank" rel="noopener">YouTube</a><a href="https://open.spotify.com/show/3YuS205Pz6owg1eH1KXLul" target="_blank" rel="noopener">Spotify</a><a href="https://podcasts.apple.com/us/podcast/ai-monday-ai-news-tools-and-leaders/id6834921078" target="_blank" rel="noopener">Apple Podcasts</a><a href="https://www.instagram.com/aimondaypod/" target="_blank" rel="noopener">Instagram</a></div>
         <div class="foot-col"><b>Get in touch</b><a href="/contact">Contact</a><a href="https://www.linkedin.com/company/arcane-designer/" target="_blank" rel="noopener">LinkedIn</a></div>
       </div>
     </div>
-    <div class="foot-base"><span>&copy; <span id="year">2026</span> Arcane Designer LLC</span></div>
+    <div class="foot-base"><span>&copy; 2026 Arcane Designer LLC</span><span>Spokane, Washington</span></div>
   </div>
 </footer>
-<script src="/js/site.js?v=78" defer></script>
+<script>
+(() => {
+  const REDUCE = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const $ = (s, r = document) => r.querySelector(s);
+  const $$ = (s, r = document) => [...r.querySelectorAll(s)];
+  const clamp = (v, a = 0, b = 1) => Math.min(b, Math.max(a, v));
+  const easeOut = (t) => 1 - Math.pow(1 - t, 3);
+  const wait = (ms) => new Promise((r) => setTimeout(r, REDUCE ? 0 : ms));
+  const onView = (el, fn, opts = { threshold: .35 }) => {
+    if (!el) return;
+    const io = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { io.disconnect(); fn(); } }), opts);
+    io.observe(el);
+  };
+
+  // hero: the next lesson ticks itself off
+  (async () => {
+    // the card lands at about 1.65s; the next two lessons tick off right after, and the bar climbs with them
+    await wait(1850);
+    for (const [i, li] of $$('.hp-step').entries()) {
+      li.classList.add('done');
+      $('#hp-bar').style.setProperty('--w', ['44%', '56%'][i]);
+      $('#hp-count').textContent = (4 + i) + ' of 9';
+      await wait(550);
+    }
+  })();
+
+  // guide: lessons tick off out of order, then the certificate arrives
+  onView($('#course'), async () => {
+    const items = $$('#course .mods li');
+    const fg = $('#course .ring .fg'), pct = $('#ring-pct'), cert = $('#cert'), sub = $('#course-sub');
+    const C = 163.4; let n = 0;
+    const order = items.slice().sort((a, b) => a.dataset.o - b.dataset.o);
+    await wait(500);
+    for (const li of order) {
+      if (li.classList.contains('jumpable')) li.classList.add('jump');
+      li.classList.add('done'); n++;
+      fg.style.strokeDashoffset = C - C * n / items.length;
+      pct.textContent = Math.round(n / items.length * 100) + '%';
+      await wait(li.classList.contains('jumpable') ? 900 : 620);
+    }
+    sub.textContent = 'All 6 lessons done';
+    await wait(300);
+    cert.classList.add('show');
+  });
+
+  // price bars grow, and the numbers count up with them
+  onView($('#bars'), () => {
+    $$('#bars li').forEach((li, i) => {
+      const v = +li.dataset.v, amt = $('.amt', li);
+      // square-root scale keeps the order honest while leaving the cheapest bar wide enough to see
+      $('.fill', li).style.width = (li.classList.contains('ours') ? 6 : Math.sqrt(v / 22000) * 100) + '%';
+      const start = performance.now() + i * 150, dur = REDUCE ? 1 : 1300;
+      const step = (t) => {
+        const k = clamp((t - start) / dur);
+        amt.textContent = '$' + Math.round(v * easeOut(k)).toLocaleString('en-US');
+        if (k < 1) requestAnimationFrame(step);
+      };
+      requestAnimationFrame(step);
+    });
+  });
+
+
+  // reviews: the quote moves on by itself every 5 seconds; the bar segments and arrows jump around
+  (() => {
+    const rev = $('#rev'), tabs = $$('[role="tab"]', rev), quotes = $$('.quote', rev);
+    const DUR = 5000; let cur = 0, timer, left = DUR, started = 0, paused = false, seen = false;
+    const show = (i) => {
+      cur = (i + tabs.length) % tabs.length;
+      tabs.forEach((t, k) => { t.setAttribute('aria-selected', k === cur); t.classList.toggle('past', k < cur); });
+      quotes.forEach((q, k) => q.classList.toggle('on', k === cur));
+      const bar = $('i', tabs[cur]); bar.style.animation = 'none'; bar.offsetWidth; bar.style.animation = '';
+      restart();
+    };
+    const restart = () => { clearTimeout(timer); left = DUR; if (!paused && seen && !REDUCE) { started = Date.now(); timer = setTimeout(() => show(cur + 1), left); } };
+    const pause = () => { if (paused) return; paused = true; rev.classList.add('paused'); clearTimeout(timer); left -= Date.now() - started; };
+    const resume = () => { if (!paused || REDUCE) return; paused = false; rev.classList.remove('paused'); started = Date.now(); timer = setTimeout(() => show(cur + 1), Math.max(left, 600)); };
+    rev.style.setProperty('--dur', DUR / 1000 + 's');
+    tabs.forEach((t, i) => t.addEventListener('click', () => show(i)));
+    rev.addEventListener('keydown', (e) => { if (e.target.getAttribute('role') !== 'tab') return; if (e.key === 'ArrowRight') { e.preventDefault(); show(cur + 1); tabs[cur].focus(); } if (e.key === 'ArrowLeft') { e.preventDefault(); show(cur - 1); tabs[cur].focus(); } });
+    $('#rev-prev').addEventListener('click', () => show(cur - 1));
+    $('#rev-next').addEventListener('click', () => show(cur + 1));
+    rev.addEventListener('mouseenter', pause); rev.addEventListener('mouseleave', resume);
+    rev.addEventListener('focusin', pause); rev.addEventListener('focusout', resume);
+    rev.classList.add('paused');
+    onView(rev, () => { seen = true; if (!REDUCE && !rev.matches(':hover')) { paused = false; rev.classList.remove('paused'); } else paused = true; show(0); }, { threshold: .4 });
+  })();
+
+  // closer: the cards fly out of Arc's laptop
+  (() => {
+    const pad = $('#launchpad'), emit = $('#emit'), desk = $('#arc-desk');
+    const cards = $$('.lcard', pad);
+    const measure = () => {
+      if (pad.classList.contains('in')) return;
+      const e = emit.getBoundingClientRect();
+      cards.forEach((c) => {
+        const prev = c.style.transform; c.style.transition = 'none'; c.style.transform = 'none';
+        const r = c.getBoundingClientRect();
+        c.style.transform = prev; c.offsetWidth; c.style.transition = '';
+        c.style.setProperty('--fx', (e.left - (r.left + r.width / 2)) + 'px');
+        c.style.setProperty('--fy', (e.top - (r.top + r.height / 2)) + 'px');
+      });
+    };
+    measure(); addEventListener('resize', measure); addEventListener('load', measure);
+    onView(pad, () => { measure(); desk.style.setProperty('--glow', 1); requestAnimationFrame(() => pad.classList.add('in')); setTimeout(() => desk.style.setProperty('--glow', .35), 1800); }, { threshold: .45 });
+  })();
+})();
+</script>
 </body>
 </html>

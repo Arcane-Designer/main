@@ -1,65 +1,125 @@
 <!doctype html>
-<html lang="en" class="no-js">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Page Not Found | Arcane Designer</title>
-<meta name="description" content="This page does not exist.">
-<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="This page doesn’t exist.">
+<meta name="robots" content="noindex">
+<meta property="og:site_name" content="Arcane Designer">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Page Not Found | Arcane Designer">
-<meta property="og:description" content="This page does not exist.">
+<meta property="og:description" content="This page doesn’t exist.">
 <meta property="og:url" content="https://arcanedesigner.com/404">
 <meta property="og:image" content="https://arcanedesigner.com/assets/og.png">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#0c0b11">
+<meta name="theme-color" content="#f5f8fc">
+<link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" href="/favicon-32x32.png" sizes="32x32" type="image/png">
-<link rel="icon" href="/favicon-48x48.png" sizes="48x48" type="image/png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Figtree:wght@400;500;600;700&family=Archivo:wdth,wght@62..125,400..900&display=swap">
-<link rel="stylesheet" href="/css/site.css?v=78">
-<script>document.documentElement.className='js'</script>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Figtree:wght@400;500;600;700&family=Archivo:wdth,wght@90..112,500..800&display=swap">
+<link rel="stylesheet" href="/css/site.css?v=6">
+<style>
+.nf { margin-top: -84px; padding: calc(84px + clamp(60px, 8vw, 110px)) 0 clamp(80px, 9vw, 120px); position: relative; overflow: hidden; background:
+  radial-gradient(40% 60% at 88% 20%, rgba(255,107,147,.13), transparent 70%),
+  radial-gradient(45% 60% at 6% 95%, rgba(8,216,160,.14), transparent 70%),
+  radial-gradient(35% 45% at 0% 5%, rgba(35,141,187,.1), transparent 70%),
+  linear-gradient(180deg, #f5f8fc, #fff); }
+.nf-grid { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, .75fr); gap: clamp(30px, 5vw, 80px); align-items: center; }
+.nf-copy { display: grid; gap: 20px; justify-items: start; }
+.nf-num { font: 400 clamp(5.5rem, 3rem + 9vw, 10rem)/.8 var(--mark); letter-spacing: .02em; background: var(--grad); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.nf-copy h1 { font-size: clamp(2.2rem, 1.5rem + 2.4vw, 3.4rem); }
+.nf-copy .lead { max-width: 520px; }
+.nf-links { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; width: 100%; max-width: 560px; margin-top: 8px; }
+.nf-link { display: flex; align-items: center; gap: 14px; padding: 14px 16px; border-radius: 18px; background: #fff; box-shadow: var(--shadow-sm), inset 0 0 0 1px var(--line); text-decoration: none; color: inherit; transition: transform .25s var(--ease), box-shadow .25s; }
+.nf-link:hover { transform: translateY(-2px); box-shadow: var(--shadow), inset 0 0 0 1px var(--line); }
+.nf-link img { width: 34px; height: 34px; flex: none; filter: drop-shadow(0 6px 8px rgba(24,22,58,.16)); transition: transform .4s cubic-bezier(.3,1.6,.5,1); }
+.nf-link:hover img { transform: rotate(30deg); }
+.nf-link b { display: block; font-weight: 700; }
+.nf-link small { display: block; color: var(--ink-3); font-size: .88rem; }
+.nf-art { position: relative; justify-self: center; width: min(100%, 300px); }
+.nf-arc { position: relative; z-index: 1; width: 62%; margin: 0 auto; filter: drop-shadow(0 22px 16px rgba(24,22,58,.2)); }
+.nf-floor { position: absolute; left: 14%; right: 14%; bottom: -10px; height: 26px; border-radius: 50%; background: radial-gradient(closest-side, rgba(24,22,58,.2), transparent); }
+.nf-hx { position: absolute; width: var(--s); filter: drop-shadow(0 12px 14px rgba(24,22,58,.16)); animation: drift 9s ease-in-out infinite alternate; animation-delay: var(--dl, 0s); pointer-events: none; }
+.js .nf-copy > * { opacity: 0; transform: translateY(16px); animation: up .9s var(--ease) forwards; }
+.js .nf-copy > :nth-child(2) { animation-delay: .08s; } .js .nf-copy > :nth-child(3) { animation-delay: .16s; } .js .nf-copy > :nth-child(4) { animation-delay: .24s; }
+.js .nf-arc { animation: pop .9s cubic-bezier(.3,1.5,.5,1) both .3s; }
+@keyframes pop { from { opacity: 0; transform: translateY(24px) scale(.92); } to { opacity: 1; transform: none; } }
+@keyframes up { to { opacity: 1; transform: none; } }
+@media (max-width: 860px) { .nf-grid { grid-template-columns: 1fr; } .nf-art { order: -1; width: 190px; justify-self: start; } }
+@media (max-width: 520px) { .nf-links { grid-template-columns: 1fr; } .nf-art { width: 160px; } }
+</style>
+<script src="/js/site.js?v=6"></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<header class="site-head">
-  <div class="wrap head-row">
-    <a class="brand" href="/" aria-label="Arcane Designer home"><span class="mark3d" aria-hidden="true"><img class="hx" data-h="b" src="/assets/brand/hex-blue.webp" alt="" width="64" height="64"><img class="hx" data-h="p" src="/assets/brand/hex-pink.webp" alt="" width="64" height="64"><img class="hx" data-h="t" src="/assets/brand/hex-teal.webp" alt="" width="64" height="64"></span><span class="word">Arcane Designer</span></a>
-    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav" aria-label="Menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h10"/></svg></button>
-    <nav class="nav" id="nav" aria-label="Main"><a href="/kits/">Kits</a><a href="/podcast/">Podcast</a><a href="/blog/">Blog</a><a href="/questions/">Questions</a><a href="/about/">About</a><a class="btn " href="/free-guide/"><span>Free guide</span></a></nav>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="star" viewBox="0 0 20 20"><path fill="currentColor" d="M10 1.6l2.47 5.3 5.8.68-4.28 3.97 1.13 5.73L10 14.42l-5.12 2.86 1.13-5.73L1.73 7.58l5.8-.68z"/></symbol>
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7"/></symbol>
+  </defs>
+</svg>
+
+<header class="site-head" id="head">
+  <div class="wrap">
+    <div class="head-bar">
+      <a class="brand" href="/" aria-label="Arcane Designer home"><span class="mark3d" aria-hidden="true"><img class="hx" data-h="b" src="/assets/hex-blue.webp" alt=""><img class="hx" data-h="p" src="/assets/hex-pink.webp" alt=""><img class="hx" data-h="t" src="/assets/hex-teal.webp" alt=""></span><span class="word">Arcane Designer</span></a>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav" aria-label="Menu"><span></span></button>
+      <nav class="nav" id="nav" aria-label="Main"><div class="nav-dd"><a class="dd-top" href="/courses/" aria-haspopup="true" aria-expanded="false">Courses <svg viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg></a><div class="dd-panel"><a class="dd-item" href="/courses/ai-for-marketing/"><img src="/assets/hex-teal.webp" alt=""><span><b>AI for Marketing</b><small>Posts, emails and ads with AI</small></span></a><a class="dd-all" href="/courses/">See all courses <svg><use href="#arrow"/></svg></a></div></div><a href="/blog/">Blog</a><a href="/questions/">Questions</a><a href="/about/">About</a><a class="btn" href="/courses/ai-for-marketing/">Start learning</a></nav>
+    </div>
   </div>
 </header>
+
 <main id="main">
-<section class="sec glow">
-  <div class="wrap" style="display:grid;grid-template-columns:auto 1fr;gap:clamp(24px,5vw,60px);align-items:center;max-width:960px">
-    <img src="/assets/arc/flabbergasted.webp" alt="" width="395" height="900" style="width:clamp(110px,14vw,170px)">
-    <div style="display:grid;gap:22px;justify-items:start">
-      <h1 style="font-size:clamp(2.4rem,1.6rem + 3vw,4rem)">That page isn&rsquo;t here.</h1>
-      <p class="big">We moved things around. The kits and the free guide are a click away.</p>
-      <div class="row" style="display:flex;gap:18px;flex-wrap:wrap;align-items:center"><a class="btn " href="/"><span>Go to the home page</span></a><a class="tlink" href="/kits/">See the kits</a></div>
+<section class="nf">
+  <div class="wrap nf-grid">
+    <div class="nf-copy">
+      <span class="nf-num" aria-hidden="true">404</span>
+      <h1>We can&rsquo;t find that page.</h1>
+      <p class="lead">The link may be old, or the page may have moved. One of these should get you where you were going.</p>
+      <div class="nf-links">
+        <a class="nf-link" href="/courses/"><img src="/assets/hex-teal.webp" alt=""><span><b>Courses</b><small>See what you can learn</small></span></a>
+        <a class="nf-link" href="/blog/"><img src="/assets/hex-pink.webp" alt=""><span><b>Blog</b><small>What&rsquo;s new in AI tools</small></span></a>
+        <a class="nf-link" href="/questions/"><img src="/assets/hex-blue.webp" alt=""><span><b>Questions</b><small>Answers about AI</small></span></a>
+        <a class="nf-link" href="/"><img src="/assets/hex-teal.webp" alt=""><span><b>Home</b><small>Start from the beginning</small></span></a>
+      </div>
+    </div>
+    <div class="nf-art" aria-hidden="true">
+      <img class="nf-hx" src="/assets/hex-pink.webp" alt="" style="--s:46px;right:2%;top:6%;--r:14deg">
+      <img class="nf-hx" src="/assets/hex-teal.webp" alt="" style="--s:34px;left:0;top:42%;--r:-10deg;--dl:-3s">
+      <img class="nf-hx" src="/assets/hex-blue.webp" alt="" style="--s:28px;right:8%;bottom:18%;--r:8deg;--dl:-6s">
+      <img class="nf-arc" src="/assets/flabbergasted.webp" alt="">
+      <span class="nf-floor"></span>
     </div>
   </div>
 </section>
 </main>
+
 <footer class="site-foot">
+  <div class="foot-hx" aria-hidden="true">
+    <img src="/assets/hex-teal.webp" alt="" style="--s:120px;right:120px;bottom:40px;--r:-10deg">
+    <img src="/assets/hex-blue.webp" alt="" style="--s:80px;right:70px;bottom:170px;--r:8deg;--dl:-3s">
+    <img src="/assets/hex-pink.webp" alt="" style="--s:100px;right:24px;bottom:10px;--r:16deg;--dl:-6s">
+  </div>
   <div class="wrap">
     <div class="foot-row">
       <div class="foot-brand">
-        <a class="brand" href="/"><span class="mark3d" aria-hidden="true"><img class="hx" data-h="b" src="/assets/brand/hex-blue.webp" alt="" width="64" height="64"><img class="hx" data-h="p" src="/assets/brand/hex-pink.webp" alt="" width="64" height="64"><img class="hx" data-h="t" src="/assets/brand/hex-teal.webp" alt="" width="64" height="64"></span><span class="word">Arcane Designer</span></a>
-        <span>Practical AI training &amp; tools for business owners, marketers, and everyday people.</span>
-        <a class="btn " href="/free-guide/"><span>Get the free guide</span></a>
+        <a class="brand" href="/" aria-label="Arcane Designer home"><span class="mark3d" aria-hidden="true"><img class="hx" data-h="b" src="/assets/hex-blue.webp" alt=""><img class="hx" data-h="p" src="/assets/hex-pink.webp" alt=""><img class="hx" data-h="t" src="/assets/hex-teal.webp" alt=""></span><span class="word">Arcane Designer</span></a>
+        <span>Practical AI courses for business owners, marketers and everyday people.</span>
+        <a class="btn" href="/courses/ai-for-marketing/">Start learning</a>
       </div>
       <div class="foot-cols">
-        <div class="foot-col"><b>Explore</b><nav aria-label="Footer"><a href="/kits/">Kits</a><a href="/podcast/">Podcast</a><a href="/blog/">Blog</a><a href="/questions/">Questions</a><a href="/about/">About</a></nav></div>
-        <div class="foot-col"><b>AI Monday podcast</b><nav aria-label="Podcast"><a href="https://www.youtube.com/@AIMonday" target="_blank" rel="noopener">YouTube</a><a href="https://open.spotify.com/show/3YuS205Pz6owg1eH1KXLul" target="_blank" rel="noopener">Spotify</a><a href="https://podcasts.apple.com/us/podcast/ai-monday-ai-news-tools-and-leaders/id6834921078" target="_blank" rel="noopener">Apple Podcasts</a><a href="https://www.instagram.com/aimondaypod/" target="_blank" rel="noopener">Instagram</a></nav></div>
+        <div class="foot-col"><b>Learn</b><a href="/courses/">Courses</a><a href="/courses/ai-for-marketing/">AI for Marketing</a><a href="/questions/">Questions</a></div>
+        <div class="foot-col"><b>Company</b><a href="/about/">About</a><a href="/blog/">Blog</a></div>
+        <div class="foot-col"><b>AI Monday podcast</b><a href="https://www.youtube.com/@AIMonday" target="_blank" rel="noopener">YouTube</a><a href="https://open.spotify.com/show/3YuS205Pz6owg1eH1KXLul" target="_blank" rel="noopener">Spotify</a><a href="https://podcasts.apple.com/us/podcast/ai-monday-ai-news-tools-and-leaders/id6834921078" target="_blank" rel="noopener">Apple Podcasts</a><a href="https://www.instagram.com/aimondaypod/" target="_blank" rel="noopener">Instagram</a></div>
         <div class="foot-col"><b>Get in touch</b><a href="/contact">Contact</a><a href="https://www.linkedin.com/company/arcane-designer/" target="_blank" rel="noopener">LinkedIn</a></div>
       </div>
     </div>
-    <div class="foot-base"><span>&copy; <span id="year">2026</span> Arcane Designer LLC</span></div>
+    <div class="foot-base"><span>&copy; 2026 Arcane Designer LLC</span><span>Spokane, Washington</span></div>
   </div>
 </footer>
-<script src="/js/site.js?v=78" defer></script>
 </body>
 </html>

@@ -1,81 +1,142 @@
 <!doctype html>
-<html lang="en" class="no-js">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Blog, page 2 | Arcane Designer</title>
-<meta name="description" content="What changed this week in the AI tools people actually use: new features, launches and models, explained plainly by the team behind the Arcane Designer AI starter kits.">
+<title>Blog, Page 2 | Arcane Designer</title>
+<meta name="description" content="What changed in the AI tools you use, from new features to new models. Short, plain reads so you know what’s worth trying.">
 <link rel="canonical" href="https://arcanedesigner.com/blog/page/2/">
+<meta property="og:site_name" content="Arcane Designer">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Blog, page 2 | Arcane Designer">
-<meta property="og:description" content="What changed this week in the AI tools people actually use: new features, launches and models, explained plainly by the team behind the Arcane Designer AI starter kits.">
+<meta property="og:title" content="Blog, Page 2 | Arcane Designer">
+<meta property="og:description" content="What changed in the AI tools you use, from new features to new models. Short, plain reads so you know what’s worth trying.">
 <meta property="og:url" content="https://arcanedesigner.com/blog/page/2/">
 <meta property="og:image" content="https://arcanedesigner.com/assets/og.png">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#0c0b11">
+<meta name="theme-color" content="#f5f8fc">
+<link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" href="/favicon-32x32.png" sizes="32x32" type="image/png">
-<link rel="icon" href="/favicon-48x48.png" sizes="48x48" type="image/png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Figtree:wght@400;500;600;700&family=Archivo:wdth,wght@62..125,400..900&display=swap">
-<link rel="stylesheet" href="/css/site.css?v=78">
-<script>document.documentElement.className='js'</script>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Figtree:wght@400;500;600;700&family=Archivo:wdth,wght@90..112,500..800&display=swap">
+<link rel="stylesheet" href="/css/site.css?v=6">
+<style>
+@keyframes up { to { opacity: 1; transform: none; } }
+.bl { margin-top: -84px; position: relative; overflow: hidden; color: #f3f1f8; background:
+  radial-gradient(38% 40% at 88% 6%, rgba(255,107,147,.22), transparent 70%),
+  radial-gradient(40% 45% at 0% 0%, rgba(35,141,187,.22), transparent 70%),
+  radial-gradient(50% 40% at 30% 60%, rgba(8,216,160,.1), transparent 70%),
+  radial-gradient(45% 35% at 100% 100%, rgba(8,216,160,.14), transparent 70%),
+  linear-gradient(180deg, #14112a, #100e1c 40%, #0f0e17); }
+.bl::before { content: ""; position: absolute; inset: 0; pointer-events: none; opacity: .5;
+  background: radial-gradient(circle at 1.5px 1.5px, rgba(8,216,160,.35) 1.2px, transparent 1.8px) 0 0 / 24px 24px;
+  -webkit-mask: radial-gradient(45% 30% at 8% 20%, #000, transparent 70%), radial-gradient(40% 30% at 95% 55%, #000, transparent 70%);
+  mask: radial-gradient(45% 30% at 8% 20%, #000, transparent 70%), radial-gradient(40% 30% at 95% 55%, #000, transparent 70%); }
+.bl-hero { position: relative; padding: calc(84px + clamp(56px, 7vw, 96px)) 0 clamp(30px, 4vw, 50px); }
+.bl-head { display: grid; gap: 18px; max-width: 620px; }
+.bl-head h1 { color: #fff; }
+.bl-head .lead { color: #c9c5da; }
+.js .bl-head > * { opacity: 0; transform: translateY(18px); animation: up .9s var(--ease) forwards; }
+.js .bl-head > :nth-child(2) { animation-delay: .1s; }
+.bl-arc { position: absolute; z-index: 2; right: max(var(--gut), calc((100% - var(--wrap)) / 2)); bottom: -22px; width: clamp(170px, 18vw, 250px); filter: drop-shadow(0 24px 20px rgba(0,0,0,.45)); }
+.js .bl-arc { opacity: 0; transform: translateY(30px); animation: up 1s var(--ease) forwards .25s; }
+.bl-hx { position: absolute; width: var(--s); filter: drop-shadow(0 14px 16px rgba(0,0,0,.4)); animation: drift 9s ease-in-out infinite alternate; animation-delay: var(--dl, 0s); pointer-events: none; }
+.bl-list { position: relative; padding: 10px 0 clamp(80px, 9vw, 120px); }
+.pgrid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(18px, 2.4vw, 26px); }
+.pc { display: grid; grid-template-rows: auto 1fr; overflow: hidden; border-radius: 24px; text-decoration: none; color: inherit; background: rgba(255,255,255,.045); box-shadow: inset 0 0 0 1px rgba(255,255,255,.09), 0 30px 60px -40px rgba(0,0,0,.8); backdrop-filter: blur(6px); transition: transform .35s var(--ease), box-shadow .35s, background .35s; }
+.pc:hover { transform: translateY(-5px); background: rgba(255,255,255,.07); box-shadow: inset 0 0 0 1px rgba(255,107,147,.45), 0 34px 70px -38px rgba(255,107,147,.45); }
+.pc-art { display: block; aspect-ratio: 2 / 1; overflow: hidden; background: #1e101a; }
+.pc-art img { width: 100%; height: 100%; object-fit: cover; object-position: 68% 53%; transition: transform .6s var(--ease); }
+.pc:hover .pc-art img { transform: scale(1.045); }
+.pc-art .pat { display: block; width: 100%; height: 100%; background: radial-gradient(circle at 1.5px 1.5px, #08d8a066 1.5px, transparent 2px) 0 0 / 20px 20px, linear-gradient(135deg, #1a113d, #1e101a); }
+.pc-text { display: grid; grid-template-rows: auto auto 1fr auto; gap: 12px; padding: 24px 26px 26px; }
+.meta { display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: .88rem; font-weight: 600; color: #a29dba; }
+.cat { color: #ff8fae; font-weight: 700; }
+.pc-title { font: 720 clamp(1.3rem, 1.1rem + .6vw, 1.6rem)/1.15 var(--head); letter-spacing: -.02em; color: #fff; text-wrap: balance; }
+.pc-sum { color: #c9c5da; text-wrap: pretty; }
+.pc-go { display: inline-flex; align-items: center; gap: 8px; font-weight: 700; color: #40e3b6; margin-top: 4px; }
+.pc-go svg { width: 18px; height: 18px; transition: transform .25s var(--ease); }
+.pc:hover .pc-go svg { transform: translateX(4px); }
+.pc.lead { grid-column: 1 / -1; grid-template-rows: none; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); }
+.pc.lead .pc-art { aspect-ratio: auto; min-height: 320px; }
+.pc.lead .pc-text { align-content: center; grid-template-rows: none; padding: clamp(26px, 3.5vw, 46px); }
+.pc.lead .pc-title { font-size: clamp(1.7rem, 1.2rem + 1.4vw, 2.4rem); }
+.pager { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 10px 18px; margin-top: clamp(36px, 5vw, 56px); }
+.pager-nums { display: flex; gap: 8px; }
+.pager a { display: inline-grid; place-items: center; min-width: 46px; min-height: 46px; padding: 0 14px; border-radius: 14px; color: #f3f1f8; background: rgba(255,255,255,.06); box-shadow: inset 0 0 0 1px rgba(255,255,255,.14); font-weight: 700; text-decoration: none; transition: background .2s, box-shadow .2s; }
+.pager a:hover { box-shadow: inset 0 0 0 1px #08d8a0; }
+.pager a[aria-current] { background: linear-gradient(180deg, #3ff0c0, #08d8a0); box-shadow: none; color: #082219; }
+@media (max-width: 900px) { .bl-arc { width: 130px; } .bl-head { max-width: calc(100% - 130px); } }
+@media (max-width: 760px) { .pgrid { grid-template-columns: minmax(0, 1fr); } .pc.lead { grid-template-columns: minmax(0, 1fr); } .pc.lead .pc-art { min-height: 0; aspect-ratio: 2 / 1; } }
+@media (max-width: 600px) { .bl-arc { display: none; } .bl-head { max-width: none; } .pc-text { padding: 20px 20px 22px; } }
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://arcanedesigner.com/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://arcanedesigner.com/blog/"}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Blog", "name": "Arcane Designer Blog", "url": "https://arcanedesigner.com/blog/", "publisher": {"@id": "https://arcanedesigner.com/#org"}, "blogPost": [{"@type": "BlogPosting", "headline": "Luminar Neo makes it easier to edit part of a photo", "url": "https://arcanedesigner.com/blog/luminar-neo-ai-masking/", "datePublished": "2026-11-30"}, {"@type": "BlogPosting", "headline": "DeepL Voice speeds up live translation", "url": "https://arcanedesigner.com/blog/deepl-voice-aure-v2/", "datePublished": "2026-11-27"}, {"@type": "BlogPosting", "headline": "Claude can turn artifacts into desktop apps", "url": "https://arcanedesigner.com/blog/claude-artifacts-desktop-apps/", "datePublished": "2026-11-25"}, {"@type": "BlogPosting", "headline": "ChatGPT Space is coming to Plus", "url": "https://arcanedesigner.com/blog/chatgpt-space-plus/", "datePublished": "2026-11-23"}, {"@type": "BlogPosting", "headline": "Canva now lets you turn off its generative AI tools", "url": "https://arcanedesigner.com/blog/canva-generative-ai-controls/", "datePublished": "2026-11-20"}]}</script>
+<script src="/js/site.js?v=6"></script>
 </head>
-<body>
+<body class="on-dark">
 <a class="skip" href="#main">Skip to content</a>
-<header class="site-head">
-  <div class="wrap head-row">
-    <a class="brand" href="/" aria-label="Arcane Designer home"><span class="mark3d" aria-hidden="true"><img class="hx" data-h="b" src="/assets/brand/hex-blue.webp" alt="" width="64" height="64"><img class="hx" data-h="p" src="/assets/brand/hex-pink.webp" alt="" width="64" height="64"><img class="hx" data-h="t" src="/assets/brand/hex-teal.webp" alt="" width="64" height="64"></span><span class="word">Arcane Designer</span></a>
-    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav" aria-label="Menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h10"/></svg></button>
-    <nav class="nav" id="nav" aria-label="Main"><a href="/kits/">Kits</a><a href="/podcast/">Podcast</a><a href="/blog/" aria-current="page">Blog</a><a href="/questions/">Questions</a><a href="/about/">About</a><a class="btn " href="/free-guide/"><span>Free guide</span></a></nav>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="star" viewBox="0 0 20 20"><path fill="currentColor" d="M10 1.6l2.47 5.3 5.8.68-4.28 3.97 1.13 5.73L10 14.42l-5.12 2.86 1.13-5.73L1.73 7.58l5.8-.68z"/></symbol>
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7"/></symbol>
+  </defs>
+</svg>
+
+<header class="site-head" id="head">
+  <div class="wrap">
+    <div class="head-bar">
+      <a class="brand" href="/" aria-label="Arcane Designer home"><span class="mark3d" aria-hidden="true"><img class="hx" data-h="b" src="/assets/hex-blue.webp" alt=""><img class="hx" data-h="p" src="/assets/hex-pink.webp" alt=""><img class="hx" data-h="t" src="/assets/hex-teal.webp" alt=""></span><span class="word">Arcane Designer</span></a>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav" aria-label="Menu"><span></span></button>
+      <nav class="nav" id="nav" aria-label="Main"><div class="nav-dd"><a class="dd-top" href="/courses/" aria-haspopup="true" aria-expanded="false">Courses <svg viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg></a><div class="dd-panel"><a class="dd-item" href="/courses/ai-for-marketing/"><img src="/assets/hex-teal.webp" alt=""><span><b>AI for Marketing</b><small>Posts, emails and ads with AI</small></span></a><a class="dd-all" href="/courses/">See all courses <svg><use href="#arrow"/></svg></a></div></div><a href="/blog/" aria-current="page">Blog</a><a href="/questions/">Questions</a><a href="/about/">About</a><a class="btn" href="/courses/ai-for-marketing/">Start learning</a></nav>
+    </div>
   </div>
 </header>
-<main id="main">
-<section class="intro glow">
-  <div class="wrap work-intro">
-    <div data-anim="up">
-      <h1>The blog.</h1>
-      <p class="big">What changed in the AI tools you use, from new features to new models. Short reads, so you know what&rsquo;s worth trying.</p>
-    </div>
-    <img class="blog-arc" src="/assets/arc/laptop.webp" alt="" width="849" height="1012" data-anim="right">
-  </div>
-</section>
-<section class="sec post-list">
+
+<main id="main" class="bl">
+<section class="bl-hero">
+  <img class="bl-hx" src="/assets/hex-pink.webp" alt="" aria-hidden="true" style="--s:42px;right:24%;top:32%;--r:12deg">
+  <img class="bl-hx" src="/assets/hex-teal.webp" alt="" aria-hidden="true" style="--s:30px;right:34%;top:58%;--r:-8deg;--dl:-4s">
   <div class="wrap">
-    <div class="post-grid"><a class="post-card link-card post-card--lead" href="/blog/luminar-neo-ai-masking/" data-anim="up" style="--d:0.00s"><span class="post-card-art"><img src="/assets/blog/luminar-neo-ai-masking.jpg" alt="" loading="lazy"></span><span class="post-card-text"><span class="post-meta"><span class="post-cat">Tool update</span><time datetime="2026-11-30">November 30, 2026</time></span><h3>Luminar Neo makes it easier to edit part of a photo</h3><p>Mask AI can pick out a subject or background, so you can brighten just the product in a photo.</p><span class="see">Read it</span></span></a><a class="post-card link-card" href="/blog/deepl-voice-aure-v2/" data-anim="up" style="--d:0.06s"><span class="post-card-art"><img src="/assets/blog/deepl-voice-aure-v2.jpg" alt="" loading="lazy"></span><span class="post-card-text"><span class="post-meta"><span class="post-cat">Tool update</span><time datetime="2026-11-27">November 27, 2026</time></span><h3>DeepL Voice speeds up live translation</h3><p>A new model cuts the delay in DeepL’s tests. Guest access depends on the host’s plan.</p><span class="see">Read it</span></span></a><a class="post-card link-card" href="/blog/claude-artifacts-desktop-apps/" data-anim="up" style="--d:0.12s"><span class="post-card-art"><img src="/assets/blog/claude-artifacts-desktop-apps.jpg" alt="" loading="lazy"></span><span class="post-card-text"><span class="post-meta"><span class="post-cat">Tool update</span><time datetime="2026-11-25">November 25, 2026</time></span><h3>Claude can turn artifacts into desktop apps</h3><p>A calculator or timer you build in Claude can now open in its own window on a Mac or Windows PC. Here’s when it’s worth installing one.</p><span class="see">Read it</span></span></a><a class="post-card link-card" href="/blog/chatgpt-space-plus/" data-anim="up" style="--d:0.18s"><span class="post-card-art"><img src="/assets/blog/chatgpt-space-plus.jpg" alt="" loading="lazy"></span><span class="post-card-text"><span class="post-meta"><span class="post-cat">Tool update</span><time datetime="2026-11-23">November 23, 2026</time></span><h3>ChatGPT Space is coming to Plus</h3><p>The new workspace gives project briefs, meeting notes and drafts a home outside the chat. Check who can open a page before you move your team’s work there.</p><span class="see">Read it</span></span></a><a class="post-card link-card" href="/blog/canva-generative-ai-controls/" data-anim="up" style="--d:0.24s"><span class="post-card-art"><img src="/assets/blog/canva-ai-controls.jpg" alt="" loading="lazy"></span><span class="post-card-text"><span class="post-meta"><span class="post-cat">Tool update</span><time datetime="2026-11-20">November 20, 2026</time></span><h3>Canva now lets you turn off its generative AI tools</h3><p>Two new settings give you separate control over the tools you use and what turns up when you search the library.</p><span class="see">Read it</span></span></a></div>
-<nav class="pager" aria-label="Blog pages"><a class="pager-step" href="/blog/" rel="prev">Newer</a><span class="pager-nums"><a href="/blog/">1</a><a href="/blog/page/2/" aria-current="page">2</a></span></nav>
-  </div>
-</section>
-<section class="closer navy-sec">
-  <div class="wrap closer-grid">
-    <div data-anim="left">
-      <h2>Ready when you are.</h2>
-      <p>Start with the free guide. Seven days, one small task a day, and you&rsquo;ll be using AI for real by the end of the week.</p>
-      <a class="btn " href="/free-guide/"><span>Get the free guide</span></a>
+    <div class="bl-head">
+      <h1>The blog, page 2.</h1>
+      <p class="lead">What changed in the AI tools you use, from new features to new models. Short reads, so you know what&rsquo;s worth trying.</p>
     </div>
-    <img class="arc" src="/assets/arc/hands-up.webp" alt="" width="459" height="900" loading="lazy" data-anim="right">
+  </div>
+  <img class="bl-arc" src="/assets/laptop.webp" alt="" aria-hidden="true">
+</section>
+<section class="bl-list">
+  <div class="wrap">
+    <div class="pgrid"><a class="pc" href="/blog/luminar-neo-ai-masking/" data-r style="--d:0.00s"><span class="pc-art"><img src="/assets/blog/luminar-neo-ai-masking.jpg" alt="" loading="lazy"></span><span class="pc-text"><span class="meta"><span class="cat">Tool update</span><time datetime="2026-11-30">November 30, 2026</time></span><b class="pc-title">Luminar Neo makes it easier to edit part of a photo</b><span class="pc-sum">Mask AI can pick out a subject or background, so you can brighten just the product in a photo.</span><span class="pc-go">Read it <svg><use href="#arrow"/></svg></span></span></a><a class="pc" href="/blog/deepl-voice-aure-v2/" data-r style="--d:0.06s"><span class="pc-art"><img src="/assets/blog/deepl-voice-aure-v2.jpg" alt="" loading="lazy"></span><span class="pc-text"><span class="meta"><span class="cat">Tool update</span><time datetime="2026-11-27">November 27, 2026</time></span><b class="pc-title">DeepL Voice speeds up live translation</b><span class="pc-sum">A new model cuts the delay in DeepL’s tests. Guest access depends on the host’s plan.</span><span class="pc-go">Read it <svg><use href="#arrow"/></svg></span></span></a><a class="pc" href="/blog/claude-artifacts-desktop-apps/" data-r style="--d:0.12s"><span class="pc-art"><img src="/assets/blog/claude-artifacts-desktop-apps.jpg" alt="" loading="lazy"></span><span class="pc-text"><span class="meta"><span class="cat">Tool update</span><time datetime="2026-11-25">November 25, 2026</time></span><b class="pc-title">Claude can turn artifacts into desktop apps</b><span class="pc-sum">A calculator or timer you build in Claude can now open in its own window on a Mac or Windows PC. Here’s when it’s worth installing one.</span><span class="pc-go">Read it <svg><use href="#arrow"/></svg></span></span></a><a class="pc" href="/blog/chatgpt-space-plus/" data-r style="--d:0.18s"><span class="pc-art"><img src="/assets/blog/chatgpt-space-plus.jpg" alt="" loading="lazy"></span><span class="pc-text"><span class="meta"><span class="cat">Tool update</span><time datetime="2026-11-23">November 23, 2026</time></span><b class="pc-title">ChatGPT Space is coming to Plus</b><span class="pc-sum">The new workspace gives project briefs, meeting notes and drafts a home outside the chat. Check who can open a page before you move your team’s work there.</span><span class="pc-go">Read it <svg><use href="#arrow"/></svg></span></span></a><a class="pc" href="/blog/canva-generative-ai-controls/" data-r style="--d:0.24s"><span class="pc-art"><img src="/assets/blog/canva-ai-controls.jpg" alt="" loading="lazy"></span><span class="pc-text"><span class="meta"><span class="cat">Tool update</span><time datetime="2026-11-20">November 20, 2026</time></span><b class="pc-title">Canva now lets you turn off its generative AI tools</b><span class="pc-sum">Two new settings give you separate control over the tools you use and what turns up when you search the library.</span><span class="pc-go">Read it <svg><use href="#arrow"/></svg></span></span></a></div>
+    <nav class="pager" aria-label="Blog pages"><a href="/blog/" rel="prev">Newer</a><span class="pager-nums"><a href="/blog/">1</a><a href="/blog/page/2/" aria-current="page">2</a></span></nav>
   </div>
 </section>
 </main>
+
 <footer class="site-foot">
+  <div class="foot-hx" aria-hidden="true">
+    <img src="/assets/hex-teal.webp" alt="" style="--s:120px;right:120px;bottom:40px;--r:-10deg">
+    <img src="/assets/hex-blue.webp" alt="" style="--s:80px;right:70px;bottom:170px;--r:8deg;--dl:-3s">
+    <img src="/assets/hex-pink.webp" alt="" style="--s:100px;right:24px;bottom:10px;--r:16deg;--dl:-6s">
+  </div>
   <div class="wrap">
     <div class="foot-row">
       <div class="foot-brand">
-        <a class="brand" href="/"><span class="mark3d" aria-hidden="true"><img class="hx" data-h="b" src="/assets/brand/hex-blue.webp" alt="" width="64" height="64"><img class="hx" data-h="p" src="/assets/brand/hex-pink.webp" alt="" width="64" height="64"><img class="hx" data-h="t" src="/assets/brand/hex-teal.webp" alt="" width="64" height="64"></span><span class="word">Arcane Designer</span></a>
-        <span>Practical AI training &amp; tools for business owners, marketers, and everyday people.</span>
-        <a class="btn " href="/free-guide/"><span>Get the free guide</span></a>
+        <a class="brand" href="/" aria-label="Arcane Designer home"><span class="mark3d" aria-hidden="true"><img class="hx" data-h="b" src="/assets/hex-blue.webp" alt=""><img class="hx" data-h="p" src="/assets/hex-pink.webp" alt=""><img class="hx" data-h="t" src="/assets/hex-teal.webp" alt=""></span><span class="word">Arcane Designer</span></a>
+        <span>Practical AI courses for business owners, marketers and everyday people.</span>
+        <a class="btn" href="/courses/ai-for-marketing/">Start learning</a>
       </div>
       <div class="foot-cols">
-        <div class="foot-col"><b>Explore</b><nav aria-label="Footer"><a href="/kits/">Kits</a><a href="/podcast/">Podcast</a><a href="/blog/">Blog</a><a href="/questions/">Questions</a><a href="/about/">About</a></nav></div>
-        <div class="foot-col"><b>AI Monday podcast</b><nav aria-label="Podcast"><a href="https://www.youtube.com/@AIMonday" target="_blank" rel="noopener">YouTube</a><a href="https://open.spotify.com/show/3YuS205Pz6owg1eH1KXLul" target="_blank" rel="noopener">Spotify</a><a href="https://podcasts.apple.com/us/podcast/ai-monday-ai-news-tools-and-leaders/id6834921078" target="_blank" rel="noopener">Apple Podcasts</a><a href="https://www.instagram.com/aimondaypod/" target="_blank" rel="noopener">Instagram</a></nav></div>
+        <div class="foot-col"><b>Learn</b><a href="/courses/">Courses</a><a href="/courses/ai-for-marketing/">AI for Marketing</a><a href="/questions/">Questions</a></div>
+        <div class="foot-col"><b>Company</b><a href="/about/">About</a><a href="/blog/">Blog</a></div>
+        <div class="foot-col"><b>AI Monday podcast</b><a href="https://www.youtube.com/@AIMonday" target="_blank" rel="noopener">YouTube</a><a href="https://open.spotify.com/show/3YuS205Pz6owg1eH1KXLul" target="_blank" rel="noopener">Spotify</a><a href="https://podcasts.apple.com/us/podcast/ai-monday-ai-news-tools-and-leaders/id6834921078" target="_blank" rel="noopener">Apple Podcasts</a><a href="https://www.instagram.com/aimondaypod/" target="_blank" rel="noopener">Instagram</a></div>
         <div class="foot-col"><b>Get in touch</b><a href="/contact">Contact</a><a href="https://www.linkedin.com/company/arcane-designer/" target="_blank" rel="noopener">LinkedIn</a></div>
       </div>
     </div>
-    <div class="foot-base"><span>&copy; <span id="year">2026</span> Arcane Designer LLC</span></div>
+    <div class="foot-base"><span>&copy; 2026 Arcane Designer LLC</span><span>Spokane, Washington</span></div>
   </div>
 </footer>
-<script src="/js/site.js?v=78" defer></script>
 </body>
 </html>

@@ -1,0 +1,182 @@
+<style>
+@keyframes up { to { opacity: 1; transform: none; } }
+/* ---------- hero ---------- */
+.ab-hero { margin-top: -84px; padding: calc(84px + clamp(50px, 6vw, 90px)) 0 clamp(70px, 8vw, 110px); overflow: hidden; background:
+  radial-gradient(40% 60% at 95% 15%, rgba(255,107,147,.12), transparent 70%),
+  radial-gradient(45% 60% at 65% 100%, rgba(8,216,160,.13), transparent 70%),
+  radial-gradient(40% 50% at 0% 0%, rgba(35,141,187,.09), transparent 70%),
+  linear-gradient(180deg, #f5f8fc, #fff 85%); }
+.ab-grid { display: grid; grid-template-columns: 1.05fr .95fr; gap: clamp(36px, 5vw, 80px); align-items: center; }
+.ab-copy { display: grid; gap: 22px; }
+.js .ab-copy > * { opacity: 0; transform: translateY(18px); animation: up .9s var(--ease) forwards; }
+.js .ab-copy > :nth-child(2) { animation-delay: .1s; } .js .ab-copy > :nth-child(3) { animation-delay: .2s; }
+.duo { position: relative; min-height: 440px; border-radius: 32px; background:
+  radial-gradient(60% 60% at 15% 85%, rgba(8,216,160,.24), transparent 70%),
+  radial-gradient(55% 55% at 90% 10%, rgba(255,107,147,.18), transparent 70%),
+  linear-gradient(160deg, #eef3f9, #e6edf6); box-shadow: inset 0 0 0 1px rgba(255,255,255,.9); }
+.pc { position: absolute; width: 45%; padding: 26px 22px 22px; border-radius: 24px; background: #fff; box-shadow: var(--shadow-lg); display: grid; justify-items: center; gap: 6px; text-align: center; transform: rotate(var(--rot)); }
+.js .pc { opacity: 0; animation: pcIn 1s var(--ease) forwards; }
+@keyframes pcIn { from { opacity: 0; transform: translateY(26px) rotate(var(--rot)) scale(.96); } to { opacity: 1; transform: rotate(var(--rot)); } }
+.pc.n { --rot: -4deg; left: 6%; top: 14%; animation-delay: .3s; }
+.pc.j { --rot: 3.5deg; right: 5%; top: 36%; animation-delay: .5s; }
+.pc .hexbig { position: relative; width: 96px; height: 96px; display: grid; place-items: center; margin-bottom: 6px; }
+.pc .hexbig img { position: absolute; inset: 0; width: 100%; filter: drop-shadow(0 10px 12px rgba(24,22,58,.2)); }
+.pc .hexbig b { position: relative; font: 400 2.6rem/1 var(--mark); color: #0c1a15; padding-top: 4px; }
+.pc h3 { font-size: 1.3rem; }
+.pc small { color: var(--ink-3); font-size: .9rem; line-height: 1.4; }
+.loc { position: absolute; left: 50%; bottom: 7%; transform: translateX(-50%); display: inline-flex; align-items: center; gap: 8px; padding: 10px 16px 10px 12px; border-radius: 999px; background: #fff; box-shadow: var(--shadow); font-weight: 650; font-size: .94rem; white-space: nowrap; }
+.js .loc { opacity: 0; animation: up .8s var(--ease) forwards .75s; transform: translate(-50%, 14px); }
+@keyframes locUp { to { opacity: 1; transform: translate(-50%, 0); } }
+.js .loc { animation-name: locUp; }
+.loc svg { width: 18px; height: 18px; stroke: var(--pink-ink); fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.d-hx { position: absolute; width: var(--s); filter: drop-shadow(0 10px 14px rgba(24,22,58,.18)); animation: drift 9s ease-in-out infinite alternate; animation-delay: var(--dl, 0s); }
+
+/* ---------- people ---------- */
+.team { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 22px; margin-top: 50px; }
+.tm { position: relative; display: grid; gap: 14px; align-content: start; padding: 30px 28px; border-radius: 26px; background: #fff; box-shadow: var(--shadow-sm), inset 0 0 0 1px var(--line); transition: transform .35s var(--ease), box-shadow .35s; }
+.tm:hover { transform: translateY(-4px); box-shadow: var(--shadow), inset 0 0 0 1px var(--line); }
+.tm-top { display: flex; align-items: center; gap: 16px; }
+.tm .hexav { position: relative; width: 60px; height: 60px; flex: none; display: grid; place-items: center; transition: transform .5s cubic-bezier(.3,1.6,.5,1); }
+.tm:hover .hexav { transform: rotate(30deg); }
+.tm .hexav img { position: absolute; inset: 0; width: 100%; filter: drop-shadow(0 6px 8px rgba(24,22,58,.18)); }
+.tm .hexav b { position: relative; font: 400 1.7rem/1 var(--mark); color: #0c1a15; padding-top: 3px; }
+.tm:hover .hexav b { transform: rotate(-30deg); }
+.tm .hexav b { transition: transform .5s cubic-bezier(.3,1.6,.5,1); }
+.tm h3 { font-size: 1.35rem; }
+.tm-role { display: block; color: var(--ink-3); font-size: .9rem; font-weight: 600; margin-top: 2px; }
+.tm p { color: var(--ink-2); }
+.tm .link { margin-top: 4px; }
+.tm .link svg { width: 16px; height: 16px; }
+.tm.arc { overflow: hidden; padding-right: 42%; background:
+  radial-gradient(70% 80% at 100% 100%, rgba(255,107,147,.16), transparent 70%),
+  radial-gradient(60% 70% at 100% 0%, rgba(8,216,160,.14), transparent 70%), #fff; }
+.tm.arc .arc-img { position: absolute; right: 4px; top: 18px; width: 36%; filter: drop-shadow(0 14px 12px rgba(24,22,58,.2)); transition: transform .6s var(--ease); }
+.tm.arc:hover .arc-img { transform: translateY(-10px) rotate(-3deg); }
+
+/* ---------- how we build ---------- */
+.how2 { background: var(--soft); }
+.how2-grid { display: grid; grid-template-columns: .85fr 1.15fr; gap: clamp(40px, 6vw, 90px); align-items: start; }
+.how2-grid .sec-head { position: relative; }
+.rules { display: grid; }
+.rule { display: grid; grid-template-columns: 74px 1fr; gap: 20px; padding: 28px 0; border-bottom: 1px solid var(--line-2); }
+.rule:first-child { padding-top: 6px; }
+.rule:last-child { border-bottom: 0; }
+.rule-n { font: 400 3.4rem/1 var(--mark); background: var(--grad); -webkit-background-clip: text; background-clip: text; color: transparent; padding-top: 2px; }
+.rule h3 { font-size: 1.3rem; margin-bottom: 8px; }
+.rule p { color: var(--ink-2); }
+
+/* ---------- closer ---------- */
+.ab-close { padding: clamp(110px, 12vw, 160px) 0 clamp(80px, 9vw, 120px); }
+.cl-card { position: relative; display: grid; grid-template-columns: 1.2fr .8fr; align-items: center; gap: 20px; padding: clamp(36px, 5vw, 60px) clamp(28px, 5vw, 64px); border-radius: 32px; background:
+  radial-gradient(50% 80% at 0% 100%, rgba(8,216,160,.22), transparent 65%),
+  radial-gradient(45% 70% at 100% 0%, rgba(255,107,147,.16), transparent 65%),
+  radial-gradient(40% 60% at 60% 50%, rgba(35,141,187,.1), transparent 70%),
+  linear-gradient(160deg, #f1f4fa, #eaf0f7); box-shadow: inset 0 0 0 1px rgba(255,255,255,.8); }
+.cl-copy { display: grid; gap: 16px; justify-items: start; position: relative; z-index: 1; }
+.cl-copy p { color: var(--ink-2); max-width: 470px; }
+.cl-acts { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 6px; }
+.cl-arc { justify-self: center; align-self: end; width: 100%; max-width: 270px; margin: -150px 0 calc(-1 * clamp(36px, 5vw, 60px)); filter: drop-shadow(0 24px 16px rgba(24,22,58,.2)); }
+
+/* ---------- responsive ---------- */
+@media (max-width: 1000px) {
+  .team { grid-template-columns: 1fr 1fr; }
+  .tm.arc { grid-column: 1 / -1; padding-right: 34%; }
+  .tm.arc .arc-img { width: 22%; }
+}
+@media (max-width: 900px) {
+  .ab-grid, .how2-grid { grid-template-columns: 1fr; }
+  .duo { max-width: 560px; width: 100%; justify-self: center; }
+}
+@media (max-width: 760px) {
+  .cl-card { grid-template-columns: 1fr; }
+  .cl-arc { max-width: 150px; margin: 10px auto calc(-1 * clamp(36px, 5vw, 60px)); }
+  .ab-close { padding-top: clamp(70px, 9vw, 110px); }
+}
+@media (max-width: 600px) {
+  .team { grid-template-columns: 1fr; }
+  .tm.arc { padding-right: 38%; }
+  .tm.arc .arc-img { width: 34%; }
+  .duo { min-height: 480px; border-radius: 24px; }
+  .pc { width: 52%; padding: 20px 14px 16px; }
+  .pc .hexbig { width: 72px; height: 72px; } .pc .hexbig b { font-size: 2rem; }
+  .pc.n { left: 4%; top: 5%; } .pc.j { right: 4%; top: 46%; }
+  .rule { grid-template-columns: 54px 1fr; gap: 14px; }
+  .rule-n { font-size: 2.8rem; }
+  .cl-acts, .cl-acts a { width: 100%; }
+  .cl-acts a { flex: 1 1 auto; }
+}
+</style>
+<main>
+<section class="ab-hero">
+  <div class="wrap ab-grid">
+    <div class="ab-copy">
+      <h1>We&rsquo;re Nathan and Jordan.</h1>
+      <p class="lead">We&rsquo;ve been using AI in our work since the early days of ChatGPT, back when most people were still figuring out what to ask it.</p>
+      <p class="lead">Since then we&rsquo;ve used it to build websites, run marketing and help clients find where it saves them real time. Arcane Designer is where we teach what we&rsquo;ve learned, one practical course at a time.</p>
+    </div>
+    <div class="duo" aria-hidden="true">
+      <img class="d-hx" src="/assets/hex-blue.webp" alt="" style="--s:50px;right:-16px;top:8%;--r:10deg">
+      <img class="d-hx" src="/assets/hex-pink.webp" alt="" style="--s:38px;left:-14px;bottom:26%;--r:-12deg;--dl:-4s">
+      <div class="pc n"><span class="hexbig"><img src="/assets/hex-teal.webp" alt=""><b>N</b></span><h3>Nathan</h3><small>Marketing and builds</small></div>
+      <div class="pc j"><span class="hexbig"><img src="/assets/hex-pink.webp" alt=""><b>J</b></span><h3>Jordan</h3><small>Content and social</small></div>
+      <span class="loc"><svg viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Spokane, WA</span>
+    </div>
+  </div>
+</section>
+
+<section class="sec" style="padding-top:clamp(40px,5vw,70px)">
+  <div class="wrap">
+    <div class="sec-head" data-r>
+      <h2>Who you&rsquo;ll learn from</h2>
+      <p class="lead">We build every course together, and every lesson is something we&rsquo;ve done ourselves.</p>
+    </div>
+    <div class="team">
+      <article class="tm" data-r style="--d:0s">
+        <div class="tm-top"><span class="hexav"><img src="/assets/hex-teal.webp" alt=""><b>N</b></span><div><h3>Nathan</h3><span class="tm-role">Marketer and builder</span></div></div>
+        <p>Nathan has run email campaigns and webinar promotion, handled SEO and AEO, and built websites, apps and tools. He also makes social content and edits video. AI is part of all of it.</p>
+        <a class="link" href="https://www.linkedin.com/in/nathan-gellatly/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.06c.53-1 1.83-2.06 3.77-2.06 4.03 0 4.77 2.65 4.77 6.1V21h-4v-5.1c0-1.22-.02-2.78-1.7-2.78-1.7 0-1.96 1.33-1.96 2.7V21h-4z"/></svg>Nathan on LinkedIn</a>
+      </article>
+      <article class="tm" data-r style="--d:.1s">
+        <div class="tm-top"><span class="hexav"><img src="/assets/hex-pink.webp" alt=""><b>J</b></span><div><h3>Jordan</h3><span class="tm-role">Marketer and creator</span></div></div>
+        <p>Jordan creates content for social media, email and print, and refines websites. She has also worked on podcasts and video, uses AI across all of it, and helps shape every course.</p>
+        <a class="link" href="https://www.linkedin.com/in/jordangellatly/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.06c.53-1 1.83-2.06 3.77-2.06 4.03 0 4.77 2.65 4.77 6.1V21h-4v-5.1c0-1.22-.02-2.78-1.7-2.78-1.7 0-1.96 1.33-1.96 2.7V21h-4z"/></svg>Jordan on LinkedIn</a>
+      </article>
+      <article class="tm arc" data-r style="--d:.2s">
+        <div class="tm-top"><span class="hexav"><img src="/assets/hex-blue.webp" alt=""><b>A</b></span><div><h3>Arc</h3><span class="tm-role">Our mascot</span></div></div>
+        <p>Arc shows up with tips throughout the courses, and he&rsquo;s much better at lounging than we are.</p>
+        <img class="arc-img" src="/assets/stands.webp" alt="Arc, our mascot, standing in a pink hoodie">
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="sec how2">
+  <div class="wrap how2-grid">
+    <div class="sec-head" data-r>
+      <h2>How we build every course</h2>
+      <p class="lead">A few things we hold to, whichever course you take.</p>
+    </div>
+    <div class="rules">
+      <div class="rule" data-r><span class="rule-n">1</span><div><h3>We only teach what we&rsquo;ve done</h3><p>Every lesson starts as something one of us did for our own work or for a client. If it didn&rsquo;t save real time, it doesn&rsquo;t make it into a course.</p></div></div>
+      <div class="rule" data-r style="--d:.08s"><span class="rule-n">2</span><div><h3>We keep them current</h3><p>AI tools change every few months. When they do, we update the lessons so what you learn still matches the tools in front of you.</p></div></div>
+      <div class="rule" data-r style="--d:.16s"><span class="rule-n">3</span><div><h3>We explain it the way we would to a friend</h3><p>Plain language, no jargon, and nothing you don&rsquo;t need to finish the task in front of you.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="ab-close">
+  <div class="wrap">
+    <div class="cl-card" data-r>
+      <div class="cl-copy">
+        <h2>Ready when you are.</h2>
+        <p>Pick a course and start whenever it suits you, or send us a note if you&rsquo;d like help choosing.</p>
+        <div class="cl-acts">
+          <a class="btn" href="/courses/">See all courses <svg><use href="#arrow"/></svg></a>
+          <a class="btn-quiet" href="/contact">Get in touch</a>
+        </div>
+      </div>
+      <img class="cl-arc" src="/assets/presents.webp" alt="Arc, our mascot, holding out his hands">
+    </div>
+  </div>
+</section>
+</main>
