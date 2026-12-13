@@ -8,7 +8,7 @@ Bump V after changing css/ or js/ so browsers fetch the new files.
 neosai/ is a separate personal app and is never touched."""
 import datetime, html, json, os, re
 
-V = '6'
+V = '7'
 BASE = 'https://arcanedesigner.com'
 YEAR = datetime.date.today().year
 LINKEDIN = 'https://www.linkedin.com/company/arcane-designer/'
@@ -157,7 +157,7 @@ def footer():
         <div class="foot-col"><b>Get in touch</b><a href="/contact">Contact</a><a href="{LINKEDIN}" target="_blank" rel="noopener">LinkedIn</a></div>
       </div>
     </div>
-    <div class="foot-base"><span>&copy; {YEAR} Arcane Designer LLC</span><span>Spokane, Washington</span></div>
+    <div class="foot-base"><span>&copy; {YEAR} Arcane Designer LLC</span><span class="foot-legal"><a href="/refund/">Refund policy</a> &middot; <a href="/terms/">Terms</a> &middot; <a href="/privacy/">Privacy</a></span><span>Spokane, Washington</span></div>
   </div>
 </footer>'''
 
@@ -235,6 +235,9 @@ page('/contact', 'Contact | Arcane Designer',
      {'@context': 'https://schema.org', '@type': 'ContactPage', 'url': BASE + '/contact', 'name': 'Contact Arcane Designer', 'about': {'@id': ORG_ID}}])
 
 page('/404', 'Page Not Found | Arcane Designer', 'This page doesn’t exist.', src('404'), noindex=True)
+page('/refund/', 'Refund Policy | Arcane Designer', 'Our 14-day refund policy for Arcane Designer courses.', src('refund'), schema=[crumbs(('Refund policy', '/refund/'))])
+page('/terms/', 'Terms of Use | Arcane Designer', 'The terms for using arcanedesigner.com and buying Arcane Designer courses.', src('terms'), schema=[crumbs(('Terms of use', '/terms/'))])
+page('/privacy/', 'Privacy Policy | Arcane Designer', 'What Arcane Designer collects when you visit the site or buy a course, and the choices you have.', src('privacy'), schema=[crumbs(('Privacy policy', '/privacy/'))])
 
 # ================================================================ blog
 POSTS = sorted(json.load(open(os.path.join(TOOLS, 'blog.json'))), key=lambda p: (p['date'], p['title']), reverse=True)

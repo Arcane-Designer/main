@@ -177,6 +177,8 @@ body.on-dark { background: #14112a; }
 .site-foot a:not(.btn):not(.brand) { text-decoration: none; color: var(--ink-2); transition: color .2s; }
 .site-foot a:not(.btn):not(.brand):hover { color: var(--ink); }
 .foot-base { position: relative; z-index: 1; margin-top: 52px; padding-top: 22px; border-top: 1px solid var(--line); font-size: .88rem; color: var(--ink-3); display: flex; gap: 6px 24px; flex-wrap: wrap; }
+.foot-legal a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
+.foot-legal a:hover { color: var(--ink); }
 .foot-hx { position: absolute; right: 0; bottom: 0; width: 320px; height: 320px; pointer-events: none; }
 .foot-hx img { position: absolute; width: var(--s); filter: drop-shadow(0 16px 18px rgba(24,22,58,.16)); animation: drift 10s ease-in-out infinite alternate; animation-delay: var(--dl, 0s); }
 
