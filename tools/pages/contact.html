@@ -1,0 +1,112 @@
+<style>
+@keyframes up { to { opacity: 1; transform: none; } }
+.ct { margin-top: -84px; padding: calc(84px + clamp(50px, 6vw, 90px)) 0 clamp(80px, 9vw, 120px); position: relative; overflow: hidden; background: radial-gradient(40% 70% at 92% 10%, rgba(255,107,147,.12), transparent 70%),
+  radial-gradient(40% 70% at 0% 0%, rgba(35,141,187,.1), transparent 70%),
+  radial-gradient(50% 60% at 50% 120%, rgba(8,216,160,.12), transparent 70%),
+  linear-gradient(180deg, #f5f8fc, #fff); }
+.ct-grid { display: grid; grid-template-columns: .85fr 1.15fr; gap: clamp(36px, 6vw, 90px); align-items: start; }
+.ct-copy { display: grid; gap: 22px; position: relative; }
+.js .ct-copy > * { opacity: 0; transform: translateY(18px); animation: up .9s var(--ease) forwards; }
+.js .ct-copy > :nth-child(2) { animation-delay: .1s; } .js .ct-copy > :nth-child(3) { animation-delay: .2s; }
+.ct-side { display: flex; align-items: center; gap: clamp(10px, 1.6vw, 20px); margin-top: 6px; }
+.ways { display: grid; gap: 10px; padding-bottom: 12%; }
+.way { display: flex; align-items: center; gap: 11px; padding: 9px 18px 9px 9px; border-radius: 16px; white-space: nowrap; background: #fff; box-shadow: var(--shadow-sm), inset 0 0 0 1px var(--line); text-decoration: none; color: inherit; transition: transform .25s var(--ease), box-shadow .25s; }
+a.way:hover { transform: translateY(-2px); box-shadow: var(--shadow), inset 0 0 0 1px var(--line); }
+.way .ic { width: 34px; height: 34px; flex: none; border-radius: 11px; display: grid; place-items: center; background: var(--ic); color: var(--icc); }
+.way .ic svg { width: 17px; height: 17px; stroke: currentColor; fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.way .ic svg.fill { fill: currentColor; stroke: none; }
+.way b { display: block; font-weight: 700; }
+.ct-arc { width: clamp(150px, 15vw, 200px); flex: none; filter: drop-shadow(0 20px 14px rgba(24,22,58,.18)); }
+.form-card { position: relative; padding: clamp(26px, 4vw, 42px); border-radius: 28px; background: #fff; box-shadow: var(--shadow-lg), inset 0 0 0 1px var(--line); display: grid; gap: 20px; }
+.js .form-card { opacity: 0; transform: translateY(24px); animation: up 1s var(--ease) forwards .2s; }
+.f-hx { position: absolute; width: var(--s); filter: drop-shadow(0 12px 14px rgba(24,22,58,.18)); animation: drift 9s ease-in-out infinite alternate; animation-delay: var(--dl, 0s); pointer-events: none; }
+.row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.field { display: grid; gap: 8px; border: 0; padding: 0; margin: 0; min-width: 0; }
+.field label, .field legend { font-weight: 650; font-size: .95rem; padding: 0; }
+.opt { color: var(--ink-3); font-weight: 500; }
+.field input, .field textarea { width: 100%; font: 400 1rem/1.5 var(--body); color: var(--ink); padding: 13px 15px; border-radius: 14px; border: 0; background: var(--soft); box-shadow: inset 0 0 0 1.5px transparent; transition: box-shadow .2s, background .2s; }
+.field input:hover, .field textarea:hover { background: var(--soft-2); }
+.field input:focus, .field textarea:focus { outline: none; background: #fff; box-shadow: inset 0 0 0 1.5px var(--blue), 0 0 0 4px rgba(35,141,187,.14); }
+.field textarea { min-height: 150px; resize: vertical; }
+.choices { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 2px; }
+.choices label { position: relative; cursor: pointer; }
+.choices input { position: absolute; opacity: 0; pointer-events: none; }
+.choices span { display: inline-flex; align-items: center; gap: 8px; padding: 10px 15px; border-radius: 999px; background: var(--soft); font-weight: 600; font-size: .94rem; color: var(--ink-2); transition: background .2s, color .2s, box-shadow .2s; }
+.choices span::before { content: ""; width: 9px; height: 9px; border-radius: 50%; box-shadow: inset 0 0 0 1.5px var(--line-2); transition: background .2s, box-shadow .2s; }
+.choices label:hover span { background: var(--soft-2); }
+.choices input:checked + span { background: #e4f8f0; color: var(--teal-ink); box-shadow: inset 0 0 0 1.5px rgba(8,216,160,.6); }
+.choices input:checked + span::before { background: var(--teal); box-shadow: 0 0 0 3px rgba(8,216,160,.25); }
+.choices input:focus-visible + span { outline: 3px solid var(--blue); outline-offset: 2px; }
+.hp { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
+.form-foot { display: flex; align-items: center; gap: 16px; flex-wrap: wrap; }
+.form-foot small { color: var(--ink-3); font-size: .9rem; }
+.form-status { padding: 14px 16px; border-radius: 14px; font-weight: 600; }
+.form-status.ok { background: #e4f8f0; color: var(--teal-ink); }
+.form-status.err { background: #ffeef3; color: var(--pink-ink); }
+@media (max-width: 900px) { .ct-grid { grid-template-columns: 1fr; }
+  .ct-copy { grid-template-columns: minmax(0, 1fr) auto; grid-template-rows: auto 1fr; column-gap: clamp(20px, 4vw, 40px); align-items: start; }
+  .ct-side { align-self: center; }
+  .ct-copy h1, .ct-copy .lead { grid-column: 1; }
+  .ct-side { grid-column: 2; grid-row: 1 / span 2; margin: 0; }
+  .ct-arc { width: 130px; } }
+@media (max-width: 740px) { .ct-copy { grid-template-columns: 1fr; } .ct-side { grid-column: 1; grid-row: auto; }
+  .ct-arc { display: none; } .ways { padding-bottom: 0; display: flex; flex-wrap: wrap; gap: 10px; } }
+@media (max-width: 600px) { .row { grid-template-columns: 1fr; } .form-foot .btn { width: 100%; } }
+</style>
+<main>
+<section class="ct">
+  <div class="wrap ct-grid">
+    <div class="ct-copy">
+      <h1>Say hello.</h1>
+      <p class="lead">Questions about a course, training for your team or something you&rsquo;d like us to cover? We read every message and reply by email.</p>
+      <div class="ct-side">
+        <img class="ct-arc" src="/assets/presents.webp" alt="" aria-hidden="true">
+        <div class="ways">
+          <a class="way" href="/questions/"><span class="ic" style="--ic:#ecfbf5;--icc:#037a5b"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.7.3-1 .9-1 1.7M12 17h.01"/></svg></span><b>Common questions</b></a>
+          <a class="way" href="https://www.linkedin.com/company/arcane-designer/" target="_blank" rel="noopener"><span class="ic" style="--ic:#e6f3fa;--icc:#1b6f94"><svg class="fill" viewBox="0 0 24 24"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.06c.53-1 1.83-2.06 3.77-2.06 4.03 0 4.77 2.65 4.77 6.1V21h-4v-5.1c0-1.22-.02-2.78-1.7-2.78-1.7 0-1.96 1.33-1.96 2.7V21h-4z"/></svg></span><b>LinkedIn</b></a>
+        </div>
+      </div>
+    </div>
+    <form class="form-card" action="https://formspree.io/f/xjyweyne" method="post" data-form="contact" data-thanks="Thanks, it came through. We&rsquo;ll get back to you soon.">
+      <img class="f-hx" src="/assets/hex-teal.webp" alt="" aria-hidden="true" style="--s:58px;right:-22px;top:-22px;--r:-10deg">
+      <img class="f-hx" src="/assets/hex-pink.webp" alt="" aria-hidden="true" style="--s:36px;left:-16px;bottom:18%;--r:12deg;--dl:-4s">
+      <div class="row">
+        <div class="field"><label for="c-name">Your name</label><input id="c-name" name="name" autocomplete="name" required></div>
+        <div class="field"><label for="c-email">Email</label><input id="c-email" name="email" type="email" autocomplete="email" required></div>
+      </div>
+      <fieldset class="field">
+        <legend>What&rsquo;s it about? <span class="opt">(optional)</span></legend>
+        <div class="choices">
+          <label><input type="radio" name="topic" value="A course"><span>A course</span></label>
+          <label><input type="radio" name="topic" value="Training for my team"><span>Training for my team</span></label>
+          <label><input type="radio" name="topic" value="Something else"><span>Something else</span></label>
+        </div>
+      </fieldset>
+      <div class="field"><label for="c-msg">Message</label><textarea id="c-msg" name="message" required></textarea></div>
+      <input class="hp" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <div class="form-foot"><button class="btn" type="submit">Send message <svg><use href="#arrow"/></svg></button></div>
+      <div class="form-status" role="status" tabindex="-1" hidden></div>
+    </form>
+  </div>
+</section>
+</main>
+<script>
+// send the form without leaving the page, same as the live site
+document.querySelectorAll('form[data-form]').forEach((form) => {
+  const status = form.querySelector('.form-status');
+  form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    if (!form.reportValidity()) return;
+    const show = (cls, msg) => { status.hidden = false; status.className = 'form-status ' + cls; status.textContent = msg; status.focus(); };
+    const btn = form.querySelector('[type="submit"]'); btn.disabled = true;
+    try {
+      const res = await fetch(form.action, { method: 'POST', body: new FormData(form), headers: { Accept: 'application/json' } });
+      if (!res.ok) throw new Error(res.status);
+      form.reset();
+      show('ok', form.dataset.thanks);
+    } catch {
+      show('err', 'Something went wrong sending that. Please try again in a minute.');
+    } finally { btn.disabled = false; }
+  });
+});
+</script>

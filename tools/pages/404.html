@@ -1,0 +1,54 @@
+<style>
+.nf { margin-top: -84px; padding: calc(84px + clamp(60px, 8vw, 110px)) 0 clamp(80px, 9vw, 120px); position: relative; overflow: hidden; background:
+  radial-gradient(40% 60% at 88% 20%, rgba(255,107,147,.13), transparent 70%),
+  radial-gradient(45% 60% at 6% 95%, rgba(8,216,160,.14), transparent 70%),
+  radial-gradient(35% 45% at 0% 5%, rgba(35,141,187,.1), transparent 70%),
+  linear-gradient(180deg, #f5f8fc, #fff); }
+.nf-grid { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, .75fr); gap: clamp(30px, 5vw, 80px); align-items: center; }
+.nf-copy { display: grid; gap: 20px; justify-items: start; }
+.nf-num { font: 400 clamp(5.5rem, 3rem + 9vw, 10rem)/.8 var(--mark); letter-spacing: .02em; background: var(--grad); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.nf-copy h1 { font-size: clamp(2.2rem, 1.5rem + 2.4vw, 3.4rem); }
+.nf-copy .lead { max-width: 520px; }
+.nf-links { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; width: 100%; max-width: 560px; margin-top: 8px; }
+.nf-link { display: flex; align-items: center; gap: 14px; padding: 14px 16px; border-radius: 18px; background: #fff; box-shadow: var(--shadow-sm), inset 0 0 0 1px var(--line); text-decoration: none; color: inherit; transition: transform .25s var(--ease), box-shadow .25s; }
+.nf-link:hover { transform: translateY(-2px); box-shadow: var(--shadow), inset 0 0 0 1px var(--line); }
+.nf-link img { width: 34px; height: 34px; flex: none; filter: drop-shadow(0 6px 8px rgba(24,22,58,.16)); transition: transform .4s cubic-bezier(.3,1.6,.5,1); }
+.nf-link:hover img { transform: rotate(30deg); }
+.nf-link b { display: block; font-weight: 700; }
+.nf-link small { display: block; color: var(--ink-3); font-size: .88rem; }
+.nf-art { position: relative; justify-self: center; width: min(100%, 300px); }
+.nf-arc { position: relative; z-index: 1; width: 62%; margin: 0 auto; filter: drop-shadow(0 22px 16px rgba(24,22,58,.2)); }
+.nf-floor { position: absolute; left: 14%; right: 14%; bottom: -10px; height: 26px; border-radius: 50%; background: radial-gradient(closest-side, rgba(24,22,58,.2), transparent); }
+.nf-hx { position: absolute; width: var(--s); filter: drop-shadow(0 12px 14px rgba(24,22,58,.16)); animation: drift 9s ease-in-out infinite alternate; animation-delay: var(--dl, 0s); pointer-events: none; }
+.js .nf-copy > * { opacity: 0; transform: translateY(16px); animation: up .9s var(--ease) forwards; }
+.js .nf-copy > :nth-child(2) { animation-delay: .08s; } .js .nf-copy > :nth-child(3) { animation-delay: .16s; } .js .nf-copy > :nth-child(4) { animation-delay: .24s; }
+.js .nf-arc { animation: pop .9s cubic-bezier(.3,1.5,.5,1) both .3s; }
+@keyframes pop { from { opacity: 0; transform: translateY(24px) scale(.92); } to { opacity: 1; transform: none; } }
+@keyframes up { to { opacity: 1; transform: none; } }
+@media (max-width: 860px) { .nf-grid { grid-template-columns: 1fr; } .nf-art { order: -1; width: 190px; justify-self: start; } }
+@media (max-width: 520px) { .nf-links { grid-template-columns: 1fr; } .nf-art { width: 160px; } }
+</style>
+<main>
+<section class="nf">
+  <div class="wrap nf-grid">
+    <div class="nf-copy">
+      <span class="nf-num" aria-hidden="true">404</span>
+      <h1>We can&rsquo;t find that page.</h1>
+      <p class="lead">The link may be old, or the page may have moved. One of these should get you where you were going.</p>
+      <div class="nf-links">
+        <a class="nf-link" href="/courses/"><img src="/assets/hex-teal.webp" alt=""><span><b>Courses</b><small>See what you can learn</small></span></a>
+        <a class="nf-link" href="/blog/"><img src="/assets/hex-pink.webp" alt=""><span><b>Blog</b><small>What&rsquo;s new in AI tools</small></span></a>
+        <a class="nf-link" href="/questions/"><img src="/assets/hex-blue.webp" alt=""><span><b>Questions</b><small>Answers about AI</small></span></a>
+        <a class="nf-link" href="/"><img src="/assets/hex-teal.webp" alt=""><span><b>Home</b><small>Start from the beginning</small></span></a>
+      </div>
+    </div>
+    <div class="nf-art" aria-hidden="true">
+      <img class="nf-hx" src="/assets/hex-pink.webp" alt="" style="--s:46px;right:2%;top:6%;--r:14deg">
+      <img class="nf-hx" src="/assets/hex-teal.webp" alt="" style="--s:34px;left:0;top:42%;--r:-10deg;--dl:-3s">
+      <img class="nf-hx" src="/assets/hex-blue.webp" alt="" style="--s:28px;right:8%;bottom:18%;--r:8deg;--dl:-6s">
+      <img class="nf-arc" src="/assets/flabbergasted.webp" alt="">
+      <span class="nf-floor"></span>
+    </div>
+  </div>
+</section>
+</main>

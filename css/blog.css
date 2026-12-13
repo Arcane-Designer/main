@@ -1,0 +1,87 @@
+/* Blog articles: the live site's approved article design, kept as it is */
+:root { --font-head: var(--head); --font-body: var(--body); --head-h: 84px; --bg-2: var(--soft); --card: #fff; }
+.faq { display: grid; gap: 12px; }
+.faq details { background: var(--bg-2); border-radius: 16px; transition: background .25s, box-shadow .25s; }
+.faq details[open] { background: var(--card); box-shadow: 0 0 0 1.5px var(--line-2), 0 18px 40px -24px rgba(20,19,27,.35); }
+.faq summary { cursor: pointer; list-style: none; padding: 22px 64px 22px 24px; font: 700 1.1rem/1.3 var(--font-body); position: relative; }
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after { content: ""; position: absolute; right: 24px; top: 50%; width: 10px; height: 10px; margin-top: -7px; border-right: 2.5px solid var(--ink); border-bottom: 2.5px solid var(--ink); transform: rotate(45deg); transition: transform .3s ease, margin .3s ease; }
+.faq details[open] summary::after { transform: rotate(-135deg); margin-top: -2px; }
+.faq details > div { padding: 0 24px 24px; color: var(--ink-2); max-width: 62ch; }
+/* ---------- blog article (approved Canva layout) ---------- */
+.blog-post {
+  --article-bg: #111418;
+  --article-ink: #f8f7f4;
+  --article-line: #414753;
+  color: var(--article-ink);
+  background: var(--article-bg);
+}
+.blog-cover { position: relative; isolation: isolate; overflow: hidden; background: var(--article-bg); }
+.blog-cover-art { position: absolute; z-index: -2; width: 100%; height: 100%; inset: 0; object-fit: cover; object-position: center 58%; }
+.blog-cover::after { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(90deg, #0b0e13a6, #0b0e1349 39%, transparent 69%), linear-gradient(0deg, #111418cf, transparent 36%); }
+.blog-cover-grid { display: grid; grid-template-columns: minmax(0, 540px); min-height: clamp(360px, 35vw, 490px); align-items: center; padding-block: 44px; padding-left: calc(var(--gut) + clamp(22px, 3.4vw, 48px)); }
+.blog-headline h1 { max-width: 23ch; font-size: clamp(2rem, 1.45rem + 1.9vw, 3rem); font-weight: 750; line-height: 1.075; text-wrap: balance; }
+.blog-headline > p { max-width: 43ch; margin-top: 17px; color: #e1e8ed; font-size: clamp(1.04rem, 1rem + .3vw, 1.23rem); line-height: 1.48; }
+.blog-meta { margin-top: 20px; color: #dbe1e6; font-size: .89rem; }
+.blog-back { display: inline-block; margin-bottom: 19px; color: var(--accent-text); font-size: .93rem; font-weight: 700; text-underline-offset: .22em; }
+
+.blog-reading { display: grid; align-items: start; grid-template-columns: minmax(0, 690px) minmax(195px, 225px); gap: clamp(30px, 6vw, 80px); justify-content: center; padding-block: 44px 52px; }
+.blog-body { display: grid; gap: 34px; min-width: 0; line-height: 1.73; }
+.blog-body section, .blog-lab, .blog-faq { scroll-margin-top: calc(var(--head-h) + 20px); }
+.blog-body h2 { font-size: clamp(1.42rem, 1.12rem + 1vw, 1.9rem); line-height: 1.15; margin-bottom: 11px; text-wrap: pretty; }
+.blog-body p + p { margin-top: 11px; }
+.blog-lead { font-size: 1.15rem; font-weight: 620; line-height: 1.58; }
+.blog-source { display: flex; flex-wrap: wrap; gap: 8px 22px; margin: 0; padding: 0; list-style: none; font-size: .91rem; color: var(--accent-text); }
+.blog-source a { text-underline-offset: .22em; }
+.blog-faq { max-width: min(1130px, calc(100% - 2 * var(--gut))); display: grid; grid-template-columns: minmax(160px, .7fr) minmax(0, 2fr); align-items: start; gap: 21px clamp(24px, 6vw, 80px); padding: 28px 0 clamp(48px, 7vw, 88px); border-top: 1px solid var(--article-line); }
+.blog-faq h2 { font-size: clamp(1.42rem, 1.12rem + 1vw, 1.9rem); line-height: 1.15; }
+.blog-faq .faq { gap: 7px; }
+.blog-faq .faq details { border: 1px solid var(--article-line); border-radius: 5px; background: transparent; }
+.blog-faq .faq details[open] { background: var(--panel-bg); box-shadow: none; border-color: var(--accent-text); }
+.blog-faq .faq summary { padding: 13px 47px 13px 16px; color: var(--article-ink); font-size: 1rem; }
+.blog-faq .faq summary::after { right: 17px; width: 8px; height: 8px; border-color: var(--accent-text); }
+.blog-faq .faq details > div { padding: 0 16px 16px; max-width: 68ch; color: #e1e7ec; }
+.blog-post--brief { --article-accent: var(--pink); --accent-text: #862441; --article-bg: #faf5f6; --article-ink: #2a1822; --article-line: #d7c2ca; --panel-bg: #f5e6ec; }
+.blog-post--brief .blog-cover { background: #1e101a; color: #fff8fb; }
+.blog-post--brief .blog-cover-art { object-position: 68% 53%; }
+.blog-post--brief .blog-cover::after { background: linear-gradient(90deg, #1e101af8, #1e101ab0 36%, transparent 66%), linear-gradient(0deg, #1e101a9e, transparent 25%); }
+.blog-post--brief .blog-back { color: #ffadbf; }
+.blog-post--brief .blog-reading { grid-template-columns: minmax(0, 780px); }
+.blog-post--brief .blog-faq .faq details > div { color: #462c38; }
+.blog-settings { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); margin: 0; border-block: 1px solid var(--article-line); }
+.blog-settings > div { padding: 19px 22px 21px 0; }
+.blog-settings > div + div { border-left: 1px solid var(--article-line); padding-left: 22px; }
+.blog-settings dt { font: 750 1.16rem/1.2 var(--font-head); }
+.blog-settings dd { margin: 8px 0 0; color: #4a303d; }
+.blog-settings-path { color: var(--accent-text); font-size: .91rem; font-weight: 700; }
+@media (max-width: 800px) {
+  .blog-cover-grid { min-height: 330px; padding-block: 32px; padding-left: var(--gut); }
+  .blog-cover-art { object-position: 61% center; }
+  .blog-cover::after { background: linear-gradient(105deg, #0b0e13ec, #0b0e13a8 55%, #1114182b); }
+  .blog-headline h1 { max-width: 24ch; }
+  .blog-back { margin-bottom: 14px; }
+  .blog-reading, .blog-post--news .blog-reading { display: grid; grid-template-columns: minmax(0, 1fr); gap: 28px; padding-block: 28px 48px; }
+  .blog-faq { grid-template-columns: minmax(0, 1fr); }
+  .blog-post--brief .blog-cover::after { background: linear-gradient(90deg, #1e101afa, #1e101ac2 60%, #1e101a4d); }
+}
+@media (max-width: 500px) {
+  .blog-settings { grid-template-columns: minmax(0, 1fr); }
+  .blog-settings > div { padding: 15px 0; }
+  .blog-settings > div + div { border-top: 1px solid var(--article-line); border-left: 0; padding-left: 0; }
+}
+
+/* posts sit on the light reading color; the cover is a framed card lined up with the menu */
+body.post-page { background: #faf5f6; }
+main:has(> .blog-post) { padding-top: 22px; }
+.blog-post .blog-cover { margin-inline: max(clamp(20px, 5vw, 64px), calc((100% - 1200px) / 2)); border-radius: clamp(20px, 2.4vw, 30px); box-shadow: 0 30px 60px -36px rgba(30,16,26,.55); }
+.blog-post .blog-cover-grid { padding-left: clamp(26px, 4.4vw, 64px); padding-right: clamp(26px, 4.4vw, 64px); }
+.blog-post { --gut: clamp(24px, 6vw, 88px); --wrap: 1240px; }
+.blog-post .wrap { max-width: calc(var(--wrap) + 2 * var(--gut)); }
+.blog-post .wrap:not(.blog-cover-grid) { max-width: calc(var(--wrap) + 2 * var(--gut)); padding-left: max(var(--gut), env(safe-area-inset-left, 0px)); padding-right: max(var(--gut), env(safe-area-inset-right, 0px)); }
+:where(.blog-post) :is(h1, h2, h3) { font-weight: 750; line-height: 1; letter-spacing: -.035em; font-variation-settings: 'wdth' 112; }
+:where(.blog-post) h3 { letter-spacing: -.01em; line-height: 1.2; }
+.blog-post .blog-faq { max-width: min(1130px, calc(100% - 2 * var(--gut))); padding-left: 0; padding-right: 0; }
+
+/* question dropdowns close smoothly; the arrow and box return to the closed look right away */
+.blog-faq .faq details.closing[open] { background: transparent; border-color: var(--article-line); }
+.blog-faq .faq details.closing[open] summary::after { transform: rotate(45deg); margin-top: -7px; }

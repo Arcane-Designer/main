@@ -1,10 +1,10 @@
 # Adding a blog post
 
-Every post is one entry in `tools/blog.json` (a list). Add the new entry anywhere in the list, put its cover image in `assets/blog/`, then run `python3 tools/pages.py`.
+Every post is one entry in `tools/blog.json` (a list). Add the new entry anywhere in the list, put its cover image in `assets/blog/`, then run `python3 tools/build.py` from the repo root.
 
 The builder sorts posts newest first by `date` and puts five on each page: `/blog/` is page 1, then `/blog/page/2/`, `/blog/page/3/` and so on, with page numbers at the bottom once there are more than five. Each post gets its own page at `/blog/<slug>/`, plus sitemap and search data (BlogPosting, and FAQPage when it has FAQs).
 
-What to cover: mostly recent changes in AI tools (new features, launches, models). Step-by-step training belongs in the kits.
+What to cover: mostly recent changes in AI tools (new features, launches, models). Step-by-step training belongs in the courses.
 
 ## Entry format
 
@@ -38,6 +38,6 @@ Required: `slug` (lowercase words with hyphens; becomes the address), `date` (YY
 
 Optional: `category` (small label on the card, like "Tool update", "Model launch", "New feature"), `cover` (wide image, about 1800×900; without one the card and cover use a brand pattern), `lead`, `settings` (the two-column box; leave it out for posts that aren't about settings), `sections`, `sources`, `faq`, `updated` (YYYY-MM-DD, if the post is revised).
 
-`layout`: `brief` is the only article theme so far (dark cover with the light pink reading area). New themes are added in `css/site.css` as `.blog-post--<name>` and listed in `LAYOUTS` in `tools/pages.py`.
+`layout`: `brief` is the only article theme so far (dark cover with the light pink reading area). New themes are added in `css/blog.css` as `.blog-post--<name>` and listed in `LAYOUTS` in `tools/build.py`.
 
 Write text with real apostrophes and quotes (’ “ ”). Plain text only: no HTML in the fields.

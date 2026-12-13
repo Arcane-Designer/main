@@ -1,0 +1,42 @@
+<style>
+.soon { margin-top: -84px; min-height: 100svh; display: grid; align-items: center; padding: calc(84px + 150px) 0 110px; overflow: hidden; background:
+  radial-gradient(40% 55% at 90% 15%, rgba(255,107,147,.13), transparent 70%),
+  radial-gradient(45% 60% at 10% 90%, rgba(8,216,160,.15), transparent 70%),
+  radial-gradient(35% 45% at 5% 10%, rgba(35,141,187,.1), transparent 70%),
+  linear-gradient(180deg, #f5f8fc, #fff); }
+.soon-card { position: relative; max-width: 680px; margin: 0 auto; text-align: center; padding: clamp(70px, 9vw, 96px) clamp(26px, 6vw, 64px) clamp(40px, 5vw, 56px); border-radius: 32px; background:
+  radial-gradient(60% 80% at 0% 100%, rgba(8,216,160,.16), transparent 65%),
+  radial-gradient(55% 70% at 100% 0%, rgba(255,107,147,.12), transparent 65%),
+  rgba(255,255,255,.9); box-shadow: inset 0 0 0 1px rgba(255,255,255,.9), 0 0 0 1px var(--line), var(--shadow-lg); display: grid; gap: 22px; justify-items: center; }
+.soon-arc { position: absolute; left: 50%; top: 0; width: min(420px, 82%); transform: translate(-50%, -78%); filter: drop-shadow(0 18px 14px rgba(24,22,58,.18)); }
+.js .soon-arc { animation: settle 1.1s var(--ease) both .15s; }
+@keyframes settle { from { opacity: 0; transform: translate(-50%, -110%); } 60% { opacity: 1; transform: translate(-50%, -74%); } to { opacity: 1; transform: translate(-50%, -78%); } }
+.soon-card h1 { font-size: clamp(2.3rem, 1.6rem + 2.6vw, 3.6rem); }
+.soon-card .lead { max-width: 500px; }
+.soon-acts { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: 6px; }
+.s-hx { position: absolute; width: var(--s); filter: drop-shadow(0 12px 14px rgba(24,22,58,.16)); animation: drift 9s ease-in-out infinite alternate; animation-delay: var(--dl, 0s); pointer-events: none; }
+.js .soon-card > :not(.soon-arc):not(.s-hx) { opacity: 0; transform: translateY(16px); animation: up .9s var(--ease) forwards; animation-delay: .5s; }
+.js .soon-card > .lead { animation-delay: .6s; } .js .soon-card > .soon-acts { animation-delay: .7s; }
+@keyframes up { to { opacity: 1; transform: none; } }
+@media (max-width: 600px) {
+  .soon { padding-top: calc(84px + 110px); }
+  .soon-acts .btn, .soon-acts .btn-quiet { flex: 1 1 auto; }
+}
+</style>
+<main>
+<section class="soon">
+  <div class="wrap">
+    <div class="soon-card">
+      <img class="soon-arc" src="/assets/relaxed.webp" alt="Arc, our mascot, lying on top of the card">
+      <img class="s-hx" src="/assets/hex-teal.webp" alt="" aria-hidden="true" style="--s:58px;left:-24px;bottom:22%;--r:-10deg">
+      <img class="s-hx" src="/assets/hex-pink.webp" alt="" aria-hidden="true" style="--s:40px;right:-16px;top:30%;--r:14deg;--dl:-4s">
+      <h1>Almost ready.</h1>
+      <p class="lead">Our courses open early in the new year. We&rsquo;re putting the finishing touches on every lesson so each one is ready to use from day one.</p>
+      <div class="soon-acts">
+        <a class="btn" href="/">Back to home <svg><use href="#arrow"/></svg></a>
+        <a class="btn-quiet" href="/contact">Get in touch</a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
