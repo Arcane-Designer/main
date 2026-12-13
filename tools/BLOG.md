@@ -41,3 +41,22 @@ Optional: `category` (small label on the card, like "Tool update", "Model launch
 `layout`: `brief` is the only article theme so far (dark cover with the light pink reading area). New themes are added in `css/blog.css` as `.blog-post--<name>` and listed in `LAYOUTS` in `tools/build.py`.
 
 Write text with real apostrophes and quotes (’ “ ”). Plain text only: no HTML in the fields.
+
+## Drafts
+
+Add `"draft": true` to an entry to keep it off the site. Run `python3 tools/build.py --drafts` to build drafts too and look at them locally, then run the plain `python3 tools/build.py` before committing. Publishing a draft means deleting that one line.
+
+## Guides (evergreen posts)
+
+Alongside tool news, the blog carries evergreen guides (`"category": "Guide"`) planned in `tools/blog-queue.json`. They are written so search engines and AI assistants can quote them:
+
+- The title is the question people type, in their words.
+- `lead` answers it in two to four sentences (about 40 to 60 words) that make sense on their own.
+- Section headings are questions or steps, and each section opens with its answer.
+- Name real tools and real numbers, check every fact the week it publishes and add `updated` when a post is revised.
+- End with three FAQs. Link to a course only where it genuinely helps.
+- Example businesses (like Sunny Paws, Spokane) are described as examples, never as customers.
+
+## Search and AI files the builder writes
+
+`sitemap.xml`, `blog/feed.xml` (RSS, newest 20 posts) and `llms.txt` (a plain summary of the site, every Questions answer and every post, for AI tools) are all regenerated on each build. Every Questions answer has its own address, such as `/questions/#what-is-a-prompt`.

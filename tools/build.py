@@ -6,7 +6,7 @@ Each page's own content is in tools/pages/<name>.html (its <style>, its <main> a
 Blog posts come from tools/blog.json (format in tools/BLOG.md).
 Bump V after changing css/ or js/ so browsers fetch the new files.
 neosai/ is a separate personal app and is never touched."""
-import datetime, html, json, os, re
+import datetime, html, json, os, re, sys
 
 V = '6'
 BASE = 'https://arcanedesigner.com'
@@ -68,9 +68,34 @@ def nice_date(d):
     return f'{dt.strftime("%B")} {dt.day}, {dt.year}'
 
 
-def faq_schema(items):
+def slugify(t):
+    s = re.sub(r'[^a-z0-9]+', '-', plain(t).lower().replace('’', '').replace("'", '')).strip('-')
+    return s if len(s) <= 60 else s[:60].rsplit('-', 1)[0]
+
+
+def faq_schema(items, route=None):
+    """route: the page whose questions carry anchors (see anchor_faqs), so each answer has its own address."""
     return {'@context': 'https://schema.org', '@type': 'FAQPage', 'mainEntity': [
-        {'@type': 'Question', 'name': plain(q), 'acceptedAnswer': {'@type': 'Answer', 'text': plain(a)}} for q, a in items]}
+        dict({'@type': 'Question', 'name': plain(q), 'acceptedAnswer': {'@type': 'Answer', 'text': plain(a)}},
+             **({'url': f'{BASE}{route}#{slugify(q)}'} if route else {})) for q, a in items]}
+
+
+def anchor_faqs(markup):
+    """Gives every question dropdown an id from its question, so an answer can be linked (and cited) on its own:
+    /questions/#what-is-a-prompt opens that answer."""
+    def one(m):
+        q = re.search(r'<summary>(.*?)</summary>', m.group(0), re.S).group(1)
+        return m.group(0).replace('<details', f'<details id="{slugify(re.sub(r"<span class=.pm.></span>", "", q))}"', 1)
+    return re.sub(r'<details>.*?</details>', one, markup, flags=re.S)
+
+
+OPEN_HASH = """<script>
+(function () {
+  function open() { var d = location.hash && document.getElementById(location.hash.slice(1));
+    if (d && d.tagName === 'DETAILS') { d.open = true; scrollTo(0, d.getBoundingClientRect().top + scrollY - 110); } }
+  addEventListener('hashchange', open); addEventListener('load', function () { setTimeout(open, 60); });
+})();
+</script>"""
 
 
 def faqs_in(markup):
@@ -104,7 +129,11 @@ def head(title, desc, route, schema=(), noindex=False, og_type='website', og_ima
 <meta property="og:description" content="{attr(desc)}">
 <meta property="og:url" content="{canon}">
 <meta property="og:image" content="{BASE}{og_image}">
+<meta property="og:locale" content="en_US">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{title}">
+<meta name="twitter:description" content="{attr(desc)}">
+<link rel="alternate" type="application/rss+xml" title="Arcane Designer Blog" href="{BASE}/blog/feed.xml">
 <meta name="theme-color" content="#f5f8fc">
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" href="/favicon-32x32.png" sizes="32x32" type="image/png">
@@ -224,10 +253,10 @@ page('/about/', 'About Us | Arcane Designer',
      src('about'), cur='/about/', schema=[crumbs(('About', '/about/')),
      {'@context': 'https://schema.org', '@type': 'AboutPage', 'url': BASE + '/about/', 'name': 'About Arcane Designer', 'mainEntity': {'@id': ORG_ID}}, ORG])
 
-qs = src('questions')
+qs = anchor_faqs(src('questions')) + '\n' + OPEN_HASH
 page('/questions/', 'AI Questions, Answered Plainly | Arcane Designer',
      'Plain answers to common questions about AI: how to get started, which tool to use, what a prompt is, using AI for marketing and learning it at your own pace.',
-     qs, cur='/questions/', schema=[crumbs(('Questions', '/questions/')), faq_schema(faqs_in(qs))])
+     qs, cur='/questions/', schema=[crumbs(('Questions', '/questions/')), faq_schema(faqs_in(qs), '/questions/')])
 
 page('/contact', 'Contact | Arcane Designer',
      'Send Arcane Designer a message about a course, training for your team or anything else. We read every message and reply by email.',
@@ -237,7 +266,10 @@ page('/contact', 'Contact | Arcane Designer',
 page('/404', 'Page Not Found | Arcane Designer', 'This page doesn’t exist.', src('404'), noindex=True)
 
 # ================================================================ blog
-POSTS = sorted(json.load(open(os.path.join(TOOLS, 'blog.json'))), key=lambda p: (p['date'], p['title']), reverse=True)
+ALL_POSTS = json.load(open(os.path.join(TOOLS, 'blog.json')))
+DRAFTS = [p for p in ALL_POSTS if p.get('draft')]   # "draft": true keeps a post off the site until it is approved
+PREVIEW = '--drafts' in sys.argv   # python3 tools/build.py --drafts builds drafts too, to look at them locally (don't commit that build)
+POSTS = sorted([p for p in ALL_POSTS if PREVIEW or not p.get('draft')], key=lambda p: (p['date'], p['title']), reverse=True)
 LAYOUTS = {'brief'}            # article themes in css/blog.css (.blog-post--brief: light pink reading area)
 for p in POSTS:
     assert p.get('layout', 'brief') in LAYOUTS, f'{p["slug"]}: unknown layout {p.get("layout")}'
@@ -339,7 +371,8 @@ for p in POSTS:
     if p.get('faq'):
         schema.append(faq_schema(p['faq']))
     page(f'/blog/{p["slug"]}/', esc(f'{p["title"]} | Arcane Designer'), p['summary'], f'<main>\n{article(p)}\n</main>', cur='/blog/',
-         body_class='post-page', schema=schema, extra=BLOG_CSS, og_type='article', og_image=img, lastmod=p.get('updated', p['date']))
+         body_class='post-page', schema=schema,
+         extra=BLOG_CSS + f'<meta property="article:published_time" content="{p["date"]}">\n<meta property="article:modified_time" content="{p.get("updated", p["date"])}">\n', og_type='article', og_image=img, lastmod=p.get('updated', p['date']))
 
 # ================================================================ old addresses forward to their new pages
 MOVED = {'/kits/': '/courses/', '/kits/ai-for-marketing/': '/courses/ai-for-marketing/', '/kits/ai-beginner/': '/courses/',
@@ -362,10 +395,60 @@ for old, new in MOVED.items():
 </html>
 ''', index=False)
 
+# ================================================================ blog feed (RSS), for readers, newsletters and AI search
+def rfc822(d):
+    return datetime.date.fromisoformat(d).strftime('%a, %d %b %Y 12:00:00 +0000')
+
+
+items = ''.join(f'''  <item>
+    <title>{esc(p["title"])}</title>
+    <link>{BASE}/blog/{p["slug"]}/</link>
+    <guid isPermaLink="true">{BASE}/blog/{p["slug"]}/</guid>
+    <pubDate>{rfc822(p["date"])}</pubDate>
+    {f'<category>{esc(p["category"])}</category>' if p.get("category") else ''}
+    <description>{esc(p["summary"])}</description>
+  </item>
+''' for p in POSTS[:20])
+with open('blog/feed.xml', 'w') as f:
+    f.write(f'''<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>Arcane Designer Blog</title>
+  <link>{BASE}/blog/</link>
+  <atom:link href="{BASE}/blog/feed.xml" rel="self" type="application/rss+xml"/>
+  <description>{esc(BLOG_DESC)}</description>
+  <language>en-us</language>
+  {f'<lastBuildDate>{rfc822(POSTS[0]["date"])}</lastBuildDate>' if POSTS else ''}
+{items}</channel>
+</rss>
+''')
+
+# ================================================================ llms.txt: a plain summary of the site for AI tools (llmstxt.org)
+def strip_md(t):
+    return plain(t).replace('\n', ' ')
+
+
+llms = [f'# Arcane Designer', '', f'> {ORG["description"]} Based in {ORG["address"]["addressLocality"]}, Washington. '
+        'Courses teach AI by doing real work in three levels: Ask (get good answers), Automate (put routine work on a schedule) '
+        'and Build (make your own tools).', '',
+        'Arcane Designer LLC is run by Nathan and Jordan, a Spokane marketing team who use AI across email, social, content and websites. '
+        'They also host the AI Monday podcast about AI news, tools and leaders.', '', '## Courses', '']
+llms += [f'- [{name}]({BASE}/courses/{slug}/): {line}.' for slug, name, line, _ in COURSES]
+llms += [f'- [All courses]({BASE}/courses/): what each course covers and who it is for.', '',
+         '## Questions, answered', '']
+llms += [f'- [{strip_md(q)}]({BASE}/questions/#{slugify(q)}): {strip_md(a)}' for q, a in faqs_in(qs)]
+llms += ['', '## Blog', '']
+llms += [f'- [{p["title"]}]({BASE}/blog/{p["slug"]}/) ({p["date"]}): {p["summary"]}' for p in POSTS]
+llms += ['', '## Company', '', f'- [About]({BASE}/about/): who we are and why we teach AI this way.',
+         f'- [Contact]({BASE}/contact): questions about a course or training for a team.',
+         f'- [Blog feed]({BASE}/blog/feed.xml)', '', '## Optional', '']
+llms += [f'- [AI Monday on {n}]({u})' for n, u in PODCAST] + [f'- [LinkedIn]({LINKEDIN})', '']
+open('llms.txt', 'w').write('\n'.join(llms))
+
 # ================================================================ sitemap
 with open('sitemap.xml', 'w') as f:
     f.write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n')
     for r, mod in WRITTEN:
         f.write(f'  <url><loc>{BASE}{r}</loc>' + (f'<lastmod>{mod}</lastmod>' if mod else '') + '</url>\n')
     f.write('</urlset>\n')
-print(f'{len(WRITTEN)} pages in the sitemap, {len(MOVED)} forwarding pages, {len(POSTS)} posts')
+print(f'{len(WRITTEN)} pages in the sitemap, {len(MOVED)} forwarding pages, {len(POSTS)} posts, {len(DRAFTS)} drafts waiting, llms.txt and blog/feed.xml')

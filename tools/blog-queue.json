@@ -1,0 +1,182 @@
+[
+  {
+    "slug": "do-you-need-a-degree-for-ai-marketing",
+    "date": "2026-12-29",
+    "title": "Do you need a degree to use AI in marketing?",
+    "target_query": "do I need a degree for AI marketing / is an AI marketing certificate worth it",
+    "reader": "People weighing school for AI",
+    "angle": "School teaches theory for months; a portfolio of real AI work proves more and you can start tonight.",
+    "outline": [
+      "What employers and clients look for",
+      "Is a university certificate worth it",
+      "Learn it in three levels: Ask, Automate, Build",
+      "Where to start tonight"
+    ],
+    "status": "drafted"
+  },
+  {
+    "slug": "start-using-ai-for-marketing",
+    "date": "2027-01-01",
+    "title": "How do I start using AI for marketing? Your first 30 minutes",
+    "target_query": "how to start using AI for marketing",
+    "reader": "Marketers not using AI yet",
+    "angle": "A timed 30-minute first session: write a brief, get drafts, edit to postable.",
+    "outline": [
+      "Minutes 1–10: a brief AI can use",
+      "Minutes 11–20: drafts, not answers",
+      "Minutes 21–30: edit until you’d post it",
+      "What to do after"
+    ],
+    "status": "drafted"
+  },
+  {
+    "slug": "ask-automate-build",
+    "date": "2027-01-05",
+    "title": "Ask, Automate, Build: the three levels of using AI at work",
+    "target_query": "how to use AI at work / levels of AI adoption",
+    "reader": "Everyone (our framework)",
+    "angle": "Our own model, short and quotable: what each level looks like, how to know you’re ready for the next.",
+    "outline": [
+      "Level 1, Ask: one real task a day",
+      "Level 2, Automate: put repeat work on a schedule",
+      "Level 3, Build: make your own small tool",
+      "Which level are you on? A 3-question check"
+    ],
+    "status": "planned"
+  },
+  {
+    "slug": "chatgpt-vs-claude-vs-gemini-for-marketing",
+    "date": "2027-01-12",
+    "title": "ChatGPT, Claude or Gemini: which AI is best for marketing?",
+    "target_query": "best AI for marketing / ChatGPT vs Claude for marketing",
+    "reader": "Marketers choosing a tool",
+    "angle": "Same brief run through each tool, side by side, with a plain pick for each job. Re-check plans and prices the week it publishes.",
+    "outline": [
+      "The test brief",
+      "Results side by side",
+      "Best for writing, for research, for Google/Microsoft shops",
+      "Our pick and why most teams use two"
+    ],
+    "status": "planned"
+  },
+  {
+    "slug": "make-ai-write-in-your-brand-voice",
+    "date": "2027-01-19",
+    "title": "How do I make AI write in my brand voice?",
+    "target_query": "how to get ChatGPT to write in my brand voice",
+    "reader": "Marketers and owners",
+    "angle": "A one-page brand voice guide template, then how to save it as a reusable instruction in each tool.",
+    "outline": [
+      "Why AI sounds generic",
+      "The one-page voice guide (copy it)",
+      "Save it as custom instructions or a project",
+      "Test: before and after"
+    ],
+    "status": "planned"
+  },
+  {
+    "slug": "week-of-social-posts-with-ai",
+    "date": "2027-01-26",
+    "title": "How to write a week of social posts with AI in 20 minutes",
+    "target_query": "AI social media posts / write Instagram captions with AI",
+    "reader": "Small business owners",
+    "angle": "A worked example with Mia’s Sunny Paws (labeled as an example business), from content plan to seven edited posts.",
+    "outline": [
+      "Plan the week in one prompt",
+      "Draft all seven",
+      "Edit pass: facts, voice, calls to action",
+      "Schedule them"
+    ],
+    "status": "planned"
+  },
+  {
+    "slug": "marketing-prompts-to-save",
+    "date": "2027-02-02",
+    "title": "10 AI prompts every small business marketer should save",
+    "target_query": "AI prompts for small business marketing",
+    "reader": "Marketers not using AI yet",
+    "angle": "Ten copy-ready prompts with when to use each; a natural lead into the courses.",
+    "outline": [
+      "How to use these prompts",
+      "The 10 prompts",
+      "How to turn one into a saved shortcut"
+    ],
+    "status": "planned"
+  },
+  {
+    "slug": "email-newsletter-with-ai",
+    "date": "2027-02-09",
+    "title": "How to write your email newsletter with AI",
+    "target_query": "AI for email marketing / write a newsletter with AI",
+    "reader": "Owners and marketers",
+    "angle": "From a list of this month’s news to a finished newsletter and subject lines in 15 minutes.",
+    "outline": [
+      "Collect the raw material",
+      "Draft and structure",
+      "Subject lines that get opened",
+      "What not to automate"
+    ],
+    "status": "planned"
+  },
+  {
+    "slug": "automate-marketing-with-a-scheduled-ai-task",
+    "date": "2027-02-16",
+    "title": "How do I automate my marketing with AI?",
+    "target_query": "automate marketing with AI / AI scheduled tasks",
+    "reader": "Marketers ready for level 2",
+    "angle": "Set up one recurring job that drafts next week’s posts every Friday; the Automate level in practice. Re-check how scheduled tasks work in ChatGPT and Claude that week.",
+    "outline": [
+      "What ‘automate’ means here",
+      "Pick the task that repeats",
+      "Set up the scheduled job",
+      "Review, don’t rewrite"
+    ],
+    "status": "planned"
+  },
+  {
+    "slug": "is-it-safe-to-put-business-info-in-ai",
+    "date": "2027-02-23",
+    "title": "Is it safe to put business information into ChatGPT?",
+    "target_query": "is ChatGPT safe for business data",
+    "reader": "Owners",
+    "angle": "A plain checklist: what never to paste, which settings to change, when to use a business plan. Re-check each tool’s data settings that week.",
+    "outline": [
+      "Treat it like email",
+      "What never to paste",
+      "Settings to check in each tool",
+      "When a business plan is worth it"
+    ],
+    "status": "planned"
+  },
+  {
+    "slug": "train-your-team-on-ai",
+    "date": "2027-03-02",
+    "title": "How do I get my team using AI without sending them to school?",
+    "target_query": "AI training for employees / small business AI training",
+    "reader": "Owners buying for a team",
+    "angle": "A four-week rollout an owner can run: one task per week, a shared prompt library, a simple way to see it’s working.",
+    "outline": [
+      "Start with one person and one task",
+      "A four-week plan",
+      "Build a shared prompt library",
+      "How to tell it’s working"
+    ],
+    "status": "planned"
+  },
+  {
+    "slug": "a-month-of-ai-marketing-small-shop",
+    "date": "2027-03-09",
+    "title": "What does a month of AI marketing look like for a small shop?",
+    "target_query": "AI marketing for small business example",
+    "reader": "Owners",
+    "angle": "A worked example with Sunny Paws (clearly labeled as an example): every week’s tasks across Ask, Automate and Build, with the time each took.",
+    "outline": [
+      "Week 1: Ask",
+      "Week 2: the brand voice guide",
+      "Week 3: the first automation",
+      "Week 4: a small tool",
+      "What changed"
+    ],
+    "status": "planned"
+  }
+]
