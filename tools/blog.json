@@ -638,5 +638,64 @@
         "Yes. Once it’s available in your account, you can open Cora from an existing Canva design as well as from the homepage."
       ]
     ]
+  },
+  {
+    "slug": "chatgpt-work-video-understanding",
+    "date": "2026-12-14",
+    "layout": "brief",
+    "category": "New feature",
+    "title": "ChatGPT Work can review uploaded videos",
+    "summary": "With GPT-6.3 Astra, you can ask what’s visible or audible in a clip. That’s useful for checking whether a narrated demo shows what the viewer is being told.",
+    "cover": "/assets/blog/chatgpt-work-video-understanding.jpg",
+    "lead": "You’ve recorded a product demo. When you say to tap the dimmer, is the button actually visible? With the December 11 release of GPT-6.3 Astra, eligible users can upload a video in ChatGPT Work or Codex and ask about what’s happening on screen and in the audio.",
+    "sections": [
+      {
+        "id": "review-one-moment",
+        "heading": "Ask about one moment",
+        "paragraphs": [
+          "If you’re checking a narrated walkthrough, give Astra a specific spot to look at. For a lamp demo, try, “Between 0:15 and 0:25, what do I say about the dimmer, and can you see it when I mention it?” That gives you something concrete to look for when you play the clip back.",
+          "You can also ask for a short list of moments to revisit before publishing. A useful note might flag that the narration describes a control a few seconds before it comes into view. Then you can decide whether to move the shot or shorten the lead-in."
+        ]
+      },
+      {
+        "id": "check-the-clip",
+        "heading": "Check the original clip",
+        "paragraphs": [
+          "OpenAI says the feature may inspect selected parts of a video and can miss quick actions or small text. Timestamps and speech can be off, too. Treat a timestamp as a place to start looking and replay that part yourself before making an edit.",
+          "If an answer glosses over the moment you care about, ask again with a shorter time range. For a short tutorial, the useful test is whether it points you to a confusing spot faster than you’d find it by scrubbing through the clip."
+        ]
+      },
+      {
+        "id": "availability",
+        "heading": "Who can try it?",
+        "paragraphs": [
+          "OpenAI lists video analysis in ChatGPT Work and Codex for eligible Plus, Pro, Business and Enterprise users. Select GPT-6.3 Astra and attach an MP4 or WebM file up to 512 MB. Availability can differ between Work and Codex and can depend on your app and workspace settings."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "name": "OpenAI’s December 11 ChatGPT release notes",
+        "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+      },
+      {
+        "name": "OpenAI’s guide to analyzing uploaded videos",
+        "url": "https://help.openai.com/en/articles/20001708-analyze-uploaded-videos-with-video-understanding"
+      }
+    ],
+    "faq": [
+      [
+        "Can ChatGPT analyze a video with no audio?",
+        "Yes. Where video analysis is available, Astra can look at what’s visible in a clip with no audio track."
+      ],
+      [
+        "What video formats can I upload for analysis?",
+        "OpenAI lists MP4 and WebM files up to 512 MB for video analysis with GPT-6.3 Astra in Work and Codex."
+      ],
+      [
+        "Can I use Video Understanding in Temporary Chat?",
+        "OpenAI says Video Understanding is unavailable in Temporary Chat and while Lockdown Mode applies."
+      ]
+    ]
   }
 ]
