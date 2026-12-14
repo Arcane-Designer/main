@@ -24,7 +24,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Figtree:wght@400;500;600;700&family=Archivo:wdth,wght@90..112,500..800&display=swap">
-<link rel="stylesheet" href="/css/site.css?v=7">
+<link rel="stylesheet" href="/css/site.css?v=8">
+<script defer src="/js/analytics.js?v=8" data-measurement="G-40C8312NBB"></script>
 <style>
 /* ---------- course hero ---------- */
 .c-hero { margin-top: -84px; padding: calc(84px + clamp(48px, 6vw, 80px)) 0 clamp(70px, 8vw, 110px); overflow: hidden; background:
@@ -210,7 +211,7 @@ li.pick .tick-c, .every .tick-c, .buy-left .tick-c { background: var(--teal-ink)
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://arcanedesigner.com/"}, {"@type": "ListItem", "position": 2, "name": "Courses", "item": "https://arcanedesigner.com/courses/"}, {"@type": "ListItem", "position": 3, "name": "The Complete Bundle", "item": "https://arcanedesigner.com/courses/complete-bundle/"}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Product", "name": "The Complete Arcane Designer Bundle", "description": "All four AI courses plus the Top 100 Prompts for $297, instead of $385 bought one at a time. Learn AI by using it on your marketing, your business, your website and your day.", "url": "https://arcanedesigner.com/courses/complete-bundle/", "brand": {"@id": "https://arcanedesigner.com/#org"}, "offers": {"@type": "Offer", "price": "297", "priceCurrency": "USD", "url": "https://arcanedesigner.com/courses/complete-bundle/"}}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Where should I start?", "acceptedAnswer": {"@type": "Answer", "text": "New to AI? Start with the AI Beginner Kit. Already using it? Go straight to the course that matches what you need this month."}}, {"@type": "Question", "name": "Can I buy it for my team?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. One person can work through every kit, or send us a note and we’ll set it up for a whole team."}}, {"@type": "Question", "name": "Can I upgrade if I already bought one kit?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Send us a note and we’ll sort it out."}}, {"@type": "Question", "name": "Do the courses need paid AI tools?", "acceptedAnswer": {"@type": "Answer", "text": "Most lessons work on free plans. The automation and build lessons say when a paid Claude or ChatGPT plan is needed."}}, {"@type": "Question", "name": "What if it’s not for me?", "acceptedAnswer": {"@type": "Answer", "text": "Ask within 14 days for a full refund. Just tell us what didn’t work."}}]}</script>
-<script src="/js/site.js?v=7"></script>
+<script src="/js/site.js?v=8"></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -310,8 +311,12 @@ li.pick .tick-c, .every .tick-c, .buy-left .tick-c { background: var(--teal-ink)
         <div class="foot-col"><b>Get in touch</b><a href="/contact">Contact</a><a href="https://www.linkedin.com/company/arcane-designer/" target="_blank" rel="noopener">LinkedIn</a></div>
       </div>
     </div>
-    <div class="foot-base"><span>&copy; 2026 Arcane Designer LLC</span><span class="foot-legal"><a href="/refund/">Refund policy</a> &middot; <a href="/terms/">Terms</a> &middot; <a href="/privacy/">Privacy</a></span><span>Spokane, Washington</span></div>
+    <div class="foot-base"><span>&copy; 2026 Arcane Designer LLC</span><span class="foot-legal"><a href="/refund/">Refund policy</a> &middot; <a href="/terms/">Terms</a> &middot; <a href="/privacy/">Privacy</a> <button type="button" id="cookie-settings" aria-controls="analytics-choice" hidden>Cookie settings</button></span><span>Spokane, Washington</span></div>
   </div>
 </footer>
+<aside id="analytics-choice" aria-label="Analytics cookies" hidden>
+  <p>May we use Google Analytics cookies to see which pages people visit? <a href="/privacy/">Privacy policy</a></p>
+  <div><button type="button" data-choice="no">No thanks</button><button type="button" data-choice="yes">Allow analytics</button></div>
+</aside>
 </body>
 </html>

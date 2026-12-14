@@ -24,7 +24,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Figtree:wght@400;500;600;700&family=Archivo:wdth,wght@90..112,500..800&display=swap">
-<link rel="stylesheet" href="/css/site.css?v=7">
+<link rel="stylesheet" href="/css/site.css?v=8">
+<script defer src="/js/analytics.js?v=8" data-measurement="G-40C8312NBB"></script>
 <style>
 .soon { margin-top: -84px; min-height: 100svh; display: grid; align-items: center; padding: calc(84px + 150px) 0 110px; overflow: hidden; background:
   radial-gradient(40% 55% at 90% 15%, rgba(255,107,147,.13), transparent 70%),
@@ -50,7 +51,7 @@
   .soon-acts .btn, .soon-acts .btn-quiet { flex: 1 1 auto; }
 }
 </style>
-<script src="/js/site.js?v=7"></script>
+<script src="/js/site.js?v=8"></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -110,8 +111,12 @@
         <div class="foot-col"><b>Get in touch</b><a href="/contact">Contact</a><a href="https://www.linkedin.com/company/arcane-designer/" target="_blank" rel="noopener">LinkedIn</a></div>
       </div>
     </div>
-    <div class="foot-base"><span>&copy; 2026 Arcane Designer LLC</span><span class="foot-legal"><a href="/refund/">Refund policy</a> &middot; <a href="/terms/">Terms</a> &middot; <a href="/privacy/">Privacy</a></span><span>Spokane, Washington</span></div>
+    <div class="foot-base"><span>&copy; 2026 Arcane Designer LLC</span><span class="foot-legal"><a href="/refund/">Refund policy</a> &middot; <a href="/terms/">Terms</a> &middot; <a href="/privacy/">Privacy</a> <button type="button" id="cookie-settings" aria-controls="analytics-choice" hidden>Cookie settings</button></span><span>Spokane, Washington</span></div>
   </div>
 </footer>
+<aside id="analytics-choice" aria-label="Analytics cookies" hidden>
+  <p>May we use Google Analytics cookies to see which pages people visit? <a href="/privacy/">Privacy policy</a></p>
+  <div><button type="button" data-choice="no">No thanks</button><button type="button" data-choice="yes">Allow analytics</button></div>
+</aside>
 </body>
 </html>

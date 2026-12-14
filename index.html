@@ -24,7 +24,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Figtree:wght@400;500;600;700&family=Archivo:wdth,wght@90..112,500..800&display=swap">
-<link rel="stylesheet" href="/css/site.css?v=7">
+<link rel="stylesheet" href="/css/site.css?v=8">
+<script defer src="/js/analytics.js?v=8" data-measurement="G-40C8312NBB"></script>
 <style>
 /* ---------- hero ---------- */
 .hero { margin-top: -84px; padding: calc(84px + clamp(48px, 6vw, 84px)) 0 clamp(80px, 8vw, 110px); overflow: hidden; background:
@@ -301,7 +302,7 @@
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "@id": "https://arcanedesigner.com/#org", "name": "Arcane Designer", "legalName": "Arcane Designer LLC", "url": "https://arcanedesigner.com/", "logo": "https://arcanedesigner.com/android-chrome-512x512.png", "image": "https://arcanedesigner.com/assets/og.png", "description": "Practical AI courses for business owners, marketers and everyday people.", "founder": [{"@type": "Person", "name": "Nathan", "sameAs": "https://www.linkedin.com/in/nathan-gellatly/"}, {"@type": "Person", "name": "Jordan", "sameAs": "https://www.linkedin.com/in/jordangellatly/"}], "address": {"@type": "PostalAddress", "addressLocality": "Spokane", "addressRegion": "WA", "addressCountry": "US"}, "sameAs": ["https://www.linkedin.com/company/arcane-designer/", "https://www.youtube.com/@AIMonday", "https://open.spotify.com/show/3YuS205Pz6owg1eH1KXLul", "https://podcasts.apple.com/us/podcast/ai-monday-ai-news-tools-and-leaders/id6834921078", "https://www.instagram.com/aimondaypod/"]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "@id": "https://arcanedesigner.com/#site", "name": "Arcane Designer", "url": "https://arcanedesigner.com/", "publisher": {"@id": "https://arcanedesigner.com/#org"}, "inLanguage": "en"}</script>
-<script src="/js/site.js?v=7"></script>
+<script src="/js/site.js?v=8"></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -583,9 +584,13 @@
         <div class="foot-col"><b>Get in touch</b><a href="/contact">Contact</a><a href="https://www.linkedin.com/company/arcane-designer/" target="_blank" rel="noopener">LinkedIn</a></div>
       </div>
     </div>
-    <div class="foot-base"><span>&copy; 2026 Arcane Designer LLC</span><span class="foot-legal"><a href="/refund/">Refund policy</a> &middot; <a href="/terms/">Terms</a> &middot; <a href="/privacy/">Privacy</a></span><span>Spokane, Washington</span></div>
+    <div class="foot-base"><span>&copy; 2026 Arcane Designer LLC</span><span class="foot-legal"><a href="/refund/">Refund policy</a> &middot; <a href="/terms/">Terms</a> &middot; <a href="/privacy/">Privacy</a> <button type="button" id="cookie-settings" aria-controls="analytics-choice" hidden>Cookie settings</button></span><span>Spokane, Washington</span></div>
   </div>
 </footer>
+<aside id="analytics-choice" aria-label="Analytics cookies" hidden>
+  <p>May we use Google Analytics cookies to see which pages people visit? <a href="/privacy/">Privacy policy</a></p>
+  <div><button type="button" data-choice="no">No thanks</button><button type="button" data-choice="yes">Allow analytics</button></div>
+</aside>
 <script>
 (() => {
   const REDUCE = matchMedia('(prefers-reduced-motion: reduce)').matches;

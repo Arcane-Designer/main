@@ -10,7 +10,7 @@ import datetime, html, json, os, re, sys
 
 import products as P   # every product: kits, free guide, bundle
 
-V = '7'
+V = '8'
 BASE = 'https://arcanedesigner.com'
 YEAR = datetime.date.today().year
 LINKEDIN = 'https://www.linkedin.com/company/arcane-designer/'
@@ -154,6 +154,7 @@ def head(title, desc, route, schema=(), noindex=False, og_type='website', og_ima
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="{FONTS}">
 <link rel="stylesheet" href="/css/site.css?v={V}">
+<script defer src="/js/analytics.js?v={V}" data-measurement="G-40C8312NBB"></script>
 {extra}'''
     for sc in schema:
         s += '<script type="application/ld+json">' + json.dumps(sc, ensure_ascii=False) + '</script>\n'
@@ -198,9 +199,13 @@ def footer():
         <div class="foot-col"><b>Get in touch</b><a href="/contact">Contact</a><a href="{LINKEDIN}" target="_blank" rel="noopener">LinkedIn</a></div>
       </div>
     </div>
-    <div class="foot-base"><span>&copy; {YEAR} Arcane Designer LLC</span><span class="foot-legal"><a href="/refund/">Refund policy</a> &middot; <a href="/terms/">Terms</a> &middot; <a href="/privacy/">Privacy</a></span><span>Spokane, Washington</span></div>
+    <div class="foot-base"><span>&copy; {YEAR} Arcane Designer LLC</span><span class="foot-legal"><a href="/refund/">Refund policy</a> &middot; <a href="/terms/">Terms</a> &middot; <a href="/privacy/">Privacy</a> <button type="button" id="cookie-settings" aria-controls="analytics-choice" hidden>Cookie settings</button></span><span>Spokane, Washington</span></div>
   </div>
-</footer>'''
+</footer>
+<aside id="analytics-choice" aria-label="Analytics cookies" hidden>
+  <p>May we use Google Analytics cookies to see which pages people visit? <a href="/privacy/">Privacy policy</a></p>
+  <div><button type="button" data-choice="no">No thanks</button><button type="button" data-choice="yes">Allow analytics</button></div>
+</aside>'''
 
 
 WRITTEN = []   # (route, lastmod or None) for the sitemap

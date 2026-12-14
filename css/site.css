@@ -200,3 +200,22 @@ body.on-dark { background: #14112a; }
   .dd-panel { max-height: calc(100vh - 110px); overflow-y: auto; }
   .nav-dd::before { content: ""; position: absolute; inset: 100% 0 auto; height: 16px; }
 }
+
+/* Optional analytics. The page remains usable without making a choice. */
+#cookie-settings { padding: 0; background: none; border: 0; font: inherit; color: inherit; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; margin-left: 8px; }
+#analytics-choice:not([hidden]) {
+  position: fixed; z-index: 38; bottom: max(14px, env(safe-area-inset-bottom)); left: 50%; transform: translateX(-50%);
+  width: min(760px, calc(100% - 28px)); display: flex; align-items: center; gap: 14px 22px; padding: 16px 20px;
+  border-radius: 20px; border: 1px solid var(--line-2); box-shadow: var(--shadow-lg); background: #fff; color: var(--ink);
+  font: 500 .96rem/1.4 var(--body); max-height: 60vh; overflow: auto;
+}
+#analytics-choice a { color: var(--teal-ink); text-underline-offset: 3px; white-space: nowrap; }
+#analytics-choice div { display: flex; gap: 9px; flex-shrink: 0; }
+#analytics-choice button { font: 700 .95rem/1.2 var(--body); color: var(--ink); border: 1px solid var(--line-2); border-radius: 12px; padding: 10px 15px; min-height: 44px; cursor: pointer; background: var(--soft); }
+#analytics-choice button:hover, #analytics-choice button:focus-visible { background: #d8faf1; border-color: var(--teal-ink); }
+body:has(#analytics-choice:not([hidden])) { padding-bottom: 120px; }
+@media (max-width: 680px) {
+  #analytics-choice:not([hidden]) { flex-direction: column; align-items: stretch; gap: 10px; padding: 14px 16px; }
+  #analytics-choice button { flex: 1 1 auto; padding-inline: 7px; }
+  body:has(#analytics-choice:not([hidden])) { padding-bottom: 190px; }
+}
