@@ -210,7 +210,7 @@ page('/courses/', 'AI Courses | Arcane Designer',
 
 afm = src('ai-for-marketing').replace('href="/coming-soon/"', 'href="' + (f'{GUMROAD}/l/ai-for-marketing' if GUMROAD else '/coming-soon/') + '"')
 page('/courses/ai-for-marketing/', 'AI for Marketing Course | Arcane Designer',
-     'Use AI to write posts, emails and ads in your own voice, then put the routine work on a schedule. Six practical lessons at three levels: Ask, Automate and Build.',
+     'Use AI to write posts, emails and ads in your own voice, then put the routine work on a schedule. 35 lessons in four levels: Brand Brain, Ask, Automate and Build.',
      afm, cur='/courses/', schema=[crumbs(('Courses', '/courses/'), ('AI for Marketing', '/courses/ai-for-marketing/')),
      {'@context': 'https://schema.org', '@type': 'Course', 'name': 'AI for Marketing',
       'description': 'Use AI to write posts, emails and ads in your own voice, then put the routine work on a schedule.',

@@ -124,6 +124,9 @@ li.pick .tick-c, .every .tick-c, .buy-left .tick-c { background: var(--teal-ink)
   .syllabus ol { padding-left: 30px; }
   .faq .ans p { padding-right: 0; }
 }
+.lv-grid.four { grid-template-columns: repeat(4, 1fr); gap: 18px; }
+@media (max-width: 1100px) { .lv-grid.four { grid-template-columns: repeat(2, 1fr); max-width: none; } }
+@media (max-width: 640px) { .lv-grid.four { grid-template-columns: 1fr; } }
 </style>
 <main>
 
@@ -132,17 +135,17 @@ li.pick .tick-c, .every .tick-c, .buy-left .tick-c { background: var(--teal-ink)
   <div class="wrap c-hero-grid">
     <div class="c-copy">
       <h1>AI for Marketing</h1>
-      <p class="lead">Learn to write your posts, emails and ads with AI, set the work you repeat to run on a schedule, and build a small tool that does it in your brand. Take the lessons in whatever order suits you.</p>
+      <p class="lead">Teach AI your brand, write a month of posts, emails and ads in one sitting, put the repeat work on a schedule, and build your own content engine. No coding needed. Levels 0 and 1 work on free AI accounts.</p>
       <div class="c-buy">
         <span class="c-price">$97</span>
         <a class="btn" href="/coming-soon/">Buy the course <svg><use href="#arrow"/></svg></a>
         <a class="btn-quiet" href="#inside">See what&rsquo;s inside</a>
       </div>
       <ul class="facts">
-        <li><svg viewBox="0 0 24 24"><path d="M4 6h10M4 12h16M4 18h12"/></svg>6 lessons</li>
-        <li><svg viewBox="0 0 24 24"><path d="M7 7h10v10H7z"/><path d="M4 4l3 3M20 4l-3 3M4 20l3-3M20 20l-3-3"/></svg>Any order</li>
+        <li><svg viewBox="0 0 24 24"><path d="M4 6h10M4 12h16M4 18h12"/></svg>35 lessons</li>
+        <li><svg viewBox="0 0 24 24"><path d="M7 7h10v10H7z"/><path d="M4 4l3 3M20 4l-3 3M4 20l3-3M20 20l-3-3"/></svg>4 levels</li>
         <li><svg viewBox="0 0 24 24"><path d="M12 3l7 4v6c0 4-3 7-7 8-4-1-7-4-7-8V7z"/><path d="M9 12l2 2 4-4"/></svg>Certificate</li>
-        <li><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M8 12h8M12 8v8"/></svg>Works with free AI tools</li>
+        <li><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M8 12h8M12 8v8"/></svg>Starts on free AI tools</li>
       </ul>
     </div>
 
@@ -169,31 +172,37 @@ li.pick .tick-c, .every .tick-c, .buy-left .tick-c { background: var(--teal-ink)
   </div>
 </section>
 
-<!-- the three levels -->
+<!-- the four levels -->
 <section class="sec levels-sec">
   <div class="wrap">
     <div class="sec-head" data-r>
       <h2>What you&rsquo;ll be able to do</h2>
-      <p class="lead">The course moves in three levels. Each one builds on the last, but you can jump to any lesson whenever you need it.</p>
+      <p class="lead">The course moves in four levels. Each one builds on the last, from your first prompt to a content system that keeps working when you stop typing.</p>
     </div>
-    <div class="lv-grid">
+    <div class="lv-grid four">
       <article class="lv" data-r style="--d:0s">
-        <span class="lv-n" style="--hx:url(/assets/hex-teal.webp)">1</span>
+        <span class="lv-n" style="--hx:url(/assets/hex-teal.webp)">0</span>
+        <h3>Brand Brain</h3>
+        <p>Teach AI who you are, once.</p>
+        <ul><li>Let AI interview you about your business</li><li>Capture your voice from real examples</li><li>One document that makes every answer sound like you</li></ul>
+      </article>
+      <article class="lv" data-r style="--d:.08s">
+        <span class="lv-n" style="--hx:url(/assets/hex-blue.webp)">1</span>
         <h3>Ask</h3>
-        <p>Get drafts that sound like your business on the first try.</p>
-        <ul><li>Teach AI your brand voice</li><li>Write a month of posts in one sitting</li><li>Come up with subject lines and ads worth testing</li></ul>
+        <p>Content in minutes instead of hours.</p>
+        <ul><li>A week of posts from one idea</li><li>Welcome emails, newsletters and promos</li><li>Ads to test and pages that sell</li></ul>
       </article>
-      <article class="lv" data-r style="--d:.1s">
-        <span class="lv-n" style="--hx:url(/assets/hex-blue.webp)">2</span>
+      <article class="lv" data-r style="--d:.16s">
+        <span class="lv-n" style="--hx:url(/assets/hex-pink.webp)">2</span>
         <h3>Automate</h3>
-        <p>Stop doing the same marketing chores by hand every week.</p>
-        <ul><li>Turn your best prompts into routines</li><li>Schedule content so it goes out on time</li><li>Keep a steady posting rhythm with less effort</li></ul>
+        <p>Fresh drafts show up on a schedule.</p>
+        <ul><li>Claude scheduled tasks, step by step</li><li>A Monday content batch that runs itself</li><li>Needs a paid Claude plan</li></ul>
       </article>
-      <article class="lv" data-r style="--d:.2s">
-        <span class="lv-n" style="--hx:url(/assets/hex-pink.webp)">3</span>
+      <article class="lv" data-r style="--d:.24s">
+        <span class="lv-n" style="--hx:url(/assets/hex-teal.webp)">3</span>
         <h3>Build</h3>
-        <p>Make a simple helper that handles one job for you.</p>
-        <ul><li>Build a posting helper that knows your brand</li><li>Set it up step by step with us</li><li>No coding background needed</li></ul>
+        <p>Your own content engine.</p>
+        <ul><li>Build it with Codex, one step at a time</li><li>It spots what&rsquo;s worth posting and drafts it</li><li>Needs a paid ChatGPT plan. No coding background needed</li></ul>
       </article>
     </div>
   </div>
@@ -204,7 +213,7 @@ li.pick .tick-c, .every .tick-c, .buy-left .tick-c { background: var(--teal-ink)
   <div class="wrap inside-grid">
     <div class="inside-copy" data-r>
       <h2>What&rsquo;s inside</h2>
-      <p class="lead">Six lessons, a little under two hours in all. Start with whatever you need this week and come back to the rest later.</p>
+      <p class="lead">35 short lessons across four levels, with worked examples from Sunny Paws, a (fictional) Spokane dog groomer, so you see what good looks like before you try it. Here are the main ones.</p>
       <div class="every">
         <b>Every lesson comes with</b>
         <ul>
@@ -216,21 +225,20 @@ li.pick .tick-c, .every .tick-c, .buy-left .tick-c { background: var(--teal-ink)
     </div>
     <div class="syllabus" data-r="right">
       <div class="syl-group">
-        <div class="syl-head"><span class="syl-n" style="background:linear-gradient(180deg,#6ff8d3,#08cf99)">1</span><b>Ask</b></div>
-        <ol>
-          <li><span>Teach AI your brand</span><small>12 min</small></li>
-          <li><span>A month of posts in one sitting</span><small>18 min</small></li>
-          <li><span>Emails people open</span><small>14 min</small></li>
-          <li><span>Ads and landing pages</span><small>15 min</small></li>
-        </ol>
+        <div class="syl-head"><span class="syl-n" style="background:linear-gradient(180deg,#6ff8d3,#08cf99)">0</span><b>Brand Brain</b></div>
+        <ol start="1"><li><span>Let AI interview you</span><small>20 min</small></li><li><span>Capture your voice</span><small>10 min</small></li><li><span>Build your Brand Brain</span><small>15 min</small></li><li><span>Test it and make it smarter</span><small>10 min</small></li></ol>
       </div>
       <div class="syl-group">
-        <div class="syl-head"><span class="syl-n" style="background:linear-gradient(180deg,#78cdf2,#2385b4)">2</span><b>Automate</b></div>
-        <ol start="5"><li><span>Put it on a schedule</span><small>20 min</small></li></ol>
+        <div class="syl-head"><span class="syl-n" style="background:linear-gradient(180deg,#78cdf2,#2385b4)">1</span><b>Ask</b></div>
+        <ol start="5"><li><span>A whole week of posts from one idea</span><small>15 min</small></li><li><span>Video scripts, images and replies</span><small>15 min</small></li><li><span>Welcome series, newsletters and promos</span><small>20 min</small></li><li><span>Ad variations and your first test</span><small>20 min</small></li><li><span>Pages, products and FAQs</span><small>15 min</small></li></ol>
       </div>
       <div class="syl-group">
-        <div class="syl-head"><span class="syl-n" style="background:linear-gradient(180deg,#ffb3c8,#f0547f)">3</span><b>Build</b></div>
-        <ol start="6"><li><span>Build your own posting helper</span><small>25 min</small></li></ol>
+        <div class="syl-head"><span class="syl-n" style="background:linear-gradient(180deg,#ffb3c8,#f0547f)">2</span><b>Automate</b></div>
+        <ol start="10"><li><span>What scheduled tasks are</span><small>8 min</small></li><li><span>The task recipe</span><small>15 min</small></li><li><span>The Monday Content Batch</span><small>15 min</small></li><li><span>Four more machines</span><small>20 min</small></li></ol>
+      </div>
+      <div class="syl-group">
+        <div class="syl-head"><span class="syl-n" style="background:linear-gradient(180deg,#6ff8d3,#08cf99)">3</span><b>Build</b></div>
+        <ol start="14"><li><span>Meet Codex</span><small>8 min</small></li><li><span>Set up Codex and your project</span><small>20 min</small></li><li><span>Build your content engine</span><small>85 min</small></li></ol>
       </div>
     </div>
   </div>
@@ -244,7 +252,7 @@ li.pick .tick-c, .every .tick-c, .buy-left .tick-c { background: var(--teal-ink)
       <div class="buy-left">
         <h2>Get AI for Marketing</h2>
         <ul>
-          <li><span class="tick-c"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7"/></svg></span>All six lessons at every level</li>
+          <li><span class="tick-c"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7"/></svg></span>All 35 lessons at every level</li>
           <li><span class="tick-c"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7"/></svg></span>Prompts to copy for every task</li>
           <li><span class="tick-c"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7"/></svg></span>A certificate when you finish</li>
           <li><span class="tick-c"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7"/></svg></span>Updates when the tools change</li>
@@ -253,7 +261,7 @@ li.pick .tick-c, .every .tick-c, .buy-left .tick-c { background: var(--teal-ink)
       <div class="buy-right">
         <span class="big-price">$97</span>
         <a class="btn" href="/coming-soon/">Buy the course <svg><use href="#arrow"/></svg></a>
-        <small>All you need is a computer and a free ChatGPT or Claude account.</small>
+        <small>Levels 0 and 1 work on free Claude and ChatGPT accounts. Level 2 needs a paid Claude plan and Level 3 a paid ChatGPT plan. The course tells you when to upgrade.</small>
       </div>
     </div>
   </div>
@@ -264,8 +272,8 @@ li.pick .tick-c, .every .tick-c, .buy-left .tick-c { background: var(--teal-ink)
   <div class="wrap narrow">
     <h2 data-r>Questions about the course</h2>
     <div class="faq" data-r>
-      <details open><summary>Do I have to take the lessons in order?<span class="pm"></span></summary><div class="ans"><p>No. Jump straight to the lesson you need. Check things off as you finish them and come back to the rest whenever you like.</p></div></details>
-      <details><summary>Do I need to pay for AI tools?<span class="pm"></span></summary><div class="ans"><p>Not to start. The free versions of ChatGPT, Claude and Gemini are enough for every lesson. Most people only upgrade once they&rsquo;re using a tool every day.</p></div></details>
+      <details open><summary>Do I have to take the lessons in order?<span class="pm"></span></summary><div class="ans"><p>We recommend doing Level 0 first, because the Brand Brain makes every later answer sound like you. After that, jump to the lesson you need and come back to the rest whenever you like.</p></div></details><details><summary>Do I need to know how to code?<span class="pm"></span></summary><div class="ans"><p>No. Level 3 is written for people who have never coded, and walks you through every step.</p></div></details>
+      <details><summary>Do I need to pay for AI tools?<span class="pm"></span></summary><div class="ans"><p>Not to start. Levels 0 and 1 work on free Claude and ChatGPT accounts. Level 2 needs a paid Claude plan for scheduled tasks, and Level 3 needs a paid ChatGPT plan for the Codex app. The course tells you when to upgrade, so you only pay once you&rsquo;ve seen it working.</p></div></details>
       <details><summary>How does the certificate work?<span class="pm"></span></summary><div class="ans"><p>Finish every lesson and you get a certificate of completion. There&rsquo;s no test. You earn it by doing the work.</p></div></details>
       <details><summary>Can I buy it for my team?<span class="pm"></span></summary><div class="ans"><p>Yes. A lot of business owners buy it for the person who handles their marketing. If you want it for a whole team, send us a note and we&rsquo;ll set it up.</p></div></details>
     </div>

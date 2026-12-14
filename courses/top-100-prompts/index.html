@@ -147,6 +147,9 @@ li.pick .tick-c, .every .tick-c, .buy-left .tick-c { background: var(--teal-ink)
   .syllabus ol { padding-left: 30px; }
   .faq .ans p { padding-right: 0; }
 }
+.lv-grid.four { grid-template-columns: repeat(4, 1fr); gap: 18px; }
+@media (max-width: 1100px) { .lv-grid.four { grid-template-columns: repeat(2, 1fr); max-width: none; } }
+@media (max-width: 640px) { .lv-grid.four { grid-template-columns: 1fr; } }
 
 /* kit hero art: stats card, prompt card and Arc on the soft panel */
 .made.k-made { min-height: 460px; }
