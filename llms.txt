@@ -31,6 +31,7 @@ Arcane Designer LLC is run by Nathan and Jordan, a Spokane marketing team who us
 
 ## Blog
 
+- [ChatGPT Work can review uploaded videos](https://arcanedesigner.com/blog/chatgpt-work-video-understanding/) (2026-12-14): With GPT-6.3 Astra, you can ask what’s visible or audible in a clip. That’s useful for checking whether a narrated demo shows what the viewer is being told.
 - [Canva’s Cora can draft a whole campaign](https://arcanedesigner.com/blog/canva-cora-campaign-drafts/) (2026-12-11): Give Canva’s new assistant one brief and ask for a flyer, an email and a social post. It can build all three as editable pages in one design.
 - [Gemini can edit one object at a time](https://arcanedesigner.com/blog/gemini-nano-banana-3-image-editing/) (2026-12-09): Google’s Nano Banana 3 adds a way to select individual objects in Gemini’s image editor. You can also turn part of a photo into a transparent PNG.
 - [Cursor’s Slack agent can take team feedback](https://arcanedesigner.com/blog/cursor-slack-team-agents/) (2026-12-07): Teammates on the same Cursor team can now give an agent feedback while it works. In Slack, the app you used to tag as @Cursor is now @Build.

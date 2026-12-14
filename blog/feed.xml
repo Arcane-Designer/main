@@ -6,7 +6,15 @@
   <atom:link href="https://arcanedesigner.com/blog/feed.xml" rel="self" type="application/rss+xml"/>
   <description>What changed in the AI tools you use, from new features to new models. Short, plain reads so you know what’s worth trying.</description>
   <language>en-us</language>
-  <lastBuildDate>Fri, 11 Dec 2026 12:00:00 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 14 Dec 2026 12:00:00 +0000</lastBuildDate>
+  <item>
+    <title>ChatGPT Work can review uploaded videos</title>
+    <link>https://arcanedesigner.com/blog/chatgpt-work-video-understanding/</link>
+    <guid isPermaLink="true">https://arcanedesigner.com/blog/chatgpt-work-video-understanding/</guid>
+    <pubDate>Mon, 14 Dec 2026 12:00:00 +0000</pubDate>
+    <category>New feature</category>
+    <description>With GPT-6.3 Astra, you can ask what’s visible or audible in a clip. That’s useful for checking whether a narrated demo shows what the viewer is being told.</description>
+  </item>
   <item>
     <title>Canva’s Cora can draft a whole campaign</title>
     <link>https://arcanedesigner.com/blog/canva-cora-campaign-drafts/</link>
