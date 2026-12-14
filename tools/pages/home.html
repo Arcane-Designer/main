@@ -260,7 +260,9 @@
   .f-copied b { font-size: .86rem; }
   .f-sched { right: 12px; bottom: -30px; }
   .cert { position: relative; right: auto; bottom: auto; margin: 18px auto 0; width: auto; }
+  .how-grid { grid-template-columns: minmax(0, 1fr); }
   .course-wrap { padding-bottom: 0; }
+  .cert b { white-space: normal; }
   .course { padding: 20px 18px 16px; }
   .mods .len { display: none; }
   .ctas { width: 100%; }
@@ -280,7 +282,7 @@
       <p class="lead">Arcane Designer makes practical AI courses for business owners, marketers and anyone who wants help getting started. Every lesson walks you through a real task with tools like ChatGPT and Claude, so you finish each one with something you can use.</p>
       <div class="ctas">
         <a class="btn" href="/courses/ai-for-marketing/">Start learning <svg><use href="#arrow"/></svg></a>
-        <a class="btn-quiet" href="#how">How it works</a>
+        <a class="btn-quiet" href="/free-guide/">Try the free 7-day guide</a>
       </div>
     </div>
 
@@ -292,8 +294,8 @@
       <div class="float f-copied" aria-hidden="true"><span class="ic"><svg viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="12" rx="2.5"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg></span><span><b>Write 5 subject lines for our spring sale</b><small>Prompt copied</small></span></div>
 
       <div class="float f-progress" aria-hidden="true">
-        <div class="top"><b>AI for Marketing</b><span id="hp-count">3 of 9</span></div>
-        <div class="bar"><i id="hp-bar" style="--w:33%"></i></div>
+        <div class="top"><b>AI for Marketing</b><span id="hp-count">12 of 35</span></div>
+        <div class="bar"><i id="hp-bar" style="--w:34%"></i></div>
         <ul>
           <li class="done"><span class="tick"><svg><use href="#check"/></svg></span><span class="t-text">Teach AI your brand</span></li>
           <li class="hp-step"><span class="tick"><svg><use href="#check"/></svg></span><span class="t-text">A week of posts in one go</span></li>
@@ -361,7 +363,7 @@
       <div class="course" id="course">
         <div class="course-top">
           <div class="ring"><svg viewBox="0 0 62 62"><defs><linearGradient id="ringGrad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#08d8a0"/><stop offset="1" stop-color="#238dbb"/></linearGradient></defs><circle class="bg" cx="31" cy="31" r="26"/><circle class="fg" cx="31" cy="31" r="26"/></svg><b id="ring-pct">0%</b></div>
-          <div><h3>AI for Marketing</h3><p id="course-sub">6 lessons &middot; take them in any order</p></div>
+          <div><h3>AI for Marketing</h3><p id="course-sub">6 examples from 35 lessons</p></div>
         </div>
         <ul class="mods">
           <li data-o="2"><span class="tick"><svg><use href="#check"/></svg></span><span class="t-text">Teach AI your brand<small>Your voice, your customer, your rules</small></span><span class="len"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>12 min</span></li>
@@ -393,7 +395,7 @@
         <li data-v="22000" class="c1"><div class="row"><span class="what">Ivy League executive AI program</span><span class="amt">$0</span></div><div class="track"><div class="fill"></div></div></li>
         <li data-v="5000" class="c2"><div class="row"><span class="what">University AI marketing certificate</span><span class="amt">$0</span></div><div class="track"><div class="fill" style="--d:.15s"></div></div></li>
         <li data-v="500" class="c3"><div class="row"><span class="what">Professional marketing qualification</span><span class="amt">$0</span></div><div class="track"><div class="fill" style="--d:.3s"></div></div></li>
-        <li data-v="97" class="ours"><div class="row"><span class="what">An Arcane Designer course <span class="pill">Best value</span></span><span class="amt-wrap"><span class="ok"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7"/></svg></span><span class="amt">$0</span></span></div><div class="track"><div class="fill" style="--d:.45s"></div></div><p class="save-line">About 1/50th the cost of a university certificate</p></li>
+        <li data-v="97" class="ours"><div class="row"><span class="what">AI for Marketing <span class="pill">Best value</span></span><span class="amt-wrap"><span class="ok"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7"/></svg></span><span class="amt">$0</span></span></div><div class="track"><div class="fill" style="--d:.45s"></div></div><p class="save-line">About 1/50th the cost of a university certificate</p></li>
       </ul>
       <p class="bars-note">Typical published prices. University certificates often run $2,000 to $5,000.</p>
     </div>
@@ -413,8 +415,8 @@
     </div>
     <div>
       <div class="sec-head" data-r>
-        <h2>Every course takes you from asking to building.</h2>
-        <p class="lead">We start with getting good answers out of AI, then show you how to put the work you repeat on a schedule. By the end you&rsquo;ve built a small tool of your own, even if you&rsquo;ve never written code.</p>
+        <h2>From your first prompt to a tool of your own.</h2>
+        <p class="lead">In AI for Marketing, you start by teaching AI your brand. Then you put it to work writing posts, scheduling repeat tasks and building a tool of your own.</p>
       </div>
       <ol class="levels" id="levels">
         <li data-r style="--d:.05s"><span class="n">1</span><div><b>Ask</b><p>Get useful results with prompts written for your kind of work.</p></div></li>
@@ -453,7 +455,7 @@
         </figure>
         <figure class="quote" id="q3" role="tabpanel" aria-labelledby="t3">
           <div class="stars" aria-label="Five stars"><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg></div>
-          <blockquote>&ldquo;There is no better option if you want support in growing your business. The in-person expertise has really moved the needle for us.&rdquo;</blockquote>
+          <blockquote>&ldquo;There is no better option if you want support in growing your business.&rdquo;</blockquote>
           <figcaption class="by"><span class="av" style="background:#c4305a">J</span><b>Joe G.</b></figcaption>
         </figure>
         <figure class="quote short" id="q4" role="tabpanel" aria-labelledby="t4">
@@ -498,7 +500,7 @@
       <div class="launch">
         <h2>Where to next?</h2>
         <div class="cards">
-          <a class="lcard go" href="/courses/" style="--d:.1s"><b>See courses <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></b><span>Practical lessons from $97.</span></a>
+          <a class="lcard go" href="/courses/" style="--d:.1s"><b>See courses <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></b><span>Practical lessons from $47.</span></a>
           <a class="lcard" href="#how" style="--d:.25s"><b>How it works <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></b><span>Take lessons in any order.</span></a>
           <a class="lcard" href="#reviews" style="--d:.4s"><b>Reviews <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></b><span>What people say.</span></a>
           <a class="lcard" href="/contact" style="--d:.55s"><b>Get in touch <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></b><span>Questions? Send us a note.</span></a>
@@ -529,8 +531,8 @@
     await wait(1850);
     for (const [i, li] of $$('.hp-step').entries()) {
       li.classList.add('done');
-      $('#hp-bar').style.setProperty('--w', ['44%', '56%'][i]);
-      $('#hp-count').textContent = (4 + i) + ' of 9';
+      $('#hp-bar').style.setProperty('--w', ['37%', '40%'][i]);
+      $('#hp-count').textContent = (13 + i) + ' of 35';
       await wait(550);
     }
   })();
@@ -549,7 +551,7 @@
       pct.textContent = Math.round(n / items.length * 100) + '%';
       await wait(li.classList.contains('jumpable') ? 900 : 620);
     }
-    sub.textContent = 'All 6 lessons done';
+    sub.textContent = 'Course completion preview';
     await wait(300);
     cert.classList.add('show');
   });

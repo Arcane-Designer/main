@@ -85,3 +85,5 @@ main:has(> .blog-post) { padding-top: 22px; }
 /* question dropdowns close smoothly; the arrow and box return to the closed look right away */
 .blog-faq .faq details.closing[open] { background: transparent; border-color: var(--article-line); }
 .blog-faq .faq details.closing[open] summary::after { transform: rotate(45deg); margin-top: -7px; }
+
+.blog-meta { display: flex; flex-wrap: wrap; gap: 6px 18px; }

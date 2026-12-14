@@ -1,0 +1,64 @@
+# Arcane Designer
+
+> Practical AI courses for business owners, marketers and everyday people. Based in Spokane, Washington. AI for Marketing includes 35 lessons across four levels: Brand Brain, Ask, Automate and Build.
+
+Arcane Designer LLC is run by Nathan and Jordan, a Spokane marketing team who use AI across email, social, content and websites. They also host the AI Monday podcast about AI news, tools and leaders.
+
+## Courses
+
+- [AI for Marketing](https://arcanedesigner.com/courses/ai-for-marketing/): Posts, emails and ads with AI.
+- [AI Beginner Kit](https://arcanedesigner.com/courses/ai-beginner/): Seven AI tools in plain English.
+- [Start a Business with AI](https://arcanedesigner.com/courses/start-a-business/): Test, name, price and launch.
+- [Build Your Website with AI](https://arcanedesigner.com/courses/build-your-website/): Plan, write, build, get found.
+- [Top 100 Prompts](https://arcanedesigner.com/courses/top-100-prompts/): The toolbox for new businesses.
+- [The Complete Bundle](https://arcanedesigner.com/courses/complete-bundle/): Every course, $88 off.
+- [Free 7-day guide](https://arcanedesigner.com/free-guide/): A free 7-day guide to start using AI for real: one small task a day, about 15 minutes each, with a ready-to-copy prompt for every day.
+- [All courses](https://arcanedesigner.com/courses/): what each course covers and who it is for.
+
+## Questions, answered
+
+- [How do I start using AI?](https://arcanedesigner.com/questions/#how-do-i-start-using-ai): Pick one free tool, like ChatGPT or Claude, and use it for something you actually need this week. Ask it to draft an email, plan a meal or explain a bill. Real tasks teach you faster than tutorials, which is why every lesson in our courses is built around one.
+- [What is a prompt?](https://arcanedesigner.com/questions/#what-is-a-prompt): A prompt is just what you type to the AI. Good prompts give context: who you are, what you want, who it’s for and what a good answer looks like. Think of it like briefing a smart new coworker on their first day.
+- [How long does it take to learn AI?](https://arcanedesigner.com/questions/#how-long-does-it-take-to-learn-ai): You can do something useful in your first hour. Getting comfortable takes a couple of weeks of everyday use. Building automations takes longer, but it’s closer to a weekend project than a semester.
+- [Do I need to pay for AI tools?](https://arcanedesigner.com/questions/#do-i-need-to-pay-for-ai-tools): Not to start. ChatGPT, Claude, Gemini, Grok, Copilot and Perplexity all have free versions. Paid plans add more use and better models, and most people only upgrade once they’re using a tool every day.
+- [What’s the difference between ChatGPT, Claude, Gemini, Grok, Copilot, Perplexity and Muse?](https://arcanedesigner.com/questions/#whats-the-difference-between-chatgpt-claude-gemini-grok): They overlap a lot. ChatGPT is the all-rounder most people try first. Claude is great for writing and long documents. Gemini fits right into Google’s apps. Grok is built into X and is quick on current events. Copilot lives inside Microsoft Word, Excel and Outlook. Perplexity is built for research, with sources linked in its answers. Muse is Meta’s agent that can carry out tasks for you, like booking and buying.
+- [What’s the best AI for a small business?](https://arcanedesigner.com/questions/#whats-the-best-ai-for-a-small-business): The one your team will actually use every day. If you live in Google Workspace, try Gemini. If you live in Microsoft 365, try Copilot. For marketing writing, ChatGPT and Claude are both strong. Most small businesses end up using two.
+- [Is it safe to put business information into AI?](https://arcanedesigner.com/questions/#is-it-safe-to-put-business-information-into-ai): Treat it like email. Don’t paste passwords, card numbers or private customer data. Check each tool’s settings for whether your chats are used for training, and use business plans when you’re handling sensitive work.
+- [Can AI write my social media posts?](https://arcanedesigner.com/questions/#can-ai-write-my-social-media-posts): Yes, and it does a good job once it knows your brand. Give it examples of posts you like, describe your customer and tell it your voice. Then have it draft a week at a time and edit before you post.
+- [How do I get AI to sound like my brand?](https://arcanedesigner.com/questions/#how-do-i-get-ai-to-sound-like-my-brand): Write a short brand guide: who you serve, how you talk, words you use and words you never use. Paste a few of your best posts. Save that as a reusable instruction, and every draft starts closer to your voice.
+- [What does automating marketing with AI mean?](https://arcanedesigner.com/questions/#what-does-automating-marketing-with-ai-mean): It means the AI makes content on a schedule without you typing a prompt each time. For example, a recurring task that drafts next week’s posts every Friday. Our AI for Marketing course walks you through setting one up.
+- [Will AI replace marketers?](https://arcanedesigner.com/questions/#will-ai-replace-marketers): It’s changing the job. Marketers who use AI get through more work and spend more time on ideas and strategy. That’s why business owners are buying AI training for their marketing people now.
+- [Is an AI course or certificate worth it?](https://arcanedesigner.com/questions/#is-an-ai-course-or-certificate-worth-it): It depends on your goal. University certificates in AI marketing often cost $2,000 to $5,000 and take months. If you want to use AI in your work, hands-on practice gets you there faster and for far less. That’s the idea behind our courses.
+- [Can a beginner build an app or tool with AI?](https://arcanedesigner.com/questions/#can-a-beginner-build-an-app-or-tool-with-ai): Yes. Tools like Codex write the code from plain-English instructions. You won’t become a programmer overnight, but you can build a small, useful tool, like one that drafts and schedules your posts.
+- [What’s inside a course?](https://arcanedesigner.com/questions/#whats-inside-a-course): Step-by-step lessons, each built around one real task, with prompts you can copy and something to try on your own work. Take them in whatever order you like.
+- [Do the courses get updated?](https://arcanedesigner.com/questions/#do-the-courses-get-updated): Yes. AI tools change fast, so we update the lessons as they do.
+- [Do I get a certificate?](https://arcanedesigner.com/questions/#do-i-get-a-certificate): Yes. Finish every lesson in a course and you get a certificate of completion. There’s no test.
+- [Can I buy a course for my team?](https://arcanedesigner.com/questions/#can-i-buy-a-course-for-my-team): Yes. A lot of business owners buy AI for Marketing for the person who handles their marketing. If you want it for a whole team, send us a note and we’ll set it up.
+
+## Blog
+
+- [ChatGPT Work can review uploaded videos](https://arcanedesigner.com/blog/chatgpt-work-video-understanding/) (2026-12-14): With GPT-6.3 Astra, you can ask what’s visible or audible in a clip. That’s useful for checking whether a narrated demo shows what the viewer is being told.
+- [Canva’s Cora can draft a whole campaign](https://arcanedesigner.com/blog/canva-cora-campaign-drafts/) (2026-12-11): Give Canva’s new assistant one brief and ask for a flyer, an email and a social post. It can build all three as editable pages in one design.
+- [Gemini can edit one object at a time](https://arcanedesigner.com/blog/gemini-nano-banana-3-image-editing/) (2026-12-09): Google’s Nano Banana 3 adds a way to select individual objects in Gemini’s image editor. You can also turn part of a photo into a transparent PNG.
+- [Cursor’s Slack agent can take team feedback](https://arcanedesigner.com/blog/cursor-slack-team-agents/) (2026-12-07): Teammates on the same Cursor team can now give an agent feedback while it works. In Slack, the app you used to tag as @Cursor is now @Build.
+- [Canva Craft can design around your photos](https://arcanedesigner.com/blog/canva-craft-image-references/) (2026-12-04): Give Craft a product photo, a color swatch or a sketch in Dream Lab. It can use those references to lay out a design you can then edit in Canva.
+- [ChatGPT Plus is getting dots](https://arcanedesigner.com/blog/chatgpt-dots-plus/) (2026-12-02): OpenAI is rolling out assistants that can keep working between chats. A dot can watch for changes, pull together updates and bring work back for your review.
+- [Luminar Neo makes it easier to edit part of a photo](https://arcanedesigner.com/blog/luminar-neo-ai-masking/) (2026-11-30): Mask AI can pick out a subject or background, so you can brighten just the product in a photo.
+- [DeepL Voice speeds up live translation](https://arcanedesigner.com/blog/deepl-voice-aure-v2/) (2026-11-27): A new model cuts the delay in DeepL’s tests. Guest access depends on the host’s plan.
+- [Claude can turn artifacts into desktop apps](https://arcanedesigner.com/blog/claude-artifacts-desktop-apps/) (2026-11-25): A calculator or timer you build in Claude can now open in its own window on a Mac or Windows PC. Here’s when it’s worth installing one.
+- [ChatGPT Space is coming to Plus](https://arcanedesigner.com/blog/chatgpt-space-plus/) (2026-11-23): The new workspace gives project briefs, meeting notes and drafts a home outside the chat. Check who can open a page before you move your team’s work there.
+- [Canva now lets you turn off its generative AI tools](https://arcanedesigner.com/blog/canva-generative-ai-controls/) (2026-11-20): Two new settings give you separate control over the tools you use and what turns up when you search the library.
+
+## Company
+
+- [About](https://arcanedesigner.com/about/): who we are and why we teach AI this way.
+- [Contact](https://arcanedesigner.com/contact): questions about a course or training for a team.
+- [Blog feed](https://arcanedesigner.com/blog/feed.xml)
+
+## Optional
+
+- [AI Monday on YouTube](https://www.youtube.com/@AIMonday)
+- [AI Monday on Spotify](https://open.spotify.com/show/3YuS205Pz6owg1eH1KXLul)
+- [AI Monday on Apple Podcasts](https://podcasts.apple.com/us/podcast/ai-monday-ai-news-tools-and-leaders/id6834921078)
+- [AI Monday on Instagram](https://www.instagram.com/aimondaypod/)
+- [LinkedIn](https://www.linkedin.com/company/arcane-designer/)

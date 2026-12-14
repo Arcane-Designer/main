@@ -697,5 +697,121 @@
         "OpenAI says Video Understanding is unavailable in Temporary Chat and while Lockdown Mode applies."
       ]
     ]
+  },
+  {
+    "slug": "do-you-need-a-degree-for-ai-marketing",
+    "date": "2026-12-29",
+    "draft": true,
+    "layout": "brief",
+    "category": "Guide",
+    "title": "Do you need a degree to use AI in marketing?",
+    "summary": "No. Employers and clients care whether you can do the work with AI, and you can learn that by using it on real tasks, starting tonight.",
+    "lead": "No. You don’t need a degree or a certificate to use AI in marketing. What counts is whether you can take a real task, like a week of posts or a launch email, and get it done faster and better with AI. You learn that by doing it, and most people can do something useful in their first hour.",
+    "sections": [
+      {
+        "id": "what-employers-look-for",
+        "heading": "What do employers and clients actually look for?",
+        "paragraphs": [
+          "Proof. A hiring manager or a business owner wants to see that you can brief an AI tool well, spot a weak draft, fix it and ship the result. A portfolio of real work shows that better than a transcript does.",
+          "Bring three things: a few pieces you made with AI and then edited, the prompts you used, and one routine you put on a schedule. That last one tells people you can save them time every week, not just once."
+        ]
+      },
+      {
+        "id": "school-vs-practice",
+        "heading": "Is a university AI certificate worth it?",
+        "paragraphs": [
+          "It can be, if you want the credential itself or your employer pays. University certificates in AI marketing often cost $2,000 to $5,000 and take months. A lot of that time goes to theory you won’t use on Monday morning.",
+          "If your goal is to use AI in the work you already do, hands-on practice gets you there faster and for far less. AI tools also change every few weeks, so a course that’s updated as they change beats a syllabus set a year ago."
+        ]
+      },
+      {
+        "id": "learn-it-by-using-it",
+        "heading": "How do you learn AI marketing without school?",
+        "paragraphs": [
+          "Work in three levels. First, Ask: use ChatGPT or Claude on one real task a day, like a caption, an email or a product description, and edit what comes back. Second, Automate: turn the task you repeat every week into a scheduled job that drafts it for you. Third, Build: make a small tool of your own, like a page that writes posts in your brand voice.",
+          "Give each level a couple of weeks of everyday use. Keep a note of the prompts that worked, and you’ll finish with a portfolio and a prompt library instead of a certificate you can’t use."
+        ]
+      },
+      {
+        "id": "where-to-start",
+        "heading": "Where should you start tonight?",
+        "paragraphs": [
+          "Open a free AI tool and ask it to draft next week’s social posts for a business you know. Tell it who the customer is, how the brand sounds and what you’re promoting. Then rewrite the drafts until you’d post them. That’s your first lesson, and it took less time than an application form.",
+          "Our AI for Marketing course is built the same way: six lessons, each one a real task, at the Ask, Automate and Build levels."
+        ]
+      }
+    ],
+    "faq": [
+      [
+        "Do I need to know how to code to use AI in marketing?",
+        "No. You talk to AI tools in plain English. Coding only comes up if you want to build your own tools, and AI can write that code for you too."
+      ],
+      [
+        "How long does it take to learn AI for marketing?",
+        "You can do something useful in your first hour. Getting comfortable takes a couple of weeks of everyday use, and setting up automations is closer to a weekend project than a semester."
+      ],
+      [
+        "Will a certificate help me get hired?",
+        "It can help you get noticed, but a portfolio of real work made with AI is what shows you can do the job. If you take a course, choose one where you build that portfolio as you go."
+      ]
+    ]
+  },
+  {
+    "slug": "start-using-ai-for-marketing",
+    "date": "2027-01-01",
+    "draft": true,
+    "layout": "brief",
+    "category": "Guide",
+    "title": "How do I start using AI for marketing? Your first 30 minutes",
+    "summary": "Pick one free AI tool, give it a short brief about your business and have it draft one real piece of marketing. Here’s the 30-minute session we’d start with.",
+    "lead": "Start with one free tool, like ChatGPT or Claude, and one real task you need done this week. Spend ten minutes writing a short brief about your business, ten minutes getting drafts and ten minutes editing the best one until you’d actually post it. That first session teaches you more than an hour of tutorials.",
+    "sections": [
+      {
+        "id": "minutes-1-to-10",
+        "heading": "Minutes 1 to 10: write a brief AI can use",
+        "paragraphs": [
+          "Most weak AI writing comes from weak instructions. Before you ask for anything, tell the AI four things: who you are, who your customer is, how you sound and what a good result looks like.",
+          "For example: “I run Sunny Paws, a dog grooming shop in Spokane. My customers are busy pet owners who treat their dogs like family. We sound warm and a little playful, never cheesy. Good posts are short, friendly and end with a reason to book.” Save that paragraph. You’ll paste it at the start of every chat until you set it as a saved instruction."
+        ]
+      },
+      {
+        "id": "minutes-11-to-20",
+        "heading": "Minutes 11 to 20: ask for drafts, not a final answer",
+        "paragraphs": [
+          "Ask for three versions of one piece, such as an Instagram post about a holiday booking deadline. Three options let you see what the AI understood and pick a direction.",
+          "Then push back like you would with a new coworker. “Make the second one shorter.” “Fewer exclamation points.” “Mention that we book up two weeks out.” Each round should take a few seconds."
+        ]
+      },
+      {
+        "id": "minutes-21-to-30",
+        "heading": "Minutes 21 to 30: edit it until you’d post it",
+        "paragraphs": [
+          "Read the best draft out loud and fix anything that doesn’t sound like you. Check every fact, date and price yourself, because AI will fill gaps with confident guesses.",
+          "Finally, ask the AI what it would need from you to do better next time. Add its answer to your brief. That brief is the start of your brand guide, and it makes tomorrow’s session faster."
+        ]
+      },
+      {
+        "id": "what-to-do-next",
+        "heading": "What should you do after the first session?",
+        "paragraphs": [
+          "Do one real task a day for two weeks: a caption, an email, a reply to a review, a product description. You’ll notice which tasks AI handles well and which ones still need you.",
+          "Once a task repeats every week, that’s your cue to automate it. That’s the Automate level of our AI for Marketing course, where you set up a scheduled job that drafts next week’s posts for you."
+        ]
+      }
+    ],
+    "faq": [
+      [
+        "Which AI tool should a beginner use for marketing?",
+        "Either ChatGPT or Claude is a good first choice, and both have free versions. If your business runs on Google Workspace, Gemini is worth a try. Pick one and stick with it for two weeks before comparing."
+      ],
+      [
+        "Do I need a paid AI plan to start?",
+        "No. The free versions are enough to learn. Most people only upgrade once they use a tool every day and hit the free limits."
+      ],
+      [
+        "Is it okay to post what AI writes?",
+        "Yes, once you’ve edited it and checked the facts. Treat the AI’s draft like a first draft from a new teammate: useful, fast and still your responsibility."
+      ]
+    ]
   }
 ]

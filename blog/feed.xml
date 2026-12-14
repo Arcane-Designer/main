@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>Arcane Designer Blog</title>
+  <link>https://arcanedesigner.com/blog/</link>
+  <atom:link href="https://arcanedesigner.com/blog/feed.xml" rel="self" type="application/rss+xml"/>
+  <description>What changed in the AI tools you use, from new features to new models. Short, plain reads so you know what’s worth trying.</description>
+  <language>en-us</language>
+  <lastBuildDate>Mon, 14 Dec 2026 12:00:00 +0000</lastBuildDate>
+  <item>
+    <title>ChatGPT Work can review uploaded videos</title>
+    <link>https://arcanedesigner.com/blog/chatgpt-work-video-understanding/</link>
+    <guid isPermaLink="true">https://arcanedesigner.com/blog/chatgpt-work-video-understanding/</guid>
+    <pubDate>Mon, 14 Dec 2026 12:00:00 +0000</pubDate>
+    <category>New feature</category>
+    <description>With GPT-6.3 Astra, you can ask what’s visible or audible in a clip. That’s useful for checking whether a narrated demo shows what the viewer is being told.</description>
+  </item>
+  <item>
+    <title>Canva’s Cora can draft a whole campaign</title>
+    <link>https://arcanedesigner.com/blog/canva-cora-campaign-drafts/</link>
+    <guid isPermaLink="true">https://arcanedesigner.com/blog/canva-cora-campaign-drafts/</guid>
+    <pubDate>Fri, 11 Dec 2026 12:00:00 +0000</pubDate>
+    <category>New feature</category>
+    <description>Give Canva’s new assistant one brief and ask for a flyer, an email and a social post. It can build all three as editable pages in one design.</description>
+  </item>
+  <item>
+    <title>Gemini can edit one object at a time</title>
+    <link>https://arcanedesigner.com/blog/gemini-nano-banana-3-image-editing/</link>
+    <guid isPermaLink="true">https://arcanedesigner.com/blog/gemini-nano-banana-3-image-editing/</guid>
+    <pubDate>Wed, 09 Dec 2026 12:00:00 +0000</pubDate>
+    <category>Model launch</category>
+    <description>Google’s Nano Banana 3 adds a way to select individual objects in Gemini’s image editor. You can also turn part of a photo into a transparent PNG.</description>
+  </item>
+  <item>
+    <title>Cursor’s Slack agent can take team feedback</title>
+    <link>https://arcanedesigner.com/blog/cursor-slack-team-agents/</link>
+    <guid isPermaLink="true">https://arcanedesigner.com/blog/cursor-slack-team-agents/</guid>
+    <pubDate>Mon, 07 Dec 2026 12:00:00 +0000</pubDate>
+    <category>Tool update</category>
+    <description>Teammates on the same Cursor team can now give an agent feedback while it works. In Slack, the app you used to tag as @Cursor is now @Build.</description>
+  </item>
+  <item>
+    <title>Canva Craft can design around your photos</title>
+    <link>https://arcanedesigner.com/blog/canva-craft-image-references/</link>
+    <guid isPermaLink="true">https://arcanedesigner.com/blog/canva-craft-image-references/</guid>
+    <pubDate>Fri, 04 Dec 2026 12:00:00 +0000</pubDate>
+    <category>Tool update</category>
+    <description>Give Craft a product photo, a color swatch or a sketch in Dream Lab. It can use those references to lay out a design you can then edit in Canva.</description>
+  </item>
+  <item>
+    <title>ChatGPT Plus is getting dots</title>
+    <link>https://arcanedesigner.com/blog/chatgpt-dots-plus/</link>
+    <guid isPermaLink="true">https://arcanedesigner.com/blog/chatgpt-dots-plus/</guid>
+    <pubDate>Wed, 02 Dec 2026 12:00:00 +0000</pubDate>
+    <category>Tool update</category>
+    <description>OpenAI is rolling out assistants that can keep working between chats. A dot can watch for changes, pull together updates and bring work back for your review.</description>
+  </item>
+  <item>
+    <title>Luminar Neo makes it easier to edit part of a photo</title>
+    <link>https://arcanedesigner.com/blog/luminar-neo-ai-masking/</link>
+    <guid isPermaLink="true">https://arcanedesigner.com/blog/luminar-neo-ai-masking/</guid>
+    <pubDate>Mon, 30 Nov 2026 12:00:00 +0000</pubDate>
+    <category>Tool update</category>
+    <description>Mask AI can pick out a subject or background, so you can brighten just the product in a photo.</description>
+  </item>
+  <item>
+    <title>DeepL Voice speeds up live translation</title>
+    <link>https://arcanedesigner.com/blog/deepl-voice-aure-v2/</link>
+    <guid isPermaLink="true">https://arcanedesigner.com/blog/deepl-voice-aure-v2/</guid>
+    <pubDate>Fri, 27 Nov 2026 12:00:00 +0000</pubDate>
+    <category>Tool update</category>
+    <description>A new model cuts the delay in DeepL’s tests. Guest access depends on the host’s plan.</description>
+  </item>
+  <item>
+    <title>Claude can turn artifacts into desktop apps</title>
+    <link>https://arcanedesigner.com/blog/claude-artifacts-desktop-apps/</link>
+    <guid isPermaLink="true">https://arcanedesigner.com/blog/claude-artifacts-desktop-apps/</guid>
+    <pubDate>Wed, 25 Nov 2026 12:00:00 +0000</pubDate>
+    <category>Tool update</category>
+    <description>A calculator or timer you build in Claude can now open in its own window on a Mac or Windows PC. Here’s when it’s worth installing one.</description>
+  </item>
+  <item>
+    <title>ChatGPT Space is coming to Plus</title>
+    <link>https://arcanedesigner.com/blog/chatgpt-space-plus/</link>
+    <guid isPermaLink="true">https://arcanedesigner.com/blog/chatgpt-space-plus/</guid>
+    <pubDate>Mon, 23 Nov 2026 12:00:00 +0000</pubDate>
+    <category>Tool update</category>
+    <description>The new workspace gives project briefs, meeting notes and drafts a home outside the chat. Check who can open a page before you move your team’s work there.</description>
+  </item>
+  <item>
+    <title>Canva now lets you turn off its generative AI tools</title>
+    <link>https://arcanedesigner.com/blog/canva-generative-ai-controls/</link>
+    <guid isPermaLink="true">https://arcanedesigner.com/blog/canva-generative-ai-controls/</guid>
+    <pubDate>Fri, 20 Nov 2026 12:00:00 +0000</pubDate>
+    <category>Tool update</category>
+    <description>Two new settings give you separate control over the tools you use and what turns up when you search the library.</description>
+  </item>
+</channel>
+</rss>
