@@ -96,6 +96,11 @@ a.cc:hover .cc-go svg { transform: translateX(4px); }
 .cs-grid > :nth-child(2) .cc-art { --bg-art: radial-gradient(70% 90% at 0% 100%, rgba(35,141,187,.32), transparent 70%), radial-gradient(60% 80% at 100% 0%, rgba(8,216,160,.18), transparent 70%), linear-gradient(160deg, #eef4fa, #e5edf6); }
 .cs-grid > :nth-child(3) .cc-art { --bg-art: radial-gradient(70% 90% at 100% 100%, rgba(255,107,147,.3), transparent 70%), radial-gradient(60% 80% at 0% 0%, rgba(35,141,187,.16), transparent 70%), linear-gradient(160deg, #f8f0f4, #f1e9f1); }
 .cs-grid > :nth-child(4) .cc-art { --bg-art: radial-gradient(70% 90% at 0% 0%, rgba(8,216,160,.3), transparent 70%), radial-gradient(60% 80% at 100% 100%, rgba(255,107,147,.18), transparent 70%), linear-gradient(160deg, #eef6f6, #e8eef6); }
+.cs-grid > :nth-child(5) .cc-art { --bg-art: radial-gradient(70% 90% at 0% 100%, rgba(35,141,187,.32), transparent 70%), radial-gradient(60% 80% at 100% 0%, rgba(8,216,160,.18), transparent 70%), linear-gradient(160deg, #eef4fa, #e5edf6); }
+.cs-grid > :nth-child(6) .cc-art { --bg-art: radial-gradient(70% 90% at 100% 100%, rgba(255,107,147,.3), transparent 70%), radial-gradient(60% 80% at 0% 0%, rgba(35,141,187,.16), transparent 70%), linear-gradient(160deg, #f8f0f4, #f1e9f1); }
+.cs-free { margin-top: 18px; font-weight: 600; color: var(--ink-2); }
+.cs-free a { display: inline-flex; align-items: center; gap: 6px; color: var(--teal-ink); }
+.cs-free svg { width: 16px; height: 16px; }
 </style>
 <main>
 <section class="cs-hero">
@@ -106,6 +111,7 @@ a.cc:hover .cc-go svg { transform: translateX(4px); }
     <div class="cs-head">
       <h1>Find your course.</h1>
       <p class="lead">Every course walks you through real tasks with AI, one step at a time, so you finish each lesson with something you can use.</p>
+      <p class="cs-free">New to AI? <a href="/free-guide/">Start with the free 7-day guide <svg><use href="#arrow"/></svg></a></p>
     </div>
   </div>
 </section>
@@ -125,39 +131,63 @@ a.cc:hover .cc-go svg { transform: translateX(4px); }
           <div class="cc-foot"><span class="pill open">Open soon</span><span class="cc-go">See the course <svg><use href="#arrow"/></svg></span></div>
         </div>
       </a>
-      <article class="cc later" data-r>
+      <a class="cc" href="/courses/ai-beginner/" data-r>
         <div class="cc-art" aria-hidden="true"><img class="hx" src="/assets/hex-blue.webp" alt="" style="--s:110px;left:-24px;bottom:-30px">
           <img class="hx" src="/assets/hex-teal.webp" alt="" style="--s:40px;right:10%;top:12%">
           <div class="mini" style="left:20%;top:18%;--rot:-1.5deg;width:62%;--ic:#e6f3fa;--icc:#1b6f94"><div class="row"><span class="ic"><svg viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/></svg></span><b>What should I ask first?</b></div><div class="chips"><span>ChatGPT</span><span>Claude</span><span>Gemini</span></div></div></div>
         <div class="cc-body">
-          <div class="cc-top"><h2>AI for Beginners</h2></div>
-          <p>A friendly start with ChatGPT, Claude, Gemini and the rest, so you know which tool to open and what to ask it.</p>
-          <div class="cc-meta"><span>For complete beginners</span></div>
-          <div class="cc-foot"><span class="pill soon">In the works</span></div>
+          <div class="cc-top"><h2>AI Beginner Kit</h2><span class="cc-price">$47</span></div>
+          <p>A plain-English tour of ChatGPT, Claude, Gemini and four more, so you know which tool to open and what to ask it.</p>
+          <div class="cc-meta"><span>19 lessons</span><span>7 tools</span><span>Works on free plans</span></div>
+          <div class="cc-foot"><span class="pill open">Open soon</span><span class="cc-go">See the course <svg><use href="#arrow"/></svg></span></div>
         </div>
-      </article>
-      <article class="cc later" data-r>
+      </a>
+      <a class="cc" href="/courses/start-a-business/" data-r>
         <div class="cc-art" aria-hidden="true"><img class="hx" src="/assets/hex-pink.webp" alt="" style="--s:104px;right:-20px;bottom:-26px">
           <img class="hx" src="/assets/hex-blue.webp" alt="" style="--s:38px;left:8%;top:12%">
           <div class="mini" style="left:12%;top:22%;--rot:1.5deg;width:58%;--ic:#ffeef3;--icc:#c4305a"><div class="row"><span class="ic"><svg viewBox="0 0 24 24"><path d="M12 3a6 6 0 0 0-4 10.5V17h8v-3.5A6 6 0 0 0 12 3zM9 21h6"/></svg></span><span><b>Name ideas</b><small>12 options, 3 favorites</small></span></div></div></div>
         <div class="cc-body">
-          <div class="cc-top"><h2>Start a Business with AI</h2></div>
+          <div class="cc-top"><h2>Start a Business with AI</h2><span class="cc-price">$97</span></div>
           <p>Use AI to test an idea, name it, price it and find your first customers.</p>
-          <div class="cc-meta"><span>For new business owners</span></div>
-          <div class="cc-foot"><span class="pill soon">In the works</span></div>
+          <div class="cc-meta"><span>23 lessons</span><span>14-day launch sprint</span><span>Certificate</span></div>
+          <div class="cc-foot"><span class="pill open">Open soon</span><span class="cc-go">See the course <svg><use href="#arrow"/></svg></span></div>
         </div>
-      </article>
-      <article class="cc later" data-r>
+      </a>
+      <a class="cc" href="/courses/build-your-website/" data-r>
         <div class="cc-art" aria-hidden="true"><img class="hx" src="/assets/hex-teal.webp" alt="" style="--s:96px;left:-18px;top:-24px">
           <img class="hx" src="/assets/hex-pink.webp" alt="" style="--s:40px;right:9%;bottom:14px">
           <div class="mini browser" style="left:24%;top:16%;--rot:-1.5deg"><div class="top"><i></i><i></i><i></i></div><div class="pg"><i class="h"></i><i class="s"></i><i class="t"></i><i class="s"></i></div></div></div>
         <div class="cc-body">
-          <div class="cc-top"><h2>Build Your Website with AI</h2></div>
+          <div class="cc-top"><h2>Build Your Website with AI</h2><span class="cc-price">$97</span></div>
           <p>Plan, write and build a website with AI, then keep making it better.</p>
-          <div class="cc-meta"><span>For small businesses</span></div>
-          <div class="cc-foot"><span class="pill soon">In the works</span></div>
+          <div class="cc-meta"><span>20 lessons</span><span>Any platform</span><span>Certificate</span></div>
+          <div class="cc-foot"><span class="pill open">Open soon</span><span class="cc-go">See the course <svg><use href="#arrow"/></svg></span></div>
         </div>
-      </article>
+      </a>
+
+      <a class="cc" href="/courses/top-100-prompts/" data-r>
+        <div class="cc-art" aria-hidden="true"><img class="hx" src="/assets/hex-blue.webp" alt="" style="--s:104px;right:-20px;top:-24px">
+          <img class="hx" src="/assets/hex-teal.webp" alt="" style="--s:40px;left:9%;bottom:14px">
+          <div class="mini" style="left:10%;top:20%;--rot:-1.5deg;width:60%;--ic:#e6f3fa;--icc:#1b6f94"><div class="row"><span class="ic"><svg viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V5a1 1 0 0 0-1-1H5a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h3"/></svg></span><span><b>Prompt 27 copied</b><small>Price your first offer</small></span></div></div></div>
+        <div class="cc-body">
+          <div class="cc-top"><h2>Top 100 Prompts</h2><span class="cc-price">$47</span></div>
+          <p>The 100 prompts we&rsquo;d hand a friend starting a business tomorrow. The last ten run themselves on a schedule.</p>
+          <div class="cc-meta"><span>100 prompts</span><span>Any AI tool</span><span>10 scheduled</span></div>
+          <div class="cc-foot"><span class="pill open">Open soon</span><span class="cc-go">See the prompts <svg><use href="#arrow"/></svg></span></div>
+        </div>
+      </a>
+      <a class="cc" href="/courses/complete-bundle/" data-r>
+        <div class="cc-art" aria-hidden="true"><img class="hx" src="/assets/hex-pink.webp" alt="" style="--s:96px;left:-18px;bottom:-24px">
+          <img class="hx" src="/assets/hex-teal.webp" alt="" style="--s:70px;right:6%;top:-16px">
+          <img class="hx" src="/assets/hex-blue.webp" alt="" style="--s:44px;right:24%;bottom:12px">
+          <div class="mini" style="left:22%;top:20%;--rot:1.5deg;width:56%"><b>Everything we teach</b><small>5 kits &middot; one business profile</small></div></div>
+        <div class="cc-body">
+          <div class="cc-top"><h2>The Complete Bundle</h2><span class="cc-price">$297</span></div>
+          <p>All four courses plus the Top 100 Prompts, for $297 instead of $385 bought one at a time.</p>
+          <div class="cc-meta"><span>5 kits</span><span>Save $88</span><span>Certificates</span></div>
+          <div class="cc-foot"><span class="pill open">Open soon</span><span class="cc-go">See the bundle <svg><use href="#arrow"/></svg></span></div>
+        </div>
+      </a>
     </div>
   </div>
 </section>

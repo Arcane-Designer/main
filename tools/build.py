@@ -8,6 +8,8 @@ Bump V after changing css/ or js/ so browsers fetch the new files.
 neosai/ is a separate personal app and is never touched."""
 import datetime, html, json, os, re
 
+import products as P   # every product: kits, free guide, bundle
+
 V = '6'
 BASE = 'https://arcanedesigner.com'
 YEAR = datetime.date.today().year
@@ -18,7 +20,8 @@ PODCAST = [('YouTube', 'https://www.youtube.com/@AIMonday'),
            ('Spotify', 'https://open.spotify.com/show/3YuS205Pz6owg1eH1KXLul'),
            ('Apple Podcasts', 'https://podcasts.apple.com/us/podcast/ai-monday-ai-news-tools-and-leaders/id6834921078'),
            ('Instagram', 'https://www.instagram.com/aimondaypod/')]
-COURSES = [('ai-for-marketing', 'AI for Marketing', 'Posts, emails and ads with AI', 'teal')]   # the Courses menu
+COURSES = [m[:4] for m in P.MENU]   # the Courses menu: slug, name, line, hexagon color
+GUMROAD = ''   # the Gumroad store address once it's live, e.g. 'https://arcanedesigner.gumroad.com'. Empty: Buy buttons go to /coming-soon/
 FONTS = ('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Figtree:wght@400;500;600;700'
          '&family=Archivo:wdth,wght@90..112,500..800&display=swap')
 TOOLS = os.path.dirname(os.path.abspath(__file__))
@@ -198,14 +201,14 @@ page('/', 'Practical AI Courses for Everyday Work | Arcane Designer',
      'Learn to use AI on the work you already do. Practical courses for business owners, marketers and everyday people, built around real tasks.',
      home, schema=[ORG, WEBSITE] + ([faq_schema(faqs_in(home))] if faqs_in(home) else []))
 
-courses = src('courses')
+courses = src('courses').replace('Open soon', 'Available now' if GUMROAD else 'Open soon')
 page('/courses/', 'AI Courses | Arcane Designer',
      'Practical AI courses you can start right away. Each one walks you through real tasks with tools like ChatGPT and Claude, at your own pace.',
      courses, cur='/courses/', schema=[crumbs(('Courses', '/courses/')),
      {'@context': 'https://schema.org', '@type': 'ItemList', 'name': 'Arcane Designer courses', 'itemListElement': [
          {'@type': 'ListItem', 'position': i + 1, 'url': BASE + f'/courses/{slug}/', 'name': name} for i, (slug, name, _, _) in enumerate(COURSES)]}])
 
-afm = src('ai-for-marketing')
+afm = src('ai-for-marketing').replace('href="/coming-soon/"', 'href="' + (f'{GUMROAD}/l/ai-for-marketing' if GUMROAD else '/coming-soon/') + '"')
 page('/courses/ai-for-marketing/', 'AI for Marketing Course | Arcane Designer',
      'Use AI to write posts, emails and ads in your own voice, then put the routine work on a schedule. Six practical lessons at three levels: Ask, Automate and Build.',
      afm, cur='/courses/', schema=[crumbs(('Courses', '/courses/'), ('AI for Marketing', '/courses/ai-for-marketing/')),
@@ -216,6 +219,292 @@ page('/courses/ai-for-marketing/', 'AI for Marketing Course | Arcane Designer',
       'offers': {'@type': 'Offer', 'category': 'Paid', 'price': '97', 'priceCurrency': 'USD'},
       'hasCourseInstance': {'@type': 'CourseInstance', 'courseMode': 'Online', 'courseWorkload': 'PT%dM' % sum(int(m) for m in re.findall(r'(\d+) min', afm))}},
      faq_schema(faqs_in(afm))])
+
+# ================================================================ kits, free guide and bundle (content in tools/products.py)
+def buy_url(slug):
+    return f'{GUMROAD}/l/{slug}' if GUMROAD else '/coming-soon/'
+
+
+AFM_STYLE = re.search(r'<style>.*?</style>', afm, re.S).group(0)
+KIT_STYLE = '''<style>
+/* kit hero art: stats card, prompt card and Arc on the soft panel */
+.made.k-made { min-height: 460px; }
+.k-arc { position: absolute; right: 6%; bottom: 0; height: 74%; z-index: 1; filter: drop-shadow(0 18px 16px rgba(24,22,58,.18)); }
+.k-stats { --rot: -2.5deg; left: 7%; top: 9%; width: 60%; padding: 20px 22px; transform: rotate(var(--rot)); animation-delay: .3s !important; z-index: 2; }
+.k-stats > b { display: block; font-size: .95rem; margin-bottom: 14px; }
+.k-stats .row3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+.k-stats .st { padding: 12px 6px 10px; border-radius: 14px; background: var(--soft); text-align: center; }
+.k-stats .st strong { display: block; font: 400 2rem/1 var(--mark); letter-spacing: .02em; color: var(--ink); }
+.k-stats .st small { display: block; margin-top: 4px; font-size: .76rem; font-weight: 600; color: var(--ink-3); }
+.k-prompt { --rot: 2deg; left: 9%; bottom: 9%; width: 58%; padding: 16px 18px; transform: rotate(var(--rot)); animation-delay: .6s !important; z-index: 2; }
+.k-prompt small { display: flex; align-items: center; gap: 8px; font-size: .78rem; font-weight: 700; color: var(--teal-ink); text-transform: uppercase; letter-spacing: .06em; }
+.k-prompt p { margin: 8px 0 0; font-size: .92rem; line-height: 1.45; color: var(--ink); }
+.free-tag { display: inline-flex; align-items: center; padding: 6px 14px; border-radius: 999px; background: linear-gradient(180deg, #3ff0c0, #08d8a0); color: #063b2c; font: 400 1.5rem/1 var(--mark); letter-spacing: .04em; }
+.days7 { display: grid; grid-template-columns: repeat(7, 1fr); gap: 6px; margin-top: 4px; }
+.days7 span { aspect-ratio: 1; display: grid; place-items: center; font: 400 1.2rem/1 var(--mark); color: #0c1a15; clip-path: polygon(50% 0, 100% 25%, 100% 75%, 50% 100%, 0 75%, 0 25%); background: var(--soft-2); }
+.days7 span.on { background: linear-gradient(180deg, #6ff8d3, #08cf99); }
+/* bundle: what's included */
+.inc-kits { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; margin-top: 52px; }
+.ik { display: grid; gap: 10px; align-content: start; padding: 26px 26px 24px; border-radius: 24px; background: #fff; box-shadow: var(--shadow-sm), inset 0 0 0 1px var(--line); text-decoration: none; color: inherit; transition: transform .35s var(--ease), box-shadow .35s; }
+.ik:hover { transform: translateY(-4px); box-shadow: var(--shadow), inset 0 0 0 1px var(--line); }
+.ik img { width: 44px; height: 44px; filter: drop-shadow(0 8px 10px rgba(24,22,58,.18)); }
+.ik-top { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; }
+.ik h3 { font-size: 1.2rem; }
+.ik-top span { font-weight: 700; color: var(--ink-3); }
+.ik p { color: var(--ink-2); font-size: .97rem; }
+.ik.total { background: linear-gradient(160deg, #f1f4fa, #eaf0f7); box-shadow: inset 0 0 0 1px rgba(255,255,255,.8); }
+.ik.total strong { font: 720 2.4rem/1 var(--head); letter-spacing: -.03em; }
+.was { color: var(--ink-3); text-decoration: line-through; font-weight: 600; margin-right: 6px; }
+@media (max-width: 960px) { .inc-kits { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 600px) {
+  .inc-kits { grid-template-columns: 1fr; }
+  .made.k-made { min-height: 440px; }
+  .k-stats { width: 78%; left: 5%; }
+  .k-prompt { width: 74%; left: 5%; }
+  .k-arc { height: 52%; right: 2%; }
+}
+</style>'''
+STYLE_ALL = AFM_STYLE.replace('</style>', KIT_STYLE.replace('<style>', '', 1))
+TICK = '<span class="tick-c"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7"/></svg></span>'
+FACT_ICONS = ['<path d="M4 6h10M4 12h16M4 18h12"/>', '<rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V5a1 1 0 0 0-1-1H5a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h3"/>',
+              '<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>', '<path d="M12 3l7 4v6c0 4-3 7-7 8-4-1-7-4-7-8V7z"/><path d="M9 12l2 2 4-4"/>']
+LV_HEX = ['teal', 'blue', 'pink']
+LV_GRAD = ['#6ff8d3,#08cf99', '#78cdf2,#2385b4', '#ffb3c8,#f0547f']
+
+
+def facts_html(facts):
+    return '<ul class="facts">' + ''.join(f'<li><svg viewBox="0 0 24 24">{FACT_ICONS[i % 4]}</svg>{f}</li>' for i, f in enumerate(facts)) + '</ul>'
+
+
+def faq_html(items):
+    return ''.join(f'<details{" open" if i == 0 else ""}><summary>{q}<span class="pm"></span></summary><div class="ans"><p>{a}</p></div></details>'
+                   for i, (q, a) in enumerate(items))
+
+
+def buy_card(title, items, price_html, label, href, note):
+    lis = ''.join(f'<li>{TICK}{t}</li>' for t in items)
+    return f'''<section class="sec buy-sec" id="buy">
+  <div class="wrap">
+    <div class="buy-card" data-r>
+      <img class="b-hx" src="/assets/hex-teal.webp" alt="" aria-hidden="true">
+      <div class="buy-left">
+        <h2>{title}</h2>
+        <ul>{lis}</ul>
+      </div>
+      <div class="buy-right">
+        {price_html}
+        <a class="btn" href="{href}">{label} <svg><use href="#arrow"/></svg></a>
+        <small>{note}</small>
+      </div>
+    </div>
+  </div>
+</section>'''
+
+
+def faq_sec(title, items):
+    return f'''<section class="sec c-faq">
+  <div class="wrap narrow">
+    <h2 data-r>{title}</h2>
+    <div class="faq" data-r>{faq_html(items)}</div>
+  </div>
+</section>'''
+
+
+def kit_body(slug, k):
+    stats = ''.join(f'<div class="st"><strong>{n}</strong><small>{l}</small></div>' for n, l in k['stats'])
+    levels = ''.join(f'''<article class="lv" data-r style="--d:{i * .1:.1f}s">
+        <span class="lv-n" style="--hx:url(/assets/hex-{LV_HEX[i]}.webp)">{i + 1}</span>
+        <h3>{t}</h3>
+        <p>{p}</p>
+        <ul>{''.join(f'<li>{x}</li>' for x in xs)}</ul>
+      </article>''' for i, (t, p, xs) in enumerate(k['levels']))
+    n, groups = 1, ''
+    for i, (part, lessons) in enumerate(k['syllabus']):
+        groups += (f'<div class="syl-group"><div class="syl-head"><span class="syl-n" style="background:linear-gradient(180deg,{LV_GRAD[i % 3]})">{i + 1}</span><b>{part}</b></div>'
+                   f'<ol start="{n}">' + ''.join(f'<li><span>{l}</span></li>' for l in lessons) + '</ol></div>')
+        n += len(lessons)
+    href = buy_url(slug)
+    return f'''{STYLE_ALL}
+<main>
+<section class="c-hero">
+  <div class="wrap c-hero-grid">
+    <div class="c-copy">
+      <h1>{k["name"]}</h1>
+      <p class="lead">{k["lead"]}</p>
+      <div class="c-buy">
+        <span class="c-price">${k["price"]}</span>
+        <a class="btn" href="{href}">{k.get("buy", "Buy the course")} <svg><use href="#arrow"/></svg></a>
+        <a class="btn-quiet" href="#inside">See what&rsquo;s inside</a>
+      </div>
+      {facts_html(k["facts"])}
+    </div>
+    <div class="made k-made" aria-hidden="true">
+      <img class="m-hx" src="/assets/hex-{LV_HEX[1]}.webp" alt="" style="--s:54px;left:-18px;top:44%;--r:-12deg">
+      <img class="m-hx" src="/assets/hex-{LV_HEX[2]}.webp" alt="" style="--s:36px;right:6%;top:-14px;--r:10deg;--dl:-4s">
+      <img class="k-arc" src="/assets/{k["arc"]}.webp" alt="">
+      <div class="m-card k-stats"><b>{k["name"]}</b><div class="row3">{stats}</div></div>
+      <div class="m-card k-prompt"><small>Try this prompt</small><p>{k["prompt"]}</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec levels-sec">
+  <div class="wrap">
+    <div class="sec-head" data-r>
+      <h2>What you&rsquo;ll be able to do</h2>
+      <p class="lead">Each part builds on the last, but you can jump to any lesson whenever you need it.</p>
+    </div>
+    <div class="lv-grid">{levels}</div>
+  </div>
+</section>
+
+<section class="sec inside" id="inside">
+  <div class="wrap inside-grid">
+    <div class="inside-copy" data-r>
+      <h2>What&rsquo;s inside</h2>
+      <p class="lead">{k["syllabus_note"]}</p>
+      <div class="every">
+        <b>Every lesson comes with</b>
+        <ul>
+          <li>{TICK}A step-by-step walkthrough of one real task</li>
+          <li>{TICK}Prompts that fill in your details, ready to copy</li>
+          <li>{TICK}Something to try on your own business</li>
+        </ul>
+      </div>
+    </div>
+    <div class="syllabus" data-r="right">{groups}</div>
+  </div>
+</section>
+
+{buy_card("Get " + k["name"], k["get"] + ["Updates when the tools change"], f'<span class="big-price">${k["price"]}</span>', k.get('buy', 'Buy the course'), href, k["need"])}
+
+{faq_sec("Questions about the course", k["faq"])}
+</main>'''
+
+
+for slug, k in P.KITS.items():
+    body = kit_body(slug, k)
+    page(f'/courses/{slug}/', f'{k["title"]} | Arcane Designer', plain(k['desc']), body, cur='/courses/',
+         schema=[crumbs(('Courses', '/courses/'), (plain(k['name']), f'/courses/{slug}/')),
+                 {'@context': 'https://schema.org', '@type': 'Course', 'name': plain(k['name']), 'description': plain(k['desc']),
+                  'url': BASE + f'/courses/{slug}/', 'provider': {'@id': ORG_ID, '@type': 'Organization', 'name': 'Arcane Designer', 'sameAs': BASE + '/'},
+                  'inLanguage': 'en', 'educationalLevel': 'Beginner',
+                  'offers': {'@type': 'Offer', 'category': 'Paid', 'price': str(k['price']), 'priceCurrency': 'USD'},
+                  'hasCourseInstance': {'@type': 'CourseInstance', 'courseMode': 'Online'}},
+                 faq_schema(k['faq'])])
+
+# free guide
+F = P.FREE
+fdays = ''.join(f'<li><span>Day {i + 1}: {t}</span><small>{s}</small></li>' for i, (t, s) in enumerate(F['days']))
+FG_STYLE = STYLE_ALL.replace('</style>', '.fg-days li small { float: none; display: block; margin: 2px 0 0; }\n</style>')
+fg = f'''{FG_STYLE}
+<main>
+<section class="c-hero">
+  <div class="wrap c-hero-grid">
+    <div class="c-copy">
+      <h1>{F["name"]}</h1>
+      <p class="lead">{F["lead"]}</p>
+      <div class="c-buy">
+        <span class="free-tag">Free</span>
+        <a class="btn" href="{buy_url("free-7-days")}">Get the free guide <svg><use href="#arrow"/></svg></a>
+        <a class="btn-quiet" href="#inside">See the seven days</a>
+      </div>
+      {facts_html(F["facts"])}
+    </div>
+    <div class="made k-made" aria-hidden="true">
+      <img class="m-hx" src="/assets/hex-pink.webp" alt="" style="--s:54px;left:-18px;top:44%;--r:-12deg">
+      <img class="m-hx" src="/assets/hex-blue.webp" alt="" style="--s:36px;right:6%;top:-14px;--r:10deg;--dl:-4s">
+      <img class="k-arc" src="/assets/relaxed.webp" alt="" style="height:44%;right:4%">
+      <div class="m-card k-stats"><b>Your week with AI</b><div class="days7"><span class="on">1</span><span class="on">2</span><span class="on">3</span><span>4</span><span>5</span><span>6</span><span>7</span></div></div>
+      <div class="m-card k-prompt"><small>Day 1</small><p>Here&rsquo;s something on my to-do list I keep putting off. Help me finish it in 15 minutes.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec inside" id="inside">
+  <div class="wrap inside-grid">
+    <div class="inside-copy" data-r>
+      <h2>The seven days</h2>
+      <p class="lead">One small task a day, each with a prompt to copy and a small win to show for it. Every day works on the free plans of ChatGPT, Claude or Gemini.</p>
+      <div class="every">
+        <b>What&rsquo;s inside</b>
+        <ul>
+          <li>{TICK}A 5-minute setup that helps you pick a tool</li>
+          <li>{TICK}A ready-to-copy prompt for every day</li>
+          <li>{TICK}Follow-ups for when the first answer isn&rsquo;t right</li>
+          <li>{TICK}A certificate when you finish all seven days</li>
+        </ul>
+      </div>
+    </div>
+    <div class="syllabus fg-days" data-r="right"><div class="syl-group"><div class="syl-head"><span class="syl-n" style="background:linear-gradient(180deg,{LV_GRAD[0]})">7</span><b>One task a day</b></div><ol>{fdays}</ol></div></div>
+  </div>
+</section>
+
+{buy_card("Start tonight. It&rsquo;s free.", ["All seven days, ready to go", "One short email a day with that day&rsquo;s task", "A certificate when you finish", "Unsubscribe anytime"], '<span class="free-tag">Free</span>', 'Get the free guide', buy_url("free-7-days"), 'Enter your email and the guide is yours. All you need is a free ChatGPT, Claude or Gemini account.')}
+
+{faq_sec("Questions about the guide", F["faq"])}
+</main>'''
+page('/free-guide/', 'Free Guide: Your First 7 Days with AI | Arcane Designer', plain(F['desc']), fg, cur='/free-guide/',
+     schema=[crumbs(('Free guide', '/free-guide/')),
+             {'@context': 'https://schema.org', '@type': 'Course', 'name': plain(F['name']), 'description': plain(F['desc']), 'url': BASE + '/free-guide/',
+              'provider': {'@id': ORG_ID, '@type': 'Organization', 'name': 'Arcane Designer', 'sameAs': BASE + '/'}, 'inLanguage': 'en',
+              'educationalLevel': 'Beginner', 'isAccessibleForFree': True,
+              'offers': {'@type': 'Offer', 'category': 'Free', 'price': '0', 'priceCurrency': 'USD'},
+              'hasCourseInstance': {'@type': 'CourseInstance', 'courseMode': 'Online'}},
+             faq_schema(F['faq'])])
+
+# bundle
+B = P.BUNDLE
+in_bundle = [m for m in P.MENU if m[0] != 'complete-bundle']
+separate = sum(m[4] for m in in_bundle)
+cards = ''.join(f'''<a class="ik" href="/courses/{s}/" data-r style="--d:{i * .06:.2f}s"><img src="{HEX(c)}" alt=""><div class="ik-top"><h3>{n}</h3><span>${pr}</span></div><p>{l}</p></a>'''
+                for i, (s, n, l, c, pr) in enumerate(in_bundle))
+cards += f'<div class="ik total" data-r style="--d:.3s"><div class="ik-top"><h3>All of it</h3><span class="was">${separate}</span></div><strong>${B["price"]}</strong><p>You save ${separate - B["price"]}.</p></div>'
+bd = f'''{STYLE_ALL}
+<main>
+<section class="c-hero">
+  <div class="wrap c-hero-grid">
+    <div class="c-copy">
+      <h1>{B["name"]}</h1>
+      <p class="lead">{B["lead"]}</p>
+      <div class="c-buy">
+        <span class="c-price"><span class="was">${separate}</span>${B["price"]}</span>
+        <a class="btn" href="{buy_url("complete-bundle")}">Buy the bundle <svg><use href="#arrow"/></svg></a>
+        <a class="btn-quiet" href="#inside">See what&rsquo;s included</a>
+      </div>
+      {facts_html([f"{len(in_bundle)} kits", f"Save ${separate - B['price']}", "One business profile", "Certificates"])}
+    </div>
+    <div class="made k-made" aria-hidden="true">
+      <img class="m-hx" src="/assets/hex-teal.webp" alt="" style="--s:54px;left:-18px;top:44%;--r:-12deg">
+      <img class="m-hx" src="/assets/hex-pink.webp" alt="" style="--s:36px;right:6%;top:-14px;--r:10deg;--dl:-4s">
+      <img class="k-arc" src="/assets/presents.webp" alt="">
+      <div class="m-card k-stats"><b>Everything we teach</b><div class="row3"><div class="st"><strong>{len(in_bundle)}</strong><small>kits</small></div><div class="st"><strong>${B["price"]}</strong><small>all of it</small></div><div class="st"><strong>${separate - B["price"]}</strong><small>saved</small></div></div></div>
+      <div class="m-card k-prompt"><small>Where to start</small><p>New to AI? Open the AI Beginner Kit first. Already using it? Pick the course you need this month.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec levels-sec" id="inside">
+  <div class="wrap">
+    <div class="sec-head" data-r>
+      <h2>What&rsquo;s included</h2>
+      <p class="lead">Learn AI by using it on real work: your marketing, your business, your website and your day.</p>
+    </div>
+    <div class="inc-kits">{cards}</div>
+  </div>
+</section>
+
+{buy_card("Get the Complete Bundle", [f"All {len(in_bundle)} kits, ${separate} bought one at a time", "One business profile across every kit", "A certificate for each course you finish", "Updates when the tools change"], f'<span class="big-price">${B["price"]}</span>', 'Buy the bundle', buy_url("complete-bundle"), 'Most lessons work on free AI plans. The automation and build lessons say when a paid plan is needed.')}
+
+{faq_sec("Questions about the bundle", B["faq"])}
+</main>'''
+page('/courses/complete-bundle/', 'The Complete Bundle: Every AI Course | Arcane Designer', plain(B['desc']), bd, cur='/courses/',
+     schema=[crumbs(('Courses', '/courses/'), ('The Complete Bundle', '/courses/complete-bundle/')),
+             {'@context': 'https://schema.org', '@type': 'Product', 'name': 'The Complete Arcane Designer Bundle', 'description': plain(B['desc']),
+              'url': BASE + '/courses/complete-bundle/', 'brand': {'@id': ORG_ID},
+              'offers': {'@type': 'Offer', 'price': str(B['price']), 'priceCurrency': 'USD', 'url': BASE + '/courses/complete-bundle/'}},
+             faq_schema(B['faq'])])
+
 
 page('/coming-soon/', 'Coming Soon | Arcane Designer', 'Our courses open early in the new year.', src('coming-soon'), noindex=True)
 
@@ -342,9 +631,7 @@ for p in POSTS:
          body_class='post-page', schema=schema, extra=BLOG_CSS, og_type='article', og_image=img, lastmod=p.get('updated', p['date']))
 
 # ================================================================ old addresses forward to their new pages
-MOVED = {'/kits/': '/courses/', '/kits/ai-for-marketing/': '/courses/ai-for-marketing/', '/kits/ai-beginner/': '/courses/',
-         '/kits/start-a-business/': '/courses/', '/kits/build-your-website/': '/courses/', '/kits/top-100-prompts/': '/courses/',
-         '/kits/complete-bundle/': '/courses/', '/free-guide/': '/', '/podcast/': '/'}
+MOVED = {'/kits/': '/courses/', **{f'/kits/{m[0]}/': f'/courses/{m[0]}/' for m in P.MENU}, '/podcast/': '/'}
 for old, new in MOVED.items():
     write(old, f'''<!doctype html>
 <html lang="en">
