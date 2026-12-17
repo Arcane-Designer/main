@@ -699,6 +699,83 @@
     ]
   },
   {
+    "slug": "gemini-agent-google-workspace-business",
+    "date": "2026-12-16",
+    "layout": "brief",
+    "category": "Tool update",
+    "title": "Google’s Gemini agent is coming to Workspace Business",
+    "summary": "Gemini can turn email threads and Drive files into a report. Here’s which plans let you do that right in Gmail.",
+    "cover": "/assets/blog/gemini-agent-google-workspace-business.jpg",
+    "lead": "The signed order form says 500 invitations. The customer emailed yesterday to ask for 50 more. Did anyone confirm the change? That’s the kind of question Google’s Gemini agent can help you sort out by looking through a Gmail conversation and the files in Drive.",
+    "settings_label": "Where you can use the new Gemini agent",
+    "settings": [
+      {
+        "name": "Business Starter",
+        "description": "Use Gemini for business on the web or on mobile. The Gemini side panel you already have in Gmail stays the same."
+      },
+      {
+        "name": "Business Standard and Plus",
+        "description": "You also get the agent in Gmail, Docs, Drive, Calendar, one-on-one Chat conversations and Workspace Studio, with higher usage limits."
+      }
+    ],
+    "sections": [
+      {
+        "id": "what-changed",
+        "heading": "Can Gemini catch a change to a customer’s order?",
+        "paragraphs": [
+          "It can help you find the change and check what happened next. Google is adding Gemini for business to eligible Workspace Business subscriptions. On Standard and Plus, you can start in the customer’s email, pull in the order form from Drive and have Gemini draft a note for the print shop in one request.",
+          "The useful part is asking it to separate what the customer requested from what the shop agreed to. Say the last reply from the shop was “Let me check how much paper we have.” You’d want the note to show 500 confirmed, 50 more requested and an answer still due.",
+          "Before anyone starts the press, open the reply that settles the quantity. If you can’t find one, you’ve got a good reason to call the customer."
+        ]
+      },
+      {
+        "id": "is-it-worth-trying",
+        "heading": "Is it worth changing plans for?",
+        "paragraphs": [
+          "If you’re on Starter, try the web version with a job you’ve already finished. Pick one where the details changed a few times. You know how it turned out, so you’ll spot a missed revision or a promise nobody made.",
+          "For the occasional order, Starter may be enough. If you hand off a dozen jobs every afternoon, time how long you spend gathering the emails and files for each one. That’s where having the agent right in Gmail and Docs could earn its keep."
+        ]
+      },
+      {
+        "id": "check-access",
+        "heading": "Why isn’t it showing up in my account?",
+        "paragraphs": [
+          "Google began rolling this out to eligible new customers on December 11 and to existing customers on December 16. Both rollouts continue into January 2027. New customers who sign up directly on Google’s Workspace website get access automatically as it reaches them.",
+          "For existing customers who bought directly from Google, a super administrator needs to opt in. In the Google Admin console, look under AI and agents, then Settings, then Gemini for business. “Allow access” means you can start setup. “Manage service” means it’s already active.",
+          "Before you opt in for a quick test, check with your team. The final confirmation accepts Google’s service terms and turns on access for the whole organization. An admin can narrow access to specific groups afterward."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "name": "Google’s December 16 announcement and rollout dates",
+        "url": "https://workspaceupdates.googleblog.com/2026/12/bringing-gemini-agent-and-new-admin-controls-to-Google-Workspace-Business-plans.html"
+      },
+      {
+        "name": "Google’s guide to eligible accounts, plan differences and setup",
+        "url": "https://knowledge.workspace.google.com/admin/generative-ai/gemini-for-business/about-gemini-for-business"
+      }
+    ],
+    "faq": [
+      [
+        "Does Gemini for business cost extra?",
+        "Eligible Workspace Business Starter, Standard and Plus subscriptions include it at no extra charge. Each user has a usage limit. Google leaves prepaid pay-as-you-go billing off by default."
+      ],
+      [
+        "What if I bought Google Workspace through a reseller?",
+        "Google says accounts purchased or billed through a reseller or Google Partner aren’t eligible for this rollout yet. Check with your provider to see which Gemini features your plan includes."
+      ],
+      [
+        "Can I still get to my old Gemini chats and Gems?",
+        "Yes. Google says accounts that opt in keep access to the classic Gemini app, where you can find your past chats and Gems."
+      ],
+      [
+        "Does this change anything for my personal Gmail account?",
+        "No. This rollout applies to eligible Google Workspace Business subscriptions."
+      ]
+    ]
+  },
+  {
     "slug": "do-you-need-a-degree-for-ai-marketing",
     "date": "2026-12-29",
     "draft": true,

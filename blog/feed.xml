@@ -6,7 +6,15 @@
   <atom:link href="https://arcanedesigner.com/blog/feed.xml" rel="self" type="application/rss+xml"/>
   <description>What changed in the AI tools you use, from new features to new models. Short, plain reads so you know what’s worth trying.</description>
   <language>en-us</language>
-  <lastBuildDate>Mon, 14 Dec 2026 12:00:00 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 16 Dec 2026 12:00:00 +0000</lastBuildDate>
+  <item>
+    <title>Google’s Gemini agent is coming to Workspace Business</title>
+    <link>https://arcanedesigner.com/blog/gemini-agent-google-workspace-business/</link>
+    <guid isPermaLink="true">https://arcanedesigner.com/blog/gemini-agent-google-workspace-business/</guid>
+    <pubDate>Wed, 16 Dec 2026 12:00:00 +0000</pubDate>
+    <category>Tool update</category>
+    <description>Gemini can turn email threads and Drive files into a report. Here’s which plans let you do that right in Gmail.</description>
+  </item>
   <item>
     <title>ChatGPT Work can review uploaded videos</title>
     <link>https://arcanedesigner.com/blog/chatgpt-work-video-understanding/</link>
