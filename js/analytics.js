@@ -1,16 +1,21 @@
-// Optional first-party site analytics. Don't load the Google tag on previews or before a choice.
+// Production only. Respect saved opt-outs and the browser’s privacy signal.
 (() => {
   const domain = 'arcanedesigner.com';
   if (location.protocol !== 'https:' || ![domain, 'www.' + domain].includes(location.hostname)) return;
   const id = document.currentScript.dataset.measurement;
   const key = 'arcane.analytics.v1';
-  const panel = document.querySelector('#analytics-choice');
-  const settings = document.querySelector('#cookie-settings');
-  const allow = panel.querySelector('[data-choice="yes"]');
-  const decline = panel.querySelector('[data-choice="no"]');
+  const settings = document.querySelector('#analytics-settings');
+  const toggle = document.querySelector('#analytics-toggle');
+  const status = document.querySelector('#analytics-status');
+  const privacySignal = navigator.globalPrivacyControl === true;
   let started = false;
   let choice = null;
-  try { choice = localStorage.getItem(key); } catch { /* Ask again if storage is unavailable. */ }
+  let persistent = true;
+  try { choice = localStorage.getItem(key); } catch { persistent = false; }
+
+  function disabled() {
+    return privacySignal || choice === 'no';
+  }
 
   function start() {
     window['ga-disable-' + id] = false;
@@ -23,6 +28,13 @@
     window.dataLayer = window.dataLayer || [];
     function gtag() { window.dataLayer.push(arguments); }
     window.gtag = gtag;
+    // The more specific region setting takes precedence over the global default.
+    if (choice !== 'yes') {
+      gtag('consent', 'default', {
+        region: 'AT BE BG HR CY CZ DK EE FI FR DE GR HU IE IT LV LT LU MT NL PL PT RO SK SI ES SE IS LI NO GB CH'.split(' '),
+        analytics_storage: 'denied'
+      });
+    }
     gtag('consent', 'default', {
       analytics_storage: 'granted', ad_storage: 'denied',
       ad_user_data: 'denied', ad_personalization: 'denied'
@@ -47,7 +59,7 @@
     gtag('event', 'page_view', context);
     // Interest is distinct from checkout and never counts as a purchase.
     document.addEventListener('click', e => {
-      if (choice !== 'yes') return;
+      if (disabled()) return;
       const link = e.target.closest('a.btn');
       if (!link || !/^\/(courses\/[a-z0-9-]+|free-guide)\/$/.test(location.pathname)) return;
       const url = new URL(link.href);
@@ -70,26 +82,26 @@
   }
 
   function sync() {
-    panel.hidden = choice === 'yes' || choice === 'no';
-    settings.setAttribute('aria-expanded', String(!panel.hidden));
-    if (choice === 'yes') start();
-    else if (started || choice === 'no') stop();
+    if (disabled()) stop();
+    else start();
+    if (!settings) return;
+    settings.hidden = false;
+    toggle.hidden = privacySignal;
+    toggle.textContent = disabled() ? 'Restore default settings' : 'Turn off Google Analytics';
+    status.textContent = privacySignal ? 'Global Privacy Control has turned off Google Analytics.'
+      : (disabled() ? 'Google Analytics is off.' : 'Google Analytics uses the default settings for your region.')
+        + (persistent ? '' : ' This browser cannot save changes beyond this page.');
   }
 
-  settings.hidden = false;
-  settings.addEventListener('click', () => {
-    panel.hidden = false;
-    settings.setAttribute('aria-expanded', 'true');
-    (choice === 'yes' ? allow : decline).focus({preventScroll:true});
+  toggle?.addEventListener('click', () => {
+    choice = disabled() ? null : 'no';
+    try {
+      if (choice === null) localStorage.removeItem(key);
+      else localStorage.setItem(key, choice);
+      persistent = true;
+    } catch { persistent = false; }
+    sync();
   });
-  for (const button of [allow, decline]) {
-    button.addEventListener('click', () => {
-      choice = button.dataset.choice;
-      try { localStorage.setItem(key, choice); } catch { /* Current page only. */ }
-      sync();
-      if (settings.getBoundingClientRect().top < innerHeight) settings.focus({preventScroll:true});
-    });
-  }
   addEventListener('storage', e => {
     if (e.key !== key && e.key !== null) return;
     choice = e.newValue;
