@@ -788,6 +788,99 @@
     ]
   },
   {
+    "slug": "claude-design-move-projects",
+    "date": "2026-12-18",
+    "layout": "brief",
+    "category": "Tool update",
+    "title": "Where did Claude Design go?",
+    "summary": "Claude Design now works inside a chat. If you used the old site, there’s still time to move your projects or save the files.",
+    "cover": "/assets/blog/claude-design-move-projects.jpg",
+    "lead": "If your Claude Design bookmark keeps taking you back to a regular chat, you’re in the right place. Anthropic closed the separate design site on December 14. You can start a new design right in the conversation, but your old projects need a little attention.",
+    "settings_label": "Two ways to keep a Claude Design project",
+    "settings": [
+      {
+        "name": "Move to Claude",
+        "description": "Choose this for work you want to keep editing. Claude turns the project into an artifact you can open and work on again."
+      },
+      {
+        "name": "Download project",
+        "description": "Choose this to save the project files on your computer as a ZIP. You can also download a copy before you move a project."
+      }
+    ],
+    "sections": [
+      {
+        "id": "find-your-projects",
+        "heading": "Where are my old designs?",
+        "paragraphs": [
+          "Open Claude on the web. On Free, Pro, Max and Ultra, look in Your library and select Artifacts if you see tabs. On Team and Enterprise, open Artifacts. Find a project you own and open the three-dot menu beside its name. That’s where you’ll see the two options above.",
+          "Anthropic says it will eventually delete work left on the old site. Its migration guide gives no final date. If you have a client project you’ll need again, it’s worth saving a copy now."
+        ]
+      },
+      {
+        "id": "what-moves",
+        "heading": "What happens to client feedback?",
+        "paragraphs": [
+          "The old chats and comments are gone from view. Neither option brings them back.",
+          "Say you made three versions of a restaurant’s catering menu. The owner picked the second one in a comment and asked you to take the delivery fee off the front page. You may still have all three layouts and no record in Claude of which one got the nod. Check the approval email or confirm with the owner before you send one to print.",
+          "When you choose Move to Claude, read the review before you confirm. If Claude flags files under “Left out,” download the project first. You can’t undo the move or add those files to the transfer later."
+        ]
+      },
+      {
+        "id": "editing",
+        "heading": "Why does a moved project look different?",
+        "paragraphs": [
+          "A moved project opens one page at a time. If you need to change the price on that catering menu by hand, look for “Convert to Artboards.” Claude makes a new, editable copy and leaves the original page intact. The conversion counts toward your usage limit.",
+          "Try one page first. If the menu includes something interactive, like a guest count that changes the total, check the math on the copy. Anthropic says some interactive features can get lost in the conversion."
+        ]
+      },
+      {
+        "id": "new-designs",
+        "heading": "Is it worth trying for a new project?",
+        "paragraphs": [
+          "Yes, especially if you’ve already worked out the details in a chat. Once you’ve settled on the dishes, prices and order deadline, ask Claude to turn that conversation into a one-page menu. You can also choose Design from the Output menu in the message box.",
+          "The new layout opens on a canvas beside the conversation. You can move the deadline closer to the phone number yourself or leave a comment on the exact spot you want Claude to change. If you already have an approved menu and all you need is a new date, editing the original file is probably quicker."
+        ]
+      }
+    ],
+    "related": {
+      "intro": "If you’ve built a tool you use often, like a catering calculator, see",
+      "label": "how to open a Claude artifact as a desktop app",
+      "url": "/blog/claude-artifacts-desktop-apps/"
+    },
+    "sources": [
+      {
+        "name": "Anthropic’s December 14 announcement",
+        "url": "https://claude.com/changelog/claude-design-built-into-claude"
+      },
+      {
+        "name": "How to move or download existing Claude Design projects",
+        "url": "https://support.claude.com/en/articles/17440474-move-from-standalone-claude-design-to-claude"
+      },
+      {
+        "name": "Anthropic’s guide to creating and editing new designs",
+        "url": "https://support.claude.com/en/articles/14604416-get-started-with-claude-design"
+      }
+    ],
+    "faq": [
+      [
+        "Can I use Claude Design for free?",
+        "Yes. Anthropic includes Claude Design on Free, Pro, Max, Ultra, Team and Enterprise. On a work account, your organization controls access to Artifacts and Design."
+      ],
+      [
+        "Do old Claude Design links still work?",
+        "Temporary public links have expired. If you used “Publish as artifact,” the link to that published page still works."
+      ],
+      [
+        "Can I download all my old designs at once?",
+        "Downloads work one project at a time. If you’re moving projects into Claude, you can select several together."
+      ],
+      [
+        "Can I get the original files after moving a project?",
+        "Yes. As the owner, open the artifact’s menu and choose “Download original files.” The ZIP includes files the move skipped. Changes you made afterward in Claude are separate."
+      ]
+    ]
+  },
+  {
     "slug": "do-you-need-a-degree-for-ai-marketing",
     "date": "2026-12-29",
     "draft": true,

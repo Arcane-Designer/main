@@ -6,7 +6,15 @@
   <atom:link href="https://arcanedesigner.com/blog/feed.xml" rel="self" type="application/rss+xml"/>
   <description>What changed in the AI tools you use, from new features to new models. Short, plain reads so you know what’s worth trying.</description>
   <language>en-us</language>
-  <lastBuildDate>Wed, 16 Dec 2026 12:00:00 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 18 Dec 2026 12:00:00 +0000</lastBuildDate>
+  <item>
+    <title>Where did Claude Design go?</title>
+    <link>https://arcanedesigner.com/blog/claude-design-move-projects/</link>
+    <guid isPermaLink="true">https://arcanedesigner.com/blog/claude-design-move-projects/</guid>
+    <pubDate>Fri, 18 Dec 2026 12:00:00 +0000</pubDate>
+    <category>Tool update</category>
+    <description>Claude Design now works inside a chat. If you used the old site, there’s still time to move your projects or save the files.</description>
+  </item>
   <item>
     <title>Google’s Gemini agent is coming to Workspace Business</title>
     <link>https://arcanedesigner.com/blog/gemini-agent-google-workspace-business/</link>
