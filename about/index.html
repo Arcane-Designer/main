@@ -79,7 +79,7 @@
   radial-gradient(70% 80% at 100% 100%, rgba(255,107,147,.16), transparent 70%),
   radial-gradient(60% 70% at 100% 0%, rgba(8,216,160,.14), transparent 70%), #fff; }
 .tm.arc .arc-img { position: absolute; right: 4px; top: 18px; width: 36%; filter: drop-shadow(0 14px 12px rgba(24,22,58,.2)); transition: transform .6s var(--ease); }
-.tm.arc:hover .arc-img { transform: translateY(-10px) rotate(-3deg); }
+.tm.arc:hover .arc-img { transform: translateY(-10px); }
 
 /* ---------- how we build ---------- */
 .how2 { background: var(--soft); }
@@ -133,6 +133,85 @@
   .cl-acts, .cl-acts a { width: 100%; }
   .cl-acts a { flex: 1 1 auto; }
 }
+.ab-hero{padding-bottom:clamp(52px,6vw,90px)}
+.ab-copy{gap:18px}
+.experience,.evolution,.promise,#team{padding-block:clamp(55px,6.6vw,96px)}
+.experience{background:linear-gradient(130deg,#f0f5fa,#f9fafe 65%,#f1f9f6)}
+.split{display:grid;grid-template-columns:1.08fr 1fr;gap:clamp(38px,6vw,90px);align-items:center}
+.prose p,.journey p{color:var(--ink-2);margin-top:16px;font-size:1.115rem;line-height:1.58}
+.prose h2{margin-bottom:22px}
+.journey{margin-top:42px;display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(26px,4vw,64px);position:relative}
+.journey:before{content:"";background:var(--grad);height:3px;position:absolute;top:25px;left:2%;right:30%;opacity:.7}
+.journey img{position:relative;width:52px;height:52px;object-fit:contain;margin-bottom:26px;filter:drop-shadow(0 7px 5px #18163a24)}
+.journey h3{font-size:1.4rem}
+#team{padding-block:clamp(55px,6.6vw,96px)}
+.experience{background:linear-gradient(130deg,#f0f5fa,#f9fafe 65%,#f1f9f6)}
+.split{display:grid;grid-template-columns:1.08fr 1fr;gap:clamp(38px,6vw,90px);align-items:center}
+.prose p,.journey p{color:var(--ink-2);margin-top:16px;font-size:1.115rem;line-height:1.58}
+.prose h2{margin-bottom:22px}
+.example{background:radial-gradient(ellipse at 110% 105%,#176073,transparent 58%),radial-gradient(ellipse at 0 -10%,#483264,transparent 62%),#18163a;color:white;box-shadow:var(--shadow-lg);border-radius:28px;padding:clamp(24px,3vw,42px)}
+.example h3{font-size:clamp(1.5rem,2.1vw,1.92rem);line-height:1.1}
+.example>p{color:#e3e4f7;margin-top:12px;line-height:1.5}
+.roles{display:flex;gap:9px;flex-wrap:wrap;margin:24px 0}
+.roles button{cursor:pointer;border:1px solid #ffffff55;color:white;background:#ffffff0a;border-radius:40px;padding:9px 15px;font:600 .97rem var(--body)}
+.roles button:hover{border-color:white}
+.roles button[aria-pressed=true]{background:#70efcb;color:#18163a;border-color:transparent}
+.roles button:focus-visible{outline-color:white}
+.demo{padding:22px 25px;border-radius:18px;background:#fff;color:var(--ink);min-height:200px}
+.demo h4{font:700 1.1rem/1.25 var(--head);margin:0 0 10px}
+.demo p{line-height:1.5;color:var(--ink-2)}
+.journey{margin-top:42px;display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(26px,4vw,64px);position:relative}
+.journey:before{content:"";background:var(--grad);height:3px;position:absolute;top:25px;left:2%;right:30%;opacity:.7}
+.journey img{position:relative;width:52px;height:52px;object-fit:contain;margin-bottom:26px;filter:drop-shadow(0 7px 5px #18163a24)}
+.journey h3{font-size:1.4rem}
+.promise{background:linear-gradient(135deg,#ebf9f7,#f3f6fc 44%,#fff2f6)}
+.promise a{color:var(--blue-ink);font-weight:650;text-underline-offset:3px}
+.promise .prose{max-width:440px}
+#team{padding-bottom:0}
+@media(max-width:960px){.split{grid-template-columns:1fr}.journey{grid-template-columns:1fr;margin-top:30px}.journey article{position:relative;padding-left:54px}.journey img{position:absolute;left:0;top:0;width:36px;height:36px}.journey:before{display:none}.journey article:not(:last-child):before{content:"";position:absolute;left:17px;top:32px;bottom:-46px;width:2px;background:linear-gradient(#08d8a0,#238dbb)}.journey article:nth-child(2):before{background:linear-gradient(#238dbb,#ff6b93)}}
+
+.collage{grid-area:1/1;position:relative}
+.collage img{width:100%;height:auto;filter:drop-shadow(0 22px 20px rgba(29,26,70,.14))}
+.experience .split{grid-template-columns:.95fr 1.05fr}
+.promise{background:radial-gradient(ellipse at 83% 25%,#392853,transparent 48%),linear-gradient(126deg,#14122f,#191738 65%,#162840);color:white}
+.promise .prose p{color:#e0e0f3}
+.promise a{color:#72f1d1;text-underline-offset:4px}
+.arc-scene{position:relative;isolation:isolate;width:100%;aspect-ratio:1;display:grid;place-items:center;background:radial-gradient(closest-side,#387796 0%,#32598299 62%,transparent 98%)}
+.arc-scene svg{position:absolute;inset:0;width:100%;height:100%;z-index:-1}
+.arc-work{width:64%;filter:drop-shadow(0 22px 15px #08071c99)}
+@media(max-width:960px){
+.experience .split,.promise .split{grid-template-columns:1fr;gap:24px}
+.collage,.arc-scene{grid-area:auto;width:min(95%,420px);margin:auto}
+}
+@media(max-width:600px){.ab-copy{gap:15px}.journey h3{padding-top:5px}.prose p,.journey p{font-size:1.06rem}.duo{min-height:430px}}
+#team .sec-head{max-width:none}
+#team .tm:not(.arc){grid-template-rows:auto auto 1fr auto}
+#team .tm.arc{padding-right:28px}
+#team .arc-img{top:auto;bottom:16px;right:16px;width:38%;max-height:47%;object-fit:contain;object-position:right bottom}
+#team .arc p:last-of-type{max-width:54%}
+@media(max-width:1000px) and (min-width:601px){#team .arc p{max-width:70%}#team .arc-img{max-height:85%;width:23%}}
+@media(max-width:600px){#team .arc-img{max-height:42%}}
+@media(min-width:1001px){#team .arc-img{right:7%;width:86%;max-height:49%;object-position:center bottom}#team .arc p:last-of-type{max-width:none}}
+@media(max-width:600px){#team .tm.arc{padding-bottom:180px}#team .arc-img{right:7%;width:86%;max-height:160px;object-position:center bottom}#team .arc p:last-of-type{max-width:none}}
+@media(min-width:1001px){#team .tm.arc{grid-template-rows:auto auto auto 1fr;padding-bottom:16px}#team .arc-img{position:static;width:100%;height:100%;min-height:160px;max-height:214px;align-self:end}}
+main p { text-wrap: balance; }
+
+
+
+@media(max-width:600px){.ab-copy h1{font-size:clamp(2.1rem,10.5vw,3.3rem)}}
+main .lastphrase { white-space: nowrap; }
+
+@media(max-width:700px) and (min-width:601px){
+#team .team{grid-template-columns:1fr}
+#team .arc-img{width:22%}
+}
+@media(min-width:701px) and (max-width:760px){#team .tm{padding-inline:21px}}
+@media(min-width:961px) and (max-width:1190px){.experience h2{font-size:3.24vw}}
+@media(max-width:535px){.experience h2,#team h2{font-size:clamp(1.58rem,7.55vw,2rem)}}
+@media(max-width:360px){.journey p{font-size:1rem}.journey article{padding-left:44px}}
+@media (min-width:761px) {
+  .cl-card .cl-arc { position:absolute; grid-column:2; bottom:0; left:0; right:0; margin:0 auto; width:100%; max-width:none; height:calc(100% + 12px); object-fit:contain; object-position:center bottom; }
+}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://arcanedesigner.com/"}, {"@type": "ListItem", "position": 2, "name": "About", "item": "https://arcanedesigner.com/about/"}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "AboutPage", "url": "https://arcanedesigner.com/about/", "name": "About Arcane Designer", "mainEntity": {"@id": "https://arcanedesigner.com/#org"}}</script>
@@ -164,8 +243,9 @@
   <div class="wrap ab-grid">
     <div class="ab-copy">
       <h1>We&rsquo;re Nathan and Jordan.</h1>
-      <p class="lead">We&rsquo;ve been using AI in our work since the early days of ChatGPT, back when most people were still figuring out what to ask it.</p>
-      <p class="lead">Since then we&rsquo;ve used it to build websites, run marketing and help clients find where it saves them real time. Arcane Designer is where we teach what we&rsquo;ve learned, one practical course at a time.</p>
+      <p class="lead">We’ve been using AI since the early days of ChatGPT. What started as curiosity quickly became part of how we work, create, solve problems and even manage <span class="lastphrase">our personal lives.</span></p>
+      <p class="lead">We’ve spent countless hours exploring new tools, testing their limits and finding ways to use them in the real world. And we still get ridiculously excited about what <span class="lastphrase">AI can do.</span></p>
+      <p class="lead">We decided we wanted to help other people experience <span class="lastphrase">that same excitement.</span></p>
     </div>
     <div class="duo" aria-hidden="true">
       <img class="d-hx" src="/assets/hex-blue.webp" alt="" style="--s:50px;right:-16px;top:8%;--r:10deg">
@@ -177,42 +257,71 @@
   </div>
 </section>
 
-<section class="sec" style="padding-top:clamp(40px,5vw,70px)">
+<section class="experience" id="experience">
+ <div class="wrap split">
+  <div class="prose">
+   <h2>Our experience with AI</h2>
+   <p>Between the two of us, we’ve implemented AI across a wide range of industries, organizations and personal projects. We’ve built websites and applications, automated business processes, developed marketing campaigns, generated creative assets and found new ways to organize <span class="lastphrase">and manage information.</span></p>
+   <p>We’ve also brought AI into less obvious places, from church operations and volunteer coordination to parenting, personal hobbies <span class="lastphrase">and everyday problem-solving.</span></p>
+   <p>One of the most valuable things we’ve learned is how different every implementation can be. What works for a small business owner might look completely different for a marketing professional, a church administrator <span class="lastphrase">or a parent.</span></p>
+   <p>Understanding those differences has shaped the <span class="lastphrase">way we teach.</span></p>
+  </div>
+  <div class="collage"><img src="/assets/experience.webp" width="1254" height="1254" alt="A shop, church, code window, checklist, building blocks, megaphone and paintbrush spilling out of a hexagonal box."></div>
+ </div>
+</section>
+<section class="evolution" id="evolution">
+ <div class="wrap">
+  <h2>How Arcane Designer evolved</h2>
+  <div class="journey">
+   <article><img src="/assets/hex-teal.webp" alt=""><h3>Digital marketing</h3><p>Nathan founded Arcane Designer nearly four years ago as a digital marketing business. As AI became more capable, it increasingly became part of the work, opening up opportunities that would have been difficult to imagine just a <span class="lastphrase">few years earlier.</span></p></article>
+   <article><img src="/assets/hex-blue.webp" alt=""><h3>Beyond marketing</h3><p>Our experience with AI eventually extended well beyond digital marketing. We began exploring how it could be applied across different professions, organizations, creative pursuits <span class="lastphrase">and everyday life.</span></p><p>As we continued learning, we saw an opportunity to help others <span class="lastphrase">do the same.</span></p></article>
+   <article><img src="/assets/hex-pink.webp" alt=""><h3>Teaching what we’ve learned</h3><p>Today, Arcane Designer brings together our professional experience, our enthusiasm for emerging technology and our desire to make learning AI <span class="lastphrase">accessible to everyone.</span></p></article>
+  </div>
+ </div>
+</section>
+<section class="promise" id="expect">
+ <div class="wrap split">
+  <div class="prose">
+   <h2>What you can expect from us</h2>
+   <p>We spend a considerable amount of time keeping up with AI so you <span class="lastphrase">don’t have to.</span></p>
+   <p>We explore new releases, experiment with emerging technology and continually look for better ways to accomplish things. When something impresses us, we’re going to tell you about it. When something falls short, we’ll tell <span class="lastphrase">you that, too.</span></p>
+   <p>We share what we learn through <a href="/blog/">free articles</a>, resources and educational content. For those who want a more structured learning experience, we’ve developed affordable, <a href="/courses/">self-paced courses</a> built <span class="lastphrase">around practical applications.</span></p>
+   <p>And as AI continues to evolve, so will <span class="lastphrase">everything we teach.</span></p>
+  </div>
+  <div class="arc-scene" aria-hidden="true">
+   <svg viewBox="0 0 500 500" fill="none">
+    <defs><linearGradient id="halo" x1="0%" x2="98%" y1="28%" y2="72%"><stop stop-color="#13dcbe"/><stop offset=".48" stop-color="#55afff"/><stop offset="1" stop-color="#ff739f"/></linearGradient>
+    <path id="ray" d="M0 -18 Q2 -2 14 0 Q2 2 0 18 Q-2 2 -14 0 Q-2 -2 0 -18Z" fill="currentColor"/></defs>
+    <g stroke="url(#halo)"><circle cx="250" cy="250" r="191" opacity=".58" stroke-width="2"/><circle cx="250" cy="250" r="214" opacity=".28" stroke-dasharray="2 9" stroke-width="3"/><ellipse cx="250" cy="250" rx="267" ry="97" transform="rotate(-28 250 250)" stroke-width="2" opacity=".68"/></g>
+    <use href="#ray" x="89" y="121" color="#64fcd2"/><use href="#ray" x="449" y="286" color="#ff98c9"/><use href="#ray" x="382" y="67" color="#88cdff"/>
+    <g fill="#fff"><circle cx="68" cy="289" r="3"/><circle cx="107" cy="112" r="2"/><circle cx="340" cy="42" r="3"/><circle cx="453" cy="209" r="3"/><circle cx="139" cy="411" r="3"/></g>
+   </svg>
+   <img class="arc-work" src="/assets/laptop.webp" alt="">
+  </div>
+ </div>
+</section>
+<section class="sec" id="team">
   <div class="wrap">
     <div class="sec-head" data-r>
       <h2>Who you&rsquo;ll learn from</h2>
-      <p class="lead">We build every course together, and every lesson is something we&rsquo;ve done ourselves.</p>
+      <p class="lead">We build every course together, and every lesson is something <span class="lastphrase">we&rsquo;ve done ourselves.</span></p>
     </div>
     <div class="team">
       <article class="tm" data-r style="--d:0s">
         <div class="tm-top"><span class="hexav"><img src="/assets/hex-teal.webp" alt=""><b>N</b></span><div><h3>Nathan</h3><span class="tm-role">Marketer and builder</span></div></div>
-        <p>Nathan has run email campaigns and webinar promotion, handled SEO and AEO, and built websites, apps and tools. He also makes social content and edits video. AI is part of all of it.</p>
+        <p>Nathan’s background spans digital marketing, graphic design, website development and business automation. He’s used AI to build applications, develop marketing campaigns, streamline business operations and create tools that <span class="lastphrase">solve real problems.</span></p><p>He’s particularly interested in pushing the limits of what AI can do and finding creative ways to make <span class="lastphrase">complicated things easier.</span></p>
         <a class="link" href="https://www.linkedin.com/in/nathan-gellatly/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.06c.53-1 1.83-2.06 3.77-2.06 4.03 0 4.77 2.65 4.77 6.1V21h-4v-5.1c0-1.22-.02-2.78-1.7-2.78-1.7 0-1.96 1.33-1.96 2.7V21h-4z"/></svg>Nathan on LinkedIn</a>
       </article>
       <article class="tm" data-r style="--d:.1s">
         <div class="tm-top"><span class="hexav"><img src="/assets/hex-pink.webp" alt=""><b>J</b></span><div><h3>Jordan</h3><span class="tm-role">Marketer and creator</span></div></div>
-        <p>Jordan creates content for social media, email and print, and refines websites. She has also worked on podcasts and video, uses AI across all of it, and helps shape every course.</p>
+        <p>Jordan’s experience spans content creation, social media, digital marketing, website development and multimedia production. She’s incorporated AI into everything from creative development and marketing strategy to podcasting <span class="lastphrase">and video production.</span></p><p>She’s particularly interested in helping people turn their ideas <span class="lastphrase">into something tangible.</span></p>
         <a class="link" href="https://www.linkedin.com/in/jordangellatly/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.06c.53-1 1.83-2.06 3.77-2.06 4.03 0 4.77 2.65 4.77 6.1V21h-4v-5.1c0-1.22-.02-2.78-1.7-2.78-1.7 0-1.96 1.33-1.96 2.7V21h-4z"/></svg>Jordan on LinkedIn</a>
       </article>
       <article class="tm arc" data-r style="--d:.2s">
-        <div class="tm-top"><span class="hexav"><img src="/assets/hex-blue.webp" alt=""><b>A</b></span><div><h3>Arc</h3><span class="tm-role">Our mascot</span></div></div>
-        <p>Arc shows up with tips throughout the courses, and he&rsquo;s much better at lounging than we are.</p>
+        <div class="tm-top"><span class="hexav"><img src="/assets/hex-blue.webp" alt=""><b>A</b></span><div><h3>Arc</h3><span class="tm-role">Mascot</span></div></div>
+        <p>Arc pops up throughout our courses to share tips and point out things <span class="lastphrase">you might miss.</span></p><p>He’s into emerging tech, streetwear and a good <span class="lastphrase">pair of sneakers.</span></p>
         <img class="arc-img" src="/assets/stands.webp" alt="Arc, our mascot, standing in a pink hoodie">
       </article>
-    </div>
-  </div>
-</section>
-
-<section class="sec how2">
-  <div class="wrap how2-grid">
-    <div class="sec-head" data-r>
-      <h2>How we build every course</h2>
-      <p class="lead">A few things we hold to, whichever course you take.</p>
-    </div>
-    <div class="rules">
-      <div class="rule" data-r><span class="rule-n">1</span><div><h3>We only teach what we&rsquo;ve done</h3><p>Every lesson starts as something one of us did for our own work or for a client. If it didn&rsquo;t save real time, it doesn&rsquo;t make it into a course.</p></div></div>
-      <div class="rule" data-r style="--d:.08s"><span class="rule-n">2</span><div><h3>We keep them current</h3><p>AI tools change every few months. When they do, we update the lessons so what you learn still matches the tools in front of you.</p></div></div>
-      <div class="rule" data-r style="--d:.16s"><span class="rule-n">3</span><div><h3>We explain it the way we would to a friend</h3><p>Plain language, no jargon, and nothing you don&rsquo;t need to finish the task in front of you.</p></div></div>
     </div>
   </div>
 </section>
@@ -222,7 +331,7 @@
     <div class="cl-card" data-r>
       <div class="cl-copy">
         <h2>Ready when you are.</h2>
-        <p>Pick a course and start whenever it suits you, or send us a note if you&rsquo;d like help choosing.</p>
+        <p>Pick a course and start whenever it suits you, or send us a note if you&rsquo;d <span class="lastphrase">like help choosing.</span></p>
         <div class="cl-acts">
           <a class="btn" href="/courses/">See all courses <svg><use href="#arrow"/></svg></a>
           <a class="btn-quiet" href="/contact">Get in touch</a>

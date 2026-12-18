@@ -86,7 +86,7 @@ def nice_date(d):
 
 
 def slugify(t):
-    s = re.sub(r'[^a-z0-9]+', '-', plain(t).lower().replace('’', '').replace("'", '')).strip('-')
+    s = re.sub(r'[^a-z0-9]+', '-', plain(t).lower().replace('é', 'e').replace('’', '').replace("'", '')).strip('-')
     return s if len(s) <= 60 else s[:60].rsplit('-', 1)[0]
 
 
@@ -108,8 +108,20 @@ def anchor_faqs(markup):
 
 OPEN_HASH = """<script>
 (function () {
-  function open() { var d = location.hash && document.getElementById(location.hash.slice(1));
-    if (d && d.tagName === 'DETAILS') { d.open = true; scrollTo(0, d.getBoundingClientRect().top + scrollY - 110); } }
+  function open() {
+    const d = location.hash && document.getElementById(location.hash.slice(1));
+    if (!d || d.tagName !== 'DETAILS') return;
+    document.querySelectorAll('.faq details[open]').forEach(el => { if (el !== d) el.open = false; });
+    d.open = true;
+    const group = d.closest('.qg');
+    const target = group && d === group.querySelector('details') ? group : d;
+    if (group) group.classList.add('in');
+    requestAnimationFrame(() => {
+      const transform = group && getComputedStyle(group).transform;
+      const delta = transform && transform !== 'none' ? new DOMMatrix(transform).m42 : 0;
+      window.scrollTo({top: target.getBoundingClientRect().top + scrollY - delta - 96, behavior: 'instant'});
+    });
+  }
   addEventListener('hashchange', open); addEventListener('load', function () { setTimeout(open, 60); });
 })();
 </script>"""
@@ -575,8 +587,8 @@ page('/about/', 'About Us | Arcane Designer',
      {'@context': 'https://schema.org', '@type': 'AboutPage', 'url': BASE + '/about/', 'name': 'About Arcane Designer', 'mainEntity': {'@id': ORG_ID}}, ORG])
 
 qs = anchor_faqs(src('questions')) + '\n' + OPEN_HASH
-page('/questions/', 'AI Questions, Answered Plainly | Arcane Designer',
-     'Plain answers to common questions about AI: how to get started, which tool to use, what a prompt is, using AI for marketing and learning it at your own pace.',
+page('/questions/', 'AI Questions for Beginners, Work and Careers | Arcane Designer',
+     'Get practical answers about learning AI, checking your work, showing AI skills on your résumé and choosing tools for marketing or a small business.',
      qs, cur='/questions/', schema=[crumbs(('Questions', '/questions/')), faq_schema(faqs_in(qs), '/questions/')])
 
 page('/contact', 'Contact | Arcane Designer',
