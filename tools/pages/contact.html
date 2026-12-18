@@ -50,7 +50,10 @@ a.way:hover { transform: translateY(-2px); box-shadow: var(--shadow), inset 0 0 
   .ct-side { grid-column: 2; grid-row: 1 / span 2; margin: 0; }
   .ct-arc { width: 130px; } }
 @media (max-width: 740px) { .ct-copy { grid-template-columns: 1fr; } .ct-side { grid-column: 1; grid-row: auto; }
-  .ct-arc { display: none; } .ways { padding-bottom: 0; display: flex; flex-wrap: wrap; gap: 10px; } }
+  .ct-arc { display: none; } .ways { padding-bottom: 0; width: 100%; grid-template-columns: repeat(2,minmax(0,1fr)); grid-auto-rows: 1fr; }
+  .way { white-space: normal; line-height: 1.2; } }
+@media (max-width: 510px) { .way { padding: 8px; gap: 7px; font-size: .94rem; } }
+@media (max-width: 360px) { .way { padding: 7px; gap: 5px; font-size: .875rem; } .way .ic { width: 30px; height: 30px; } }
 @media (max-width: 600px) { .row { grid-template-columns: 1fr; } .form-foot .btn { width: 100%; } }
 </style>
 <main>
@@ -63,7 +66,9 @@ a.way:hover { transform: translateY(-2px); box-shadow: var(--shadow), inset 0 0 
         <img class="ct-arc" src="/assets/presents.webp" alt="" aria-hidden="true">
         <div class="ways">
           <a class="way" href="/questions/"><span class="ic" style="--ic:#ecfbf5;--icc:#037a5b"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.7.3-1 .9-1 1.7M12 17h.01"/></svg></span><b>Common questions</b></a>
-          <a class="way" href="https://www.linkedin.com/company/arcane-designer/" target="_blank" rel="noopener"><span class="ic" style="--ic:#e6f3fa;--icc:#1b6f94"><svg class="fill" viewBox="0 0 24 24"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.06c.53-1 1.83-2.06 3.77-2.06 4.03 0 4.77 2.65 4.77 6.1V21h-4v-5.1c0-1.22-.02-2.78-1.7-2.78-1.7 0-1.96 1.33-1.96 2.7V21h-4z"/></svg></span><b>LinkedIn</b></a>
+          <a class="way" href="$LinkedIn" target="_blank" rel="noopener"><span class="ic" style="--ic:#e6f3fa;--icc:#1b6f94"><svg class="fill" viewBox="0 0 24 24"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.06c.53-1 1.83-2.06 3.77-2.06 4.03 0 4.77 2.65 4.77 6.1V21h-4v-5.1c0-1.22-.02-2.78-1.7-2.78-1.7 0-1.96 1.33-1.96 2.7V21h-4z"/></svg></span><b>LinkedIn</b></a>
+          <a class="way" href="$Facebook" target="_blank" rel="noopener"><span class="ic" style="--ic:#eaf1ff;--icc:#1864d9"><svg aria-hidden="true" class="fill" viewBox="0 0 24 24"><path d="M14 22v-9h3.1l.5-3.6H14V7.1c0-1 .3-1.8 1.9-1.8H18V2.1c-.5-.1-1.6-.2-3-.2-3.1 0-5.1 1.9-5.1 5.3v2.2H6.5V13h3.4v9z"/></svg></span><b>Facebook</b></a>
+          <a class="way" href="$Instagram" target="_blank" rel="noopener"><span class="ic" style="--ic:#ffedf4;--icc:#c52b68"><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5"/><circle cx="12" cy="12" r="4.5"/><circle cx="17.8" cy="6.3" r="1.25" fill="currentColor" stroke="none"/></svg></span><b>Instagram</b></a>
         </div>
       </div>
     </div>

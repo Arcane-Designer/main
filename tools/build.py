@@ -8,6 +8,8 @@ Bump V after changing css/ or js/ so browsers fetch the new files.
 neosai/ is a separate personal app and is never touched."""
 import datetime, html, json, os, re, sys
 
+from string import Template
+
 import products as P   # every product: kits, free guide, bundle
 
 V = '10'
@@ -579,7 +581,7 @@ page('/questions/', 'AI Questions, Answered Plainly | Arcane Designer',
 
 page('/contact', 'Contact | Arcane Designer',
      'Send Arcane Designer a message about a course, training for your team or anything else. We read every message and reply by email.',
-     src('contact'), cur='/contact', schema=[crumbs(('Contact', '/contact')),
+     Template(src('contact')).substitute(dict(SOCIAL)), cur='/contact', schema=[crumbs(('Contact', '/contact')),
      {'@context': 'https://schema.org', '@type': 'ContactPage', 'url': BASE + '/contact', 'name': 'Contact Arcane Designer', 'about': {'@id': ORG_ID}}])
 
 page('/404', 'Page Not Found | Arcane Designer', 'This page doesn’t exist.', src('404'), noindex=True)
