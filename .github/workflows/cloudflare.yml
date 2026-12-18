@@ -1,0 +1,33 @@
+name: Publish Arcane Designer
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: arcane-designer-production
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    if: github.repository == 'Arcane-Designer/main' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      WRANGLER_SEND_METRICS: "false"
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Generate and check production files
+        run: python3 tools/cloudflare.py
+      - name: Prepare the pinned Cloudflare CLI
+        run: npx --yes wrangler@4.172.1 deploy --dry-run --strict
+      - name: Publish static files to the existing Worker
+        env:
+          CLOUDFLARE_ACCOUNT_ID: ${{ vars.ARCANE_CLOUDFLARE_ACCOUNT_ID }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.ARCANE_SITE_DEPLOY_TOKEN }}
+        run: npx --offline --yes wrangler@4.172.1 deploy --strict --message "Arcane Designer main @ $GITHUB_SHA"
