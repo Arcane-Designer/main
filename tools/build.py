@@ -10,10 +10,13 @@ import datetime, html, json, os, re, sys
 
 import products as P   # every product: kits, free guide, bundle
 
-V = '8'
+V = '9'
 BASE = 'https://arcanedesigner.com'
 YEAR = datetime.date.today().year
 LINKEDIN = 'https://www.linkedin.com/company/arcane-designer/'
+SOCIAL = [('LinkedIn', LINKEDIN),
+          ('Facebook', 'https://www.facebook.com/arcanedesignerai/'),
+          ('Instagram', 'https://www.instagram.com/arcanedesignerai/')]
 LINKEDIN_NATHAN = 'https://www.linkedin.com/in/nathan-gellatly/'
 LINKEDIN_JORDAN = 'https://www.linkedin.com/in/jordangellatly/'
 PODCAST = [('YouTube', 'https://www.youtube.com/@AIMonday'),
@@ -45,7 +48,7 @@ ORG = {'@context': 'https://schema.org', '@type': 'Organization', '@id': ORG_ID,
        'founder': [{'@type': 'Person', 'name': 'Nathan', 'sameAs': LINKEDIN_NATHAN},
                    {'@type': 'Person', 'name': 'Jordan', 'sameAs': LINKEDIN_JORDAN}],
        'address': {'@type': 'PostalAddress', 'addressLocality': 'Spokane', 'addressRegion': 'WA', 'addressCountry': 'US'},
-       'sameAs': [LINKEDIN] + [u for _, u in PODCAST]}
+       'sameAs': [u for _, u in SOCIAL]}
 WEBSITE = {'@context': 'https://schema.org', '@type': 'WebSite', '@id': BASE + '/#site', 'name': 'Arcane Designer',
            'url': BASE + '/', 'publisher': {'@id': ORG_ID}, 'inLanguage': 'en'}
 
@@ -178,6 +181,7 @@ def header(cur):
 
 
 def footer():
+    social = ''.join(f'<a href="{u}" target="_blank" rel="noopener">{l}</a>' for l, u in SOCIAL)
     pod = ''.join(f'<a href="{u}" target="_blank" rel="noopener">{l}</a>' for l, u in PODCAST)
     return f'''<footer class="site-foot">
   <div class="foot-hx" aria-hidden="true">
@@ -196,7 +200,7 @@ def footer():
         <div class="foot-col"><b>Learn</b><a href="/courses/">Courses</a><a href="/courses/ai-for-marketing/">AI for Marketing</a><a href="/questions/">Questions</a></div>
         <div class="foot-col"><b>Company</b><a href="/about/">About</a><a href="/blog/">Blog</a></div>
         <div class="foot-col"><b>AI Monday podcast</b>{pod}</div>
-        <div class="foot-col"><b>Get in touch</b><a href="/contact">Contact</a><a href="{LINKEDIN}" target="_blank" rel="noopener">LinkedIn</a></div>
+        <div class="foot-col"><b>Get in touch</b><a href="/contact">Contact</a>{social}</div>
       </div>
     </div>
     <div class="foot-base"><span>&copy; {YEAR} Arcane Designer LLC</span><span class="foot-legal"><a href="/refund/">Refund policy</a> &middot; <a href="/terms/">Terms</a> &middot; <a href="/privacy/">Privacy</a> <button type="button" id="cookie-settings" aria-controls="analytics-choice" hidden>Cookie settings</button></span><span>Spokane, Washington</span></div>
@@ -660,6 +664,13 @@ def article(p):
     for sec in p.get('sections', []):
         body += (f'<section id="{sec["id"]}"><div data-anim="up"><h2>{esc(sec["heading"])}</h2>'
                  + ''.join(f'<p>{esc(t)}</p>' for t in sec['paragraphs']) + '</div></section>')
+    if p.get('related'):
+        link = p['related']
+        href = link['url']
+        if not re.fullmatch(r'/(?:[a-z0-9-]+/)+(?:#[a-z0-9-]+)?', href):
+            raise ValueError(f'Invalid internal link for {p["slug"]}: {href}')
+        body += (f'<p class="blog-related">{esc(link["intro"])} '
+                 f'<a class="link" href="{attr(href)}">{esc(link["label"])}</a>.</p>')
     if p.get('sources'):
         body += '<ul class="blog-source" aria-label="Further reading" data-anim="up">' + ''.join(
             f'<li><a href="{s["url"]}" target="_blank" rel="noopener">{esc(s["name"])}</a></li>' for s in p['sources']) + '</ul>'
@@ -762,8 +773,9 @@ llms += ['', '## Blog', '']
 llms += [f'- [{p["title"]}]({BASE}/blog/{p["slug"]}/) ({p["date"]}): {p["summary"]}' for p in POSTS]
 llms += ['', '## Company', '', f'- [About]({BASE}/about/): who we are and why we teach AI this way.',
          f'- [Contact]({BASE}/contact): questions about a course or training for a team.',
-         f'- [Blog feed]({BASE}/blog/feed.xml)', '', '## Optional', '']
-llms += [f'- [AI Monday on {n}]({u})' for n, u in PODCAST] + [f'- [LinkedIn]({LINKEDIN})', '']
+         f'- [Blog feed]({BASE}/blog/feed.xml)']
+llms += [f'- [Arcane Designer on {n}]({u})' for n, u in SOCIAL] + ['', '## AI Monday podcast', '']
+llms += [f'- [AI Monday on {n}]({u})' for n, u in PODCAST] + ['']
 open('llms.txt', 'w').write('\n'.join(llms))
 
 # ================================================================ sitemap

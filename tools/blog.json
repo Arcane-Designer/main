@@ -1,6 +1,7 @@
 [
   {
     "slug": "canva-generative-ai-controls",
+    "related": {"intro": "If you’d rather start with your own photography, see", "label": "how Canva Craft builds a design around your photos", "url": "/blog/canva-craft-image-references/"},
     "date": "2026-11-20",
     "layout": "brief",
     "category": "Tool update",
@@ -74,6 +75,7 @@
   },
   {
     "slug": "chatgpt-space-plus",
+    "related": {"intro": "Working on a team project? See", "label": "how to review a demo video in ChatGPT Work", "url": "/blog/chatgpt-work-video-understanding/"},
     "date": "2026-11-23",
     "layout": "brief",
     "category": "Tool update",
@@ -139,6 +141,7 @@
   },
   {
     "slug": "claude-artifacts-desktop-apps",
+    "related": {"intro": "For a first project, see", "label": "what a beginner can build with AI", "url": "/questions/#can-a-beginner-build-an-app-or-tool-with-ai"},
     "date": "2026-11-25",
     "layout": "brief",
     "category": "Tool update",
@@ -203,6 +206,7 @@
   },
   {
     "slug": "deepl-voice-aure-v2",
+    "related": {"intro": "Before you try a new tool in a client meeting, consider", "label": "what business information you can share with AI", "url": "/questions/#is-it-safe-to-put-business-information-into-ai"},
     "date": "2026-11-27",
     "layout": "brief",
     "category": "Tool update",
@@ -271,6 +275,7 @@
   },
   {
     "slug": "luminar-neo-ai-masking",
+    "related": {"intro": "For another way to isolate a small distraction, try", "label": "editing one object in Gemini", "url": "/blog/gemini-nano-banana-3-image-editing/"},
     "date": "2026-11-30",
     "layout": "brief",
     "category": "Tool update",
@@ -339,6 +344,7 @@
   },
   {
     "slug": "chatgpt-dots-plus",
+    "related": {"intro": "For a recurring task to try, see", "label": "how to automate a weekly marketing draft", "url": "/questions/#what-does-automating-marketing-with-ai-mean"},
     "date": "2026-12-02",
     "layout": "brief",
     "category": "Tool update",
@@ -399,6 +405,7 @@
   },
   {
     "slug": "canva-craft-image-references",
+    "related": {"intro": "Once you have a design you like, see", "label": "how to turn one offer into a campaign with Canva’s Cora", "url": "/blog/canva-cora-campaign-drafts/"},
     "date": "2026-12-04",
     "layout": "brief",
     "category": "Tool update",
@@ -463,6 +470,7 @@
   },
   {
     "slug": "cursor-slack-team-agents",
+    "related": {"intro": "If you’re building a small tool on your own, see", "label": "how Claude turns an artifact into a desktop app", "url": "/blog/claude-artifacts-desktop-apps/"},
     "date": "2026-12-07",
     "layout": "brief",
     "category": "Tool update",
@@ -523,6 +531,7 @@
   },
   {
     "slug": "gemini-nano-banana-3-image-editing",
+    "related": {"intro": "Before posting an edited product shot, check", "label": "what should stay true to the original photo", "url": "/questions/#how-can-i-use-ai-to-improve-a-product-photo-without"},
     "date": "2026-12-09",
     "layout": "brief",
     "category": "Model launch",
@@ -582,6 +591,7 @@
   },
   {
     "slug": "canva-cora-campaign-drafts",
+    "related": {"intro": "For help keeping the email, ads and social posts in the same voice, explore", "label": "the brand lessons in AI for Marketing", "url": "/courses/ai-for-marketing/"},
     "date": "2026-12-11",
     "layout": "brief",
     "category": "New feature",
@@ -641,6 +651,7 @@
   },
   {
     "slug": "chatgpt-work-video-understanding",
+    "related": {"intro": "If the demo needs a clearer product shot, try", "label": "cleaning up the background in Gemini", "url": "/blog/gemini-nano-banana-3-image-editing/"},
     "date": "2026-12-14",
     "layout": "brief",
     "category": "New feature",
@@ -700,6 +711,7 @@
   },
   {
     "slug": "gemini-agent-google-workspace-business",
+    "related": {"intro": "Weighing Gemini against another assistant? Here’s", "label": "how to compare two tools on the same business task", "url": "/questions/#how-can-i-compare-two-ai-tools-for-my-business"},
     "date": "2026-12-16",
     "layout": "brief",
     "category": "Tool update",

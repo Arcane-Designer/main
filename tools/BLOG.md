@@ -6,12 +6,15 @@ The builder sorts posts newest first by `date` and puts five on each page: `/blo
 
 What to cover: mostly recent changes in AI tools (new features, launches, models). Publish practical guides alongside tool news. The full training belongs in the courses.
 
+When a published article, answer or course helps with the task, add one contextual link before the sources. Use the optional `related` field shown below. Check the destination and any question anchor in the public build. The builder adds a space before the linked words and a period after them.
+
 ## Entry format
 
 ```json
 {
   "slug": "canva-generative-ai-controls",
   "date": "2026-11-20",
+  "related": {"intro": "For a photo you already have, see", "label": "how Canva Craft builds a design around it", "url": "/blog/canva-craft-image-references/"},
   "layout": "brief",
   "category": "Tool update",
   "title": "Canva now lets you turn off its generative AI tools",
