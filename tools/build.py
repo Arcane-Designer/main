@@ -178,7 +178,7 @@ def head(title, desc, route, schema=(), noindex=False, og_type='website', og_ima
     return s
 
 
-def header(cur):
+def header(cur, start_url):
     items = ''.join(f'<a class="dd-item" href="/courses/{slug}/"><img src="{HEX(c)}" alt=""><span><b>{name}</b><small>{line}</small></span></a>'
                     for slug, name, line, c in COURSES)
     top = AC if cur.startswith('/courses/') else ''
@@ -188,13 +188,13 @@ def header(cur):
     <div class="head-bar">
       <a class="brand" href="/" aria-label="Arcane Designer home">{BRAND}</a>
       <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav" aria-label="Menu"><span></span></button>
-      <nav class="nav" id="nav" aria-label="Main"><div class="nav-dd"><a class="dd-top" href="/courses/"{top} aria-haspopup="true" aria-expanded="false">Courses <svg viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg></a><div class="dd-panel">{items}<a class="dd-all" href="/courses/">See all courses <svg><use href="#arrow"/></svg></a></div></div>{link("/blog/", "Blog")}{link("/questions/", "Questions")}{link("/about/", "About")}<a class="btn" href="/courses/ai-for-marketing/">Start learning</a></nav>
+      <nav class="nav" id="nav" aria-label="Main"><div class="nav-dd"><a class="dd-top" href="/courses/"{top} aria-haspopup="true" aria-expanded="false">Courses <svg viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg></a><div class="dd-panel">{items}<a class="dd-all" href="/courses/">See all courses <svg><use href="#arrow"/></svg></a></div></div>{link("/blog/", "Blog")}{link("/questions/", "Questions")}{link("/about/", "About")}<a class="btn" href="{start_url}">Start learning</a></nav>
     </div>
   </div>
 </header>'''
 
 
-def footer():
+def footer(start_url):
     social = ''.join(f'<a href="{u}" target="_blank" rel="noopener">{l}</a>' for l, u in SOCIAL)
     pod = ''.join(f'<a href="{u}" target="_blank" rel="noopener">{l}</a>' for l, u in PODCAST)
     return f'''<footer class="site-foot">
@@ -208,7 +208,7 @@ def footer():
       <div class="foot-brand">
         <a class="brand" href="/" aria-label="Arcane Designer home">{BRAND}</a>
         <span>Practical AI courses for business owners, marketers and everyday people.</span>
-        <a class="btn" href="/courses/ai-for-marketing/">Start learning</a>
+        <a class="btn" href="{start_url}">Start learning</a>
       </div>
       <div class="foot-cols">
         <div class="foot-col"><b>Learn</b><a href="/courses/">Courses</a><a href="/courses/ai-for-marketing/">AI for Marketing</a><a href="/questions/">Questions</a></div>
@@ -245,7 +245,8 @@ def page(route, title, desc, body, cur='', schema=(), body_class='', noindex=Fal
     main = main.replace('<main>', '<main id="main">', 1).replace('<main class=', '<main id="main" class=', 1)
     out = head(title, desc, route, schema, noindex, og_type, og_image, extra + (style.group(0) + '\n' if style else ''))
     out += f'<script src="/js/site.js?v={V}"></script>\n</head>\n<body{f" class={chr(34)}{body_class}{chr(34)}" if body_class else ""}>\n'
-    out += '<a class="skip" href="#main">Skip to content</a>\n' + SPRITE + '\n\n' + header(cur) + '\n\n' + main + '\n\n' + footer() + '\n'
+    start_url = '/courses/' if route == '/' else '/courses/ai-for-marketing/'
+    out += '<a class="skip" href="#main">Skip to content</a>\n' + SPRITE + '\n\n' + header(cur, start_url) + '\n\n' + main + '\n\n' + footer(start_url) + '\n'
     out += (tail + '\n' if tail else '') + '</body>\n</html>\n'
     write(route, out, index=not noindex, lastmod=lastmod)
 
